@@ -7,10 +7,12 @@ From the repository root, use Node.js 24 to build the homepage and package TypeQ
 ```sh
 npm ci
 npm run build
-python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
+npm run preview -- --host 127.0.0.1 --port 4173 --strictPort
 ```
 
-Open the [homepage](http://127.0.0.1:4173/) and [TypeQuest](http://127.0.0.1:4173/typing/). The build copies TypeQuest’s browser files from `web-typing-tutor-1.0.0/` to `dist/typing/`.
+The build creates `dist/` locally and copies TypeQuest’s browser files from `web-typing-tutor-1.0.0/` to `dist/typing/`. Git ignores this generated directory.
+
+Open the preview at one of these URLs. [Homepage](http://127.0.0.1:4173/) · [TypeQuest](http://127.0.0.1:4173/typing/)
 
 ## Deploy to GitHub Pages
 

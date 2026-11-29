@@ -2,10 +2,11 @@
 
 TypeQuest is a one-page typing tutor for kids. Open **index.html** in a browser. The app runs from local HTML, CSS, and JavaScript with no build step or dependencies.
 
-To run it over HTTP, open a terminal in this folder and run:
+To preview TypeQuest over HTTP without building the site, run these commands from the repository root with Node.js 24.
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1
+npm ci
+npm run preview -- --outDir web-typing-tutor-1.0.0 --host 127.0.0.1 --port 8000 --strictPort
 ```
 
 Then open [localhost:8000](http://127.0.0.1:8000).
