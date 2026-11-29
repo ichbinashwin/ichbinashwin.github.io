@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7fc">
+  <title>TypeQuest — Your Typing Coach</title>
+  <meta name="description" content="Practice touch typing with color-coded keys and animated finger guides, bite-sized lessons, and a progress dashboard.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="keyboard.js"></script>
+  <script defer src="lessons.js"></script>
+  <script defer src="progress.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#practice">Skip to practice</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#practice" aria-label="TypeQuest home">
+        <span class="brand-icon" data-icon="keyboard"></span><span>Type<span>Quest</span><small>THE TYPING CLUB</small></span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <p class="nav-label">PLAY &amp; LEARN</p>
+        <a class="nav-link active" href="#practice" aria-current="location"><i data-icon="gamepad"></i> Practice arena</a>
+        <a class="nav-link" href="#lessons"><i data-icon="map"></i> Lesson map</a>
+        <a class="nav-link" href="#progress"><i data-icon="chart"></i> My progress</a>
+      </nav>
+      <div class="sidebar-tip">
+        <span class="tip-icon" data-icon="bulb"></span>
+        <strong>Coach’s tip</strong>
+        <p>Feel the tiny bumps on <kbd>F</kbd> and <kbd>J</kbd> to find your place without looking.</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <span class="breadcrumb"><i data-icon="gamepad"></i><span id="current-location">Practice arena</span></span>
+        <a class="brand mobile-brand" href="#practice"><span class="brand-icon" data-icon="keyboard"></span><span>Type<span>Quest</span></span></a>
+        <div class="header-tools">
+          <label class="course-picker">
+            <span><i data-icon="globe"></i> Lesson language</span>
+            <select id="course" aria-label="Lesson language">
+              <option value="en">English</option>
+              <option value="de">Deutsch</option>
+              <option value="es">Español</option>
+            </select>
+          </label>
+          <button class="sound-button icon-button" id="sound" aria-label="Turn sound on" title="Turn sound on" aria-pressed="false" data-icon="mute"></button>
+        </div>
+      </header>
+      <main>
+        <section id="practice" aria-labelledby="practice-title">
+          <h1 id="practice-title" class="visually-hidden">Practice arena</h1>
+          <div class="practice-grid">
+            <article class="arena" aria-label="Guided keyboard and exercise">
+              <div class="exercise">
+                <div class="exercise-head">
+                  <div class="exercise-name"><span class="lesson-swatch" id="lesson-badge">01</span><div><p id="lesson-track">HOME ROW</p><h2 id="lesson-title">Meet F &amp; J</h2></div></div>
+                  <div class="exercise-actions">
+                    <button type="button" class="icon-button restart" id="restart" aria-label="Restart lesson" title="Restart lesson" data-icon="restart"></button>
+                    <button type="button" class="focus-toggle" id="focus-mode" aria-pressed="false" title="Expand the practice area"><i data-icon="expand"></i><span>Full screen</span></button>
+                  </div>
+                </div>
+                <div class="prompt" id="prompt" role="group" tabindex="-1" aria-label="Characters to type"></div>
+                <div class="exercise-foot">
+                  <span id="feedback" role="status"><i data-icon="keyboard"></i> Type the highlighted letter to begin</span>
+                  <span id="sentence-step" hidden></span>
+                  <button type="button" id="open-keyboard"><i data-icon="keyboard"></i> Open keyboard</button>
+                </div>
+                <div id="paragraph-tools" class="paragraph-tools" hidden>
+                  <a id="topic-source" target="_blank" rel="noopener">Read on Wikipedia</a>
+                  <button type="button" class="mini-button" id="new-paragraph">New paragraph</button>
+                </div>
+                <textarea id="touch-input" class="touch-input" aria-label="Type the practice characters" inputmode="text" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" tabindex="-1"></textarea>
+                <div id="completion" class="completion" hidden>
+                  <div role="status"><i data-icon="trophy"></i><span><strong>Lesson complete!</strong><small id="completion-detail"></small></span></div>
+                  <button id="continue" type="button">Next lesson</button>
+                </div>
+              </div>
+              <div class="stage" id="stage">
+                <div class="stage-heading">
+                  <div class="stage-key">
+                    <span>NEXT KEY</span>
+                    <div><strong id="target-finger">Left index finger types</strong><kbd id="target-key">F</kbd></div>
+                  </div>
+                  <div class="stage-controls">
+                    <button type="button" id="demo" title="Watch a typing demonstration" aria-pressed="false"><i data-icon="play"></i><span>Watch demo</span></button>
+                  </div>
+                </div>
+                <div id="keyboard" class="keyboard" role="group" aria-label="Color-coded on-screen keyboard"></div>
+                <div class="hand-guide">
+                  <canvas id="finger-guide" width="720" height="208" aria-hidden="true"></canvas>
+                  <p>Same color, same finger on each hand.</p>
+                </div>
+                <span id="finger-flight" aria-hidden="true"></span>
+              </div>
+            </article>
+            <aside class="practice-aside" aria-label="Lesson progress">
+              <section class="panel session">
+                <div class="lesson-progress">
+                  <div><span>Lesson progress</span><strong id="percent">0%</strong></div>
+                  <progress id="lesson-progress" value="0" max="100" aria-label="Lesson progress"></progress>
+                  <p id="character-count">0 / 23 keys</p>
+                </div>
+              </section>
+            </aside>
+          </div>
+        </section>
+        <section id="lessons" class="content-section" aria-labelledby="lessons-title" hidden>
+          <div class="section-header"><div><h2 id="lessons-title">Lesson map</h2><p>Pick a paragraph to explore or practice a set of keys.</p></div></div>
+          <section class="paragraph-library" aria-labelledby="paragraph-title">
+            <div class="section-header"><div><h3 id="paragraph-title">Paragraph practice</h3><p>Choose a topic for a short passage based on Wikipedia. Type one sentence at a time. Capital letters can be typed in either case.</p></div></div>
+            <div id="paragraph-categories" class="category-grid"></div>
+          </section>
+          <section class="drill-library" aria-labelledby="drill-title">
+            <div class="section-header"><div><h3 id="drill-title">Keyboard drills</h3><p>Build up from the home row to words and sentences.</p></div><span class="section-count" id="lesson-count"></span></div>
+            <div id="lesson-list" class="lesson-list"></div>
+          </section>
+        </section>
+        <section id="progress" class="content-section" aria-labelledby="progress-title" hidden>
+          <div class="section-header progress-heading"><div><h2 id="progress-title">My progress</h2><p>See how your typing changes with practice.</p></div>
+            <div class="progress-chips"><span class="section-count" id="progress-course">English</span>
+              <div class="header-stat streak-chip" title="Consecutive practice days"><i data-icon="flame"></i><span id="days">0 days</span></div>
+              <div class="header-stat xp-chip" title="Experience earned from completed lessons"><i data-icon="bolt"></i><span id="xp">0 XP</span></div>
+            </div>
+          </div>
+          <section class="panel report current-session" aria-label="Current lesson statistics">
+                <div class="panel-head"><h3>Current lesson</h3><span class="report-unit" id="report-lesson"></span></div>
+                <div class="metrics">
+                  <div class="metric violet"><i data-icon="gauge"></i><strong id="speed">—</strong><span>Speed <small>WPM</small></span></div>
+                  <div class="metric green"><i data-icon="target"></i><strong id="accuracy">—</strong><span>Accuracy</span></div>
+                  <div class="metric amber"><i data-icon="flame"></i><strong id="combo">0</strong><span>Key streak</span></div>
+                  <div class="metric blue"><i data-icon="timer"></i><strong id="active-time">0:00</strong><span>Typing time</span></div>
+                </div>
+          </section>
+          <div id="totals" class="totals"></div>
+          <p id="activity-history-note" class="report-note activity-history-note" hidden>New practice appears in the calendar and dated reports. Your earlier progress is included in the totals above.</p>
+          <div class="report-grid activity-grid">
+            <section class="panel report calendar-report" aria-labelledby="calendar-title">
+              <div class="panel-head">
+                <h3 id="calendar-title">Practice calendar</h3>
+                <label class="report-control">Week starts
+                  <select id="week-start"><option value="1">Monday</option><option value="0">Sunday</option></select>
+                </label>
+              </div>
+              <div class="range-picker">
+                <div><button type="button" id="previous-week" class="icon-button" aria-label="Previous week" data-icon="previous"></button><button type="button" id="next-week" class="icon-button" aria-label="Next week" data-icon="next"></button></div>
+                <strong id="week-title"></strong>
+                <button type="button" id="this-week" class="mini-button">Today</button>
+              </div>
+              <div id="calendar-days" class="calendar-days"></div>
+              <div class="date-summary" id="date-summary" aria-live="polite"></div>
+            </section>
+            <section class="panel report weekly-report" aria-labelledby="weekly-title">
+              <div class="panel-head"><h3 id="weekly-title">Weekly attempts</h3><i class="report-icon" data-icon="chart"></i></div>
+              <p class="report-note">Lesson starts over the past three weeks</p>
+              <div id="attempt-bars" class="attempt-bars"></div>
+            </section>
+            <section class="panel report">
+              <div class="panel-head"><h3>Speed over time</h3><span class="report-unit">WPM</span></div>
+              <p class="report-note">Your last 10 completed runs</p>
+              <div id="speed-chart" class="chart"></div>
+            </section>
+            <section class="panel report">
+              <div class="panel-head"><h3>Key accuracy</h3><span id="observed-keys" class="report-unit"></span></div>
+              <p class="report-note">Practice with the keys you miss most often.</p>
+              <div id="key-detail"></div>
+            </section>
+            <section class="panel report wide-report" aria-labelledby="recent-title">
+              <div class="panel-head"><h3 id="recent-title">Recent attempts</h3><span class="report-unit" id="recent-count"></span></div>
+              <div id="recent-attempts"></div>
+              <button class="mini-button" id="more-attempts" type="button" hidden>Show more attempts</button>
+            </section>
+            <section class="panel report time-report" aria-labelledby="practice-time-title">
+              <div class="panel-head">
+                <h3 id="practice-time-title">Practice time breakdown</h3>
+                <label class="report-control"><span class="visually-hidden">Time breakdown interval</span>
+                  <select id="time-grain"><option value="day">Daily</option><option value="week">Weekly</option><option value="month">Monthly</option></select>
+                </label>
+              </div>
+              <p class="report-note" id="time-range"></p>
+              <div id="practice-bars" class="practice-bars"></div>
+              <p class="bar-detail" id="practice-detail" aria-live="polite"></p>
+            </section>
+            <section class="panel report rhythm-report" aria-labelledby="rhythm-title">
+              <div class="panel-head">
+                <h3 id="rhythm-title">Typing by time of day</h3>
+                <label class="report-control"><span class="visually-hidden">Time of day date range</span>
+                  <select id="rhythm-range"><option value="30">30 days</option><option value="90" selected>90 days</option><option value="365">365 days</option></select>
+                </label>
+              </div>
+              <p class="report-note">Key presses by weekday and time of day</p>
+              <div id="rhythm-grid" class="rhythm-grid"></div>
+              <p class="bar-detail" id="rhythm-detail" aria-live="polite"></p>
+            </section>
+            <section class="panel report wide-report" aria-labelledby="year-title">
+              <div class="panel-head">
+                <h3 id="year-title">Year at a glance</h3>
+                <div class="year-picker"><button type="button" id="previous-year" class="icon-button" aria-label="Previous year" data-icon="previous"></button><strong id="selected-year"></strong><button type="button" id="next-year" class="icon-button" aria-label="Next year" data-icon="next"></button></div>
+              </div>
+              <div class="year-summary"><p id="year-totals"></p><div class="heat-key" aria-label="Color shows practice time, from shorter to longer"><span>Shorter</span><i class="heat-0"></i><i class="heat-1"></i><i class="heat-2"></i><i class="heat-3"></i><span>Longer</span></div></div>
+              <div id="year-calendar" class="year-calendar"></div>
+              <p class="bar-detail" id="year-detail" aria-live="polite"></p>
+            </section>
+          </div>
+        </section>
+      </main>
+      <footer class="page-footer"><span>TypeQuest</span><span>Progress is saved on this device.</span></footer>
+    </div>
+  </div>
+</body>
+</html>
