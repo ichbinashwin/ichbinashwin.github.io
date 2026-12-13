@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Linkedin, Briefcase, GraduationCap, Award, Code, Shield, Cloud, Lock, Download, Share2, Facebook, Twitter, Globe, Lightbulb, Rocket, Menu, X } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Briefcase, GraduationCap, Award, Code, Shield, Cloud, Lock, Download, Share2, Facebook, Twitter, Globe, Lightbulb, Rocket, Menu, X, Gamepad2 } from 'lucide-react';
 
 // Type definitions
 interface Experience {
@@ -569,6 +569,8 @@ const Resume: React.FC = () => {
 
               <button
                 onClick={() => setShowMobileMenu(!showMobileMenu)}
+                aria-label="Site menu"
+                aria-expanded={showMobileMenu}
                 className="p-2 text-white hover:bg-slate-700 rounded-lg transition-all"
               >
                 {showMobileMenu ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -577,7 +579,7 @@ const Resume: React.FC = () => {
           </div>
 
           {showMobileMenu && (
-            <nav className="pb-4 space-y-2">
+            <nav className="pb-4 space-y-2" aria-label="Site navigation">
               <select
                 value={currentTheme}
                 onChange={(e) => setCurrentTheme(e.target.value)}
@@ -607,6 +609,13 @@ const Resume: React.FC = () => {
                   </button>
                 );
               })}
+              <div className="mt-3 border-t border-slate-700 pt-3" role="group" aria-labelledby="tools-menu-heading">
+                <h2 id="tools-menu-heading" className="px-4 pb-1 text-sm font-semibold text-slate-300">Tools</h2>
+                <a href="/games/index.html" className="flex items-center gap-2 rounded-lg px-4 py-3 font-medium text-slate-300 transition-colors hover:bg-slate-700 focus-visible:ring-2 focus-visible:ring-blue-400">
+                  <Gamepad2 className="h-5 w-5" aria-hidden="true" />
+                  Knobelland Games
+                </a>
+              </div>
             </nav>
           )}
         </div>

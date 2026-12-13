@@ -19,3 +19,10 @@ Open the preview at one of these URLs. [Homepage](http://127.0.0.1:4173/) · [Ty
 A push to `main` runs the deployment workflow. It builds and uploads `dist/` as the `github-pages` artifact. After the deploy job succeeds, check the [homepage](https://www.shragavi.com/) and [TypeQuest](https://www.shragavi.com/typing/). If the app URL returns 404, download the artifact from the workflow run and check for `typing/index.html`.
 
 To add another static app, put its `index.html` and assets in `public/<app-name>/`. Vite copies that directory to `dist/<app-name>/`, and the next deployment serves it at `/<app-name>/`. Use relative asset URLs so the app loads under its own directory.
+
+## Knobelland Games
+Open **Site menu → Tools → Knobelland Games** or load [the local games catalog](http://127.0.0.1:4173/games/index.html) using the Vite preview above. The public route is [www.shragavi.com/games/index.html](https://www.shragavi.com/games/index.html). If the route returns 404, look for `games/index.html` in the workflow artifact and check that the Pages deployment finished successfully.
+
+The German-language catalog has 41 original games and 100 levels per game. Each game keeps its own best result per level. A clear earns 1–3 stars based on hints used and unlocks the next level. Stars and unlocked levels last for the current page by default. Choose **Datenschutz → In diesem Browser speichern** to keep them in this browser profile across visits. The same menu turns off saving or deletes the arcade’s progress.
+
+The card list is in `public/games/catalog.js` and the level generators are in `public/games/`. Vite copies the entire directory to `dist/games/`. To smoke-test the build, open **Basic**, finish Level 1, check that Level 2 unlocks and another game starts at Level 1, then enable saving and reload to verify the result is restored.

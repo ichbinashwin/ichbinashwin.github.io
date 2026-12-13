@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6fe">
+  <meta name="description" content="Komm ins Knobelland! Spiele 41 kostenlose Rätsel wie Labyrinth, Sudoku oder Wortsuche und meistere 100 Level pro Spiel.">
+  <title>Knobelland · Shragavi</title>
+  <link rel="stylesheet" href="./arcade.css">
+  <script type="module" src="./arcade.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#" aria-label="Knobelland Spielübersicht">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span>Knobelland<small>SHRAGAVI</small></span>
+      </a>
+      <nav class="header-actions" aria-label="Knobelland">
+        <a class="home-link" href="/">Shragavi</a>
+        <button class="button button-outline" id="privacy-open" type="button"><span aria-hidden="true">◈</span> Datenschutz</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell main" id="main">
+    <section id="catalog">
+      <section class="hero" aria-labelledby="hero-title">
+        <img src="./arcade-hero.webp" alt="" width="1040" height="694" fetchpriority="high">
+        <div class="hero-copy">
+          <h1 id="hero-title">Hallo,<br><em>Knobelland!</em></h1>
+          <p>Knacke Rätsel, sammle Sterne und spiele dich bis Level 100.</p>
+          <a class="button button-dark" id="discover" href="#spiele">Spiele entdecken <span aria-hidden="true">↘</span></a>
+        </div>
+      </section>
+      <section class="collection" aria-labelledby="spiele">
+        <div class="section-title">
+          <h2 tabindex="-1" id="spiele">Wähle dein Spiel</h2>
+          <div class="total-score" id="total-score" aria-label="Sterne insgesamt"></div>
+        </div>
+        <div class="toolbar">
+          <div class="category-list" id="categories" aria-label="Spiele filtern"></div>
+          <label class="search"><span aria-hidden="true">⌕</span><input id="game-search" type="search" placeholder="Spiel suchen" aria-label="Spiel suchen"></label>
+        </div>
+        <p id="catalog-count" class="catalog-count" role="status"></p>
+        <div id="game-cards" class="cards"></div>
+      </section>
+    </section>
+    <section id="player" aria-label="Spiel" hidden></section>
+  </main>
+
+  <footer class="shell site-footer">
+    <a href="/">Shragavi</a>
+    <button id="saving-shortcut" type="button">Fortschritt in diesem Browser</button>
+  </footer>
+
+  <dialog id="privacy" aria-labelledby="privacy-title">
+    <form method="dialog" class="dialog-close"><button type="submit" class="button button-outline" aria-label="Schließen">×</button></form>
+    <span class="dialog-mark" aria-hidden="true">◈</span>
+    <h2 id="privacy-title">Deine Sterne gehören dir</h2>
+    <p>Du kannst direkt spielen. Wenn du das Speichern einschaltest, bleiben deine besten Sterne pro Level in diesem Browser. Daraus berechnet das Spiel deinen Punktestand und deine freigeschalteten Level.</p>
+    <p>Andere Personen mit demselben Browserprofil können deinen Fortschritt sehen. Das Spiel fragt nach keinem Namen und überträgt keine Spielstände. Der Hoster GitHub Pages verarbeitet beim Seitenaufruf technische Daten. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">So hostet GitHub Pages</a></p>
+    <p id="privacy-status" class="privacy-status" role="status"></p>
+    <div class="dialog-actions">
+      <button class="button button-dark" id="save-progress" type="button">In diesem Browser speichern</button>
+      <button class="button button-outline" id="session-progress" type="button">Ohne Speichern spielen</button>
+      <button class="button button-outline" id="delete-progress" type="button">Gespeicherten Fortschritt löschen</button>
+    </div>
+    <div id="delete-confirmation" hidden>
+      <p>Damit verschwinden deine Sterne und freigeschalteten Level in diesem Browser.</p>
+      <button class="button button-dark" id="confirm-delete" type="button">Jetzt löschen</button>
+      <button class="button button-outline" id="cancel-delete" type="button">Abbrechen</button>
+    </div>
+  </dialog>
+  <noscript>Schalte JavaScript ein, um Knobelland zu spielen.</noscript>
+</body>
+</html>
