@@ -1,0 +1,1636 @@
+{
+  "school": "grundschule",
+  "subject": "deutsch",
+  "grade": 2,
+  "sources": [
+    {
+      "title": "KMK · Bildungsstandards Deutsch für den Primarbereich",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Deutsch.pdf"
+    },
+    {
+      "title": "Bayern · LehrplanPLUS Deutsch 1/2",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/2/deutsch"
+    },
+    {
+      "title": "Sachsen · Grundschule Deutsch",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/908/1tblk6cNNahu0dAWKRuO"
+    }
+  ],
+  "topics": [
+    {
+      "id": "woerter",
+      "title": "Wörter ordnen und verändern",
+      "summary": "Finde Wörter im Alphabet und bilde die Mehrzahl.",
+      "subtopics": [
+        {
+          "id": "alphabet",
+          "title": "Nach dem Alphabet ordnen",
+          "summary": "Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+          "example": "Bei Ball, Bild und Boot steht Ball zuerst.",
+          "questions": [
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Apfel",
+              "explanation": "Richtig ist „Apfel“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Apfel · Birne · Kirsche",
+              "choices": [
+                "Apfel",
+                "Birne",
+                "Kirsche"
+              ],
+              "id": "alphabet-01"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Bad",
+              "explanation": "Richtig ist „Bad“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Bus · Bad · Bett",
+              "choices": [
+                "Bad",
+                "Bus",
+                "Bett"
+              ],
+              "id": "alphabet-02"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Sand",
+              "explanation": "Richtig ist „Sand“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Schuh · Sofa · Sand",
+              "choices": [
+                "Sand",
+                "Schuh",
+                "Sofa"
+              ],
+              "id": "alphabet-03"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Lampe",
+              "explanation": "Richtig ist „Lampe“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Limo · Lampe · Luft",
+              "choices": [
+                "Lampe",
+                "Limo",
+                "Luft"
+              ],
+              "id": "alphabet-04"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Dach",
+              "explanation": "Richtig ist „Dach“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Dose · Dach · Delfin",
+              "choices": [
+                "Dach",
+                "Dose",
+                "Delfin"
+              ],
+              "id": "alphabet-05"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Hand",
+              "explanation": "Richtig ist „Hand“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Hose · Hut · Hand",
+              "choices": [
+                "Hand",
+                "Hut",
+                "Hose"
+              ],
+              "id": "alphabet-06"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Ente",
+              "explanation": "Richtig ist „Ente“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Hund · Tiger · Ente",
+              "choices": [
+                "Ente",
+                "Hund",
+                "Tiger"
+              ],
+              "id": "alphabet-07"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Rad",
+              "explanation": "Richtig ist „Rad“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Regen · Rad · Rose",
+              "choices": [
+                "Rad",
+                "Regen",
+                "Rose"
+              ],
+              "id": "alphabet-08"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Feld",
+              "explanation": "Richtig ist „Feld“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Fluss · Feld · Fuchs",
+              "choices": [
+                "Feld",
+                "Fluss",
+                "Fuchs"
+              ],
+              "id": "alphabet-09"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Weg",
+              "explanation": "Richtig ist „Weg“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Wolke · Weg · Wiese",
+              "choices": [
+                "Weg",
+                "Wolke",
+                "Wiese"
+              ],
+              "id": "alphabet-10"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Tasse",
+              "explanation": "Richtig ist „Tasse“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Turm · Topf · Tasse",
+              "choices": [
+                "Tasse",
+                "Topf",
+                "Turm"
+              ],
+              "id": "alphabet-11"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Maus",
+              "explanation": "Richtig ist „Maus“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Mütze · Maus · Meer",
+              "choices": [
+                "Maus",
+                "Meer",
+                "Mütze"
+              ],
+              "id": "alphabet-12"
+            },
+            {
+              "prompt": "Welches Wort steht im Wörterbuch zuerst?",
+              "answer": "Nacht",
+              "explanation": "Richtig ist „Nacht“. Vergleiche den ersten Buchstaben. Sind diese gleich, vergleiche den zweiten.",
+              "context": "Nase · Nuss · Nacht",
+              "choices": [
+                "Nacht",
+                "Nase",
+                "Nuss"
+              ],
+              "id": "alphabet-13"
+            }
+          ]
+        },
+        {
+          "id": "mehrzahl",
+          "title": "Einzahl und Mehrzahl",
+          "summary": "Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+          "example": "Ein Baum, viele Bäume.",
+          "questions": [
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Bäume",
+              "explanation": "Richtig ist „Bäume“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Baum",
+              "choices": [
+                "Bäume",
+                "Baumen",
+                "Bäumer"
+              ],
+              "id": "mehrzahl-01"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Häuser",
+              "explanation": "Richtig ist „Häuser“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Haus",
+              "choices": [
+                "Häuser",
+                "Hausen",
+                "Häuse"
+              ],
+              "id": "mehrzahl-02"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Hunde",
+              "explanation": "Richtig ist „Hunde“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Hund",
+              "choices": [
+                "Hunde",
+                "Hünde",
+                "Hündeer"
+              ],
+              "id": "mehrzahl-03"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Katzen",
+              "explanation": "Richtig ist „Katzen“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Katze",
+              "choices": [
+                "Katzen",
+                "Katzer",
+                "Kätze"
+              ],
+              "id": "mehrzahl-04"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Bücher",
+              "explanation": "Richtig ist „Bücher“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Buch",
+              "choices": [
+                "Bücher",
+                "Buche",
+                "Buchen"
+              ],
+              "id": "mehrzahl-05"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Stühle",
+              "explanation": "Richtig ist „Stühle“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Stuhl",
+              "choices": [
+                "Stühle",
+                "Stuhle",
+                "Stuhler"
+              ],
+              "id": "mehrzahl-06"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Bälle",
+              "explanation": "Richtig ist „Bälle“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Ball",
+              "choices": [
+                "Bälle",
+                "Baller",
+                "Bällern"
+              ],
+              "id": "mehrzahl-07"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Kinder",
+              "explanation": "Richtig ist „Kinder“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Kind",
+              "choices": [
+                "Kinder",
+                "Kinde",
+                "Kindern"
+              ],
+              "id": "mehrzahl-08"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Mäuse",
+              "explanation": "Richtig ist „Mäuse“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Maus",
+              "choices": [
+                "Mäuse",
+                "Mause",
+                "Mäuser"
+              ],
+              "id": "mehrzahl-09"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Äpfel",
+              "explanation": "Richtig ist „Äpfel“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Apfel",
+              "choices": [
+                "Äpfel",
+                "Apfeln",
+                "Äpfeler"
+              ],
+              "id": "mehrzahl-10"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Tische",
+              "explanation": "Richtig ist „Tische“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Tisch",
+              "choices": [
+                "Tische",
+                "Tischer",
+                "Tïscher"
+              ],
+              "id": "mehrzahl-11"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Dosen",
+              "explanation": "Richtig ist „Dosen“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Dose",
+              "choices": [
+                "Dosen",
+                "Doser",
+                "Dösen"
+              ],
+              "id": "mehrzahl-12"
+            },
+            {
+              "prompt": "Wie lautet die Mehrzahl?",
+              "answer": "Gläser",
+              "explanation": "Richtig ist „Gläser“. Bei mehreren Dingen ändert sich oft das Namenwort. Der Begleiter in der Mehrzahl heißt „die“.",
+              "context": "Glas",
+              "choices": [
+                "Gläser",
+                "Glase",
+                "Gläse"
+              ],
+              "id": "mehrzahl-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "title": "Geschichten und Sachtexte",
+      "summary": "Finde heraus, was passiert und welche Informationen der Text nennt.",
+      "subtopics": [
+        {
+          "id": "geschichten",
+          "title": "Eine Geschichte lesen",
+          "summary": "Achte auf die Personen, ihre Handlungen und die Reihenfolge.",
+          "example": "„Zuerst suchte Kim ihre Brille. Dann fand sie sie im Ranzen.“ Gesucht wurde zuerst.",
+          "questions": [
+            {
+              "prompt": "Wo lag der Schlüssel?",
+              "answer": "Neben der Blumenvase.",
+              "explanation": "„Neben der Blumenvase.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Noah suchte seinen Schlüssel. Schließlich sah er ihn neben der Blumenvase.",
+              "choices": [
+                "Neben der Blumenvase.",
+                "Unter der Matte.",
+                "Im Schloss."
+              ],
+              "id": "geschichten-01"
+            },
+            {
+              "prompt": "Warum blieb sie drinnen?",
+              "answer": "Es regnete.",
+              "explanation": "„Es regnete.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Wegen des Regens blieb Aylin im Haus. Dort baute sie eine Höhle aus Decken.",
+              "choices": [
+                "Es regnete.",
+                "Sie wartete auf den Bus.",
+                "Ihr Fahrrad war kaputt."
+              ],
+              "id": "geschichten-02"
+            },
+            {
+              "prompt": "Was tat Toni als Nächstes?",
+              "answer": "Er stellte Teller auf den Tisch.",
+              "explanation": "„Er stellte Teller auf den Tisch.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Toni trug den Kuchen in die Küche. Danach stellte er Teller auf den Tisch.",
+              "choices": [
+                "Er stellte Teller auf den Tisch.",
+                "Er backte den Kuchen.",
+                "Er spülte die Teller ab."
+              ],
+              "id": "geschichten-03"
+            },
+            {
+              "prompt": "Wer legte sich in den Korb?",
+              "answer": "Der Kater.",
+              "explanation": "„Der Kater.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Als Mia den Korb abstellte, sprang der Kater hinein und rollte sich ein.",
+              "choices": [
+                "Der Kater.",
+                "Mia.",
+                "Ein Hund."
+              ],
+              "id": "geschichten-04"
+            },
+            {
+              "prompt": "Was malte Edi zuerst?",
+              "answer": "Einen Drachen.",
+              "explanation": "„Einen Drachen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Zuerst malte Edi einen Drachen. Dann klebte er ihm einen langen Schwanz an.",
+              "choices": [
+                "Einen Drachen.",
+                "Einen Schwanz.",
+                "Einen Baum."
+              ],
+              "id": "geschichten-05"
+            },
+            {
+              "prompt": "Welches Tier hörte Alva?",
+              "answer": "Einen Spatz.",
+              "explanation": "„Einen Spatz.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Am Wegrand hörte Alva ein Piepsen. Unter einer Bank saß ein nasser Spatz.",
+              "choices": [
+                "Einen Spatz.",
+                "Eine Maus.",
+                "Einen Igel."
+              ],
+              "id": "geschichten-06"
+            },
+            {
+              "prompt": "Wohin steckte Lea die Murmel?",
+              "answer": "In die Jackentasche.",
+              "explanation": "„In die Jackentasche.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Lea fand im Schnee eine rote Murmel. Sie steckte sie in ihre Jackentasche.",
+              "choices": [
+                "In die Jackentasche.",
+                "In ihre Mütze.",
+                "In den Stiefel."
+              ],
+              "id": "geschichten-07"
+            },
+            {
+              "prompt": "Wo warteten die Kinder?",
+              "answer": "Auf der anderen Seite des Tunnels.",
+              "explanation": "„Auf der anderen Seite des Tunnels.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Der kleine Zug fuhr in den Tunnel. Auf der anderen Seite warteten zwei Kinder.",
+              "choices": [
+                "Auf der anderen Seite des Tunnels.",
+                "Im Zug.",
+                "Vor dem Tunnel."
+              ],
+              "id": "geschichten-08"
+            },
+            {
+              "prompt": "Was blieb auf dem Tisch?",
+              "answer": "Die Farben.",
+              "explanation": "„Die Farben.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Finn packte seine Pinsel ein. Die Farben ließ er auf dem Tisch stehen.",
+              "choices": [
+                "Die Farben.",
+                "Die Pinsel.",
+                "Die Tasche."
+              ],
+              "id": "geschichten-09"
+            },
+            {
+              "prompt": "Wohin wurde der Schal gebracht?",
+              "answer": "Ins Klassenzimmer.",
+              "explanation": "„Ins Klassenzimmer.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Sam verlor seinen Schal auf dem Schulweg. Ein Kind brachte ihn ins Klassenzimmer.",
+              "choices": [
+                "Ins Klassenzimmer.",
+                "Auf den Hof.",
+                "Nach Hause."
+              ],
+              "id": "geschichten-10"
+            },
+            {
+              "prompt": "Was tat Mira vor dem Anziehen?",
+              "answer": "Sie goss die Tulpen.",
+              "explanation": "„Sie goss die Tulpen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Mira goss zuerst die Tulpen. Danach zog sie ihre Gummistiefel an.",
+              "choices": [
+                "Sie goss die Tulpen.",
+                "Sie zog die Jacke aus.",
+                "Sie fegte den Weg."
+              ],
+              "id": "geschichten-11"
+            },
+            {
+              "prompt": "Was nahm Nora mit?",
+              "answer": "Einen grünen Comic.",
+              "explanation": "„Einen grünen Comic.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Nora legte das Buch zurück. Dann nahm sie einen grünen Comic mit.",
+              "choices": [
+                "Einen grünen Comic.",
+                "Ein gelbes Buch.",
+                "Eine grüne Tasche."
+              ],
+              "id": "geschichten-12"
+            },
+            {
+              "prompt": "Was hat Amir gefangen?",
+              "answer": "Ein Blatt.",
+              "explanation": "„Ein Blatt.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Der Wind riss das Blatt vom Tisch. Amir fing es knapp vor der Tür auf.",
+              "choices": [
+                "Ein Blatt.",
+                "Einen Hut.",
+                "Eine Feder."
+              ],
+              "id": "geschichten-13"
+            }
+          ]
+        },
+        {
+          "id": "sachtexte",
+          "title": "Informationen heraussuchen",
+          "summary": "Suche im Sachtext nach Wörtern, die zur Frage passen.",
+          "example": "„Ein Jungigel verlässt das Nest nach einigen Wochen.“ Das Jungtier heißt Jungigel.",
+          "questions": [
+            {
+              "prompt": "Was lockert den Boden?",
+              "answer": "Die Gänge der Regenwürmer.",
+              "explanation": "„Die Gänge der Regenwürmer.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Regenwürmer fressen unter anderem abgestorbene Pflanzenteile. Ihre Gänge lockern den Boden.",
+              "choices": [
+                "Die Gänge der Regenwürmer.",
+                "Die Blätter der Bäume.",
+                "Das Licht der Sonne."
+              ],
+              "id": "sachtexte-01"
+            },
+            {
+              "prompt": "Was fressen viele Meisen im Winter auch?",
+              "answer": "Samen.",
+              "explanation": "„Samen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Meisen füttern ihre Jungen häufig mit Insekten. Im Winter fressen viele Meisen auch Samen.",
+              "choices": [
+                "Samen.",
+                "Brot.",
+                "Erdbeeren."
+              ],
+              "id": "sachtexte-02"
+            },
+            {
+              "prompt": "Wo lebt er gern?",
+              "answer": "In feuchten Wäldern.",
+              "explanation": "„In feuchten Wäldern.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Feuersalamander hat oft gelbe Flecken auf schwarzem Grund. Er lebt gern in feuchten Wäldern.",
+              "choices": [
+                "In feuchten Wäldern.",
+                "In trockenen Dünen.",
+                "Auf dem offenen Meer."
+              ],
+              "id": "sachtexte-03"
+            },
+            {
+              "prompt": "Was sammelt sie in der Blüte?",
+              "answer": "Nektar.",
+              "explanation": "„Nektar.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Eine Biene sammelt Nektar in einer Blüte. Dabei kann sie Blütenstaub weitertragen.",
+              "choices": [
+                "Nektar.",
+                "Sand.",
+                "Wasserpflanzen."
+              ],
+              "id": "sachtexte-04"
+            },
+            {
+              "prompt": "Wo wächst die dicke Wurzel?",
+              "answer": "Unter der Erde.",
+              "explanation": "„Unter der Erde.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Unter der Erde hat die Möhre eine dicke Wurzel. Über der Erde wachsen grüne Blätter.",
+              "choices": [
+                "Unter der Erde.",
+                "Über den Blättern.",
+                "In der Blüte."
+              ],
+              "id": "sachtexte-05"
+            },
+            {
+              "prompt": "Wo sitzen die Schwimmhäute?",
+              "answer": "Zwischen den Zehen.",
+              "explanation": "„Zwischen den Zehen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Otter schwimmt gut. Zwischen seinen Zehen sitzen Schwimmhäute.",
+              "choices": [
+                "Zwischen den Zehen.",
+                "Hinter den Ohren.",
+                "An der Schwanzspitze."
+              ],
+              "id": "sachtexte-06"
+            },
+            {
+              "prompt": "Was entsteht bei starker Kälte aus Wasser?",
+              "answer": "Eis.",
+              "explanation": "„Eis.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Wasser kann bei starker Kälte zu Eis werden. Wenn Eis warm genug wird, schmilzt es.",
+              "choices": [
+                "Eis.",
+                "Luft.",
+                "Sand."
+              ],
+              "id": "sachtexte-07"
+            },
+            {
+              "prompt": "Wer versorgt die Larven?",
+              "answer": "Die Arbeiterinnen.",
+              "explanation": "„Die Arbeiterinnen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "In einem Bienenstock wachsen viele Larven heran. Arbeiterinnen versorgen sie mit Futter.",
+              "choices": [
+                "Die Arbeiterinnen.",
+                "Die Blüten.",
+                "Die Vögel."
+              ],
+              "id": "sachtexte-08"
+            },
+            {
+              "prompt": "Was kann aus den Blüten entstehen?",
+              "answer": "Kerne.",
+              "explanation": "„Kerne.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Sonnenblumen haben viele kleine Blüten in ihrer Mitte. Aus befruchteten Blüten können Kerne entstehen.",
+              "choices": [
+                "Kerne.",
+                "Zweige.",
+                "Steine."
+              ],
+              "id": "sachtexte-09"
+            },
+            {
+              "prompt": "Woraus wächst eine junge Eiche?",
+              "answer": "Aus einer Eichel.",
+              "explanation": "„Aus einer Eichel.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Eine junge Eiche wächst aus einer Eichel. Eichelhäher tragen Eicheln oft in Verstecke.",
+              "choices": [
+                "Aus einer Eichel.",
+                "Aus einem Apfelkern.",
+                "Aus einem Ahornsamen."
+              ],
+              "id": "sachtexte-10"
+            },
+            {
+              "prompt": "Was geschieht durch einen Damm?",
+              "answer": "Wasser staut sich.",
+              "explanation": "„Wasser staut sich.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Der Biber baut Dämme aus Holz und anderen Stoffen. Ein Damm staut Wasser.",
+              "choices": [
+                "Wasser staut sich.",
+                "Wasser gefriert sofort.",
+                "Wasser wird salzig."
+              ],
+              "id": "sachtexte-11"
+            },
+            {
+              "prompt": "Wann jagen viele Arten?",
+              "answer": "Nachts.",
+              "explanation": "„Nachts.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Fledermäuse ruhen tagsüber oft in Verstecken. Viele Arten jagen nachts nach Insekten.",
+              "choices": [
+                "Nachts.",
+                "Am Mittag.",
+                "Nur im Winter."
+              ],
+              "id": "sachtexte-12"
+            },
+            {
+              "prompt": "Wo reifen die Samen?",
+              "answer": "In einer Kapsel.",
+              "explanation": "„In einer Kapsel.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Mohn blüht auf manchen Feldern und Wiesen. Seine Samen reifen in einer Kapsel.",
+              "choices": [
+                "In einer Kapsel.",
+                "In der Wurzel.",
+                "In der Erde neben der Blüte."
+              ],
+              "id": "sachtexte-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "title": "Rechtschreibung entdecken",
+      "summary": "Schreibe Namenwörter groß und verlängere Wörter als Hörprobe.",
+      "subtopics": [
+        {
+          "id": "nomen-gross",
+          "title": "Nomen großschreiben",
+          "summary": "Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+          "example": "„Im Garten steht ein Baum.“ Baum ist ein Namenwort.",
+          "questions": [
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Seil",
+              "explanation": "Richtig ist „Seil“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Das ___ liegt auf dem Boden.",
+              "choices": [
+                "Seil",
+                "seil",
+                "sEil"
+              ],
+              "id": "nomen-gross-01"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Mütze",
+              "explanation": "Richtig ist „Mütze“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Im Winter trägt Finn eine ___.",
+              "choices": [
+                "Mütze",
+                "mütze",
+                "müTze"
+              ],
+              "id": "nomen-gross-02"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Decke",
+              "explanation": "Richtig ist „Decke“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Die ___ liegt auf dem Sofa.",
+              "choices": [
+                "Decke",
+                "decke",
+                "dEcke"
+              ],
+              "id": "nomen-gross-03"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Brötchen",
+              "explanation": "Richtig ist „Brötchen“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Wir essen ein ___.",
+              "choices": [
+                "Brötchen",
+                "brötchen",
+                "brÖtchen"
+              ],
+              "id": "nomen-gross-04"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Aufgabe",
+              "explanation": "Richtig ist „Aufgabe“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Die ___ ist im Heft.",
+              "choices": [
+                "Aufgabe",
+                "aufgabe",
+                "AUfgabe"
+              ],
+              "id": "nomen-gross-05"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Baum",
+              "explanation": "Richtig ist „Baum“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Hinter dem Haus steht ein ___.",
+              "choices": [
+                "Baum",
+                "baum",
+                "bAum"
+              ],
+              "id": "nomen-gross-06"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Stern",
+              "explanation": "Richtig ist „Stern“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Noa malt einen ___.",
+              "choices": [
+                "Stern",
+                "stern",
+                "stErn"
+              ],
+              "id": "nomen-gross-07"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Stein",
+              "explanation": "Richtig ist „Stein“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Im Gras liegt ein ___.",
+              "choices": [
+                "Stein",
+                "stein",
+                "stEin"
+              ],
+              "id": "nomen-gross-08"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Katze",
+              "explanation": "Richtig ist „Katze“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Unter dem Tisch sitzt eine ___.",
+              "choices": [
+                "Katze",
+                "katze",
+                "katZe"
+              ],
+              "id": "nomen-gross-09"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Fahrrad",
+              "explanation": "Richtig ist „Fahrrad“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Auf dem Weg fährt ein ___.",
+              "choices": [
+                "Fahrrad",
+                "fahrrad",
+                "fahrRad"
+              ],
+              "id": "nomen-gross-10"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Stift",
+              "explanation": "Richtig ist „Stift“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Ich schreibe mit einem ___.",
+              "choices": [
+                "Stift",
+                "stift",
+                "sTift"
+              ],
+              "id": "nomen-gross-11"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Vorhang",
+              "explanation": "Richtig ist „Vorhang“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Am Fenster hängt ein ___.",
+              "choices": [
+                "Vorhang",
+                "vorhang",
+                "vorHang"
+              ],
+              "id": "nomen-gross-12"
+            },
+            {
+              "prompt": "Wie schreibst du das Wort in der Lücke?",
+              "answer": "Flasche",
+              "explanation": "Richtig ist „Flasche“. Namenwörter werden großgeschrieben. Ein Begleiter wie „der“, „die“, „das“ oder „ein“ ist ein Hinweis.",
+              "context": "Die ___ ist heute leer.",
+              "choices": [
+                "Flasche",
+                "flasche",
+                "flAsche"
+              ],
+              "id": "nomen-gross-13"
+            }
+          ]
+        },
+        {
+          "id": "verlaengern",
+          "title": "Endlaute durch Verlängern",
+          "summary": "Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+          "example": "Bei „Hunde“ hörst du d. Deshalb schreibt man „Hund“.",
+          "questions": [
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Hund",
+              "explanation": "Richtig ist „Hund“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Hunde",
+              "choices": [
+                "Hund",
+                "Hunt",
+                "Huntt"
+              ],
+              "id": "verlaengern-01"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Korb",
+              "explanation": "Richtig ist „Korb“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Körbe",
+              "choices": [
+                "Korb",
+                "Korp",
+                "Korpp"
+              ],
+              "id": "verlaengern-02"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Berg",
+              "explanation": "Richtig ist „Berg“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Berge",
+              "choices": [
+                "Berg",
+                "Berk",
+                "Berck"
+              ],
+              "id": "verlaengern-03"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Bad",
+              "explanation": "Richtig ist „Bad“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Bäder",
+              "choices": [
+                "Bad",
+                "Bat",
+                "Batt"
+              ],
+              "id": "verlaengern-04"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Tag",
+              "explanation": "Richtig ist „Tag“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Tage",
+              "choices": [
+                "Tag",
+                "Tak",
+                "Tack"
+              ],
+              "id": "verlaengern-05"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Rad",
+              "explanation": "Richtig ist „Rad“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Räder",
+              "choices": [
+                "Rad",
+                "Rat",
+                "Radd"
+              ],
+              "id": "verlaengern-06"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Brot",
+              "explanation": "Richtig ist „Brot“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Brote",
+              "choices": [
+                "Brot",
+                "Brod",
+                "Brodt"
+              ],
+              "id": "verlaengern-07"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Stab",
+              "explanation": "Richtig ist „Stab“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Stäbe",
+              "choices": [
+                "Stab",
+                "Stap",
+                "Stapp"
+              ],
+              "id": "verlaengern-08"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Kreis",
+              "explanation": "Richtig ist „Kreis“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Kreise",
+              "choices": [
+                "Kreis",
+                "Kreiss",
+                "Kreiß"
+              ],
+              "id": "verlaengern-09"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Zug",
+              "explanation": "Richtig ist „Zug“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Züge",
+              "choices": [
+                "Zug",
+                "Zuk",
+                "Zuck"
+              ],
+              "id": "verlaengern-10"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Grab",
+              "explanation": "Richtig ist „Grab“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Gräber",
+              "choices": [
+                "Grab",
+                "Grap",
+                "Grapp"
+              ],
+              "id": "verlaengern-11"
+            },
+            {
+              "prompt": "Wie wird die kurze Form richtig geschrieben?",
+              "answer": "Bild",
+              "explanation": "Richtig ist „Bild“. Bei manchen Wörtern klingt das Ende härter. Sprich eine verlängerte Form und höre auf den Laut dahinter.",
+              "context": "die Bilder",
+              "choices": [
+                "Bild",
+                "Bilt",
+                "Bildt"
+              ],
+              "id": "verlaengern-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprache",
+      "title": "Wörter und Zeitformen",
+      "summary": "Erkenne Verben und unterscheide Jetzt von Früher.",
+      "subtopics": [
+        {
+          "id": "verben",
+          "title": "Tunwörter finden",
+          "summary": "Verben zeigen etwa, was jemand tut oder was geschieht.",
+          "example": "In „Mia singt laut.“ ist „singt“ das Verb.",
+          "questions": [
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "bellt",
+              "explanation": "Richtig ist „bellt“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Der Hund bellt laut.",
+              "choices": [
+                "bellt",
+                "Hund",
+                "laut"
+              ],
+              "id": "verben-01"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "malt",
+              "explanation": "Richtig ist „malt“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Eli malt einen Drachen.",
+              "choices": [
+                "malt",
+                "Eli",
+                "Drachen"
+              ],
+              "id": "verben-02"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "liest",
+              "explanation": "Richtig ist „liest“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Toni liest ein dickes Buch.",
+              "choices": [
+                "liest",
+                "dickes",
+                "Buch"
+              ],
+              "id": "verben-03"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "weht",
+              "explanation": "Richtig ist „weht“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Der Wind weht stark.",
+              "choices": [
+                "weht",
+                "Wind",
+                "stark"
+              ],
+              "id": "verben-04"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "hüpft",
+              "explanation": "Richtig ist „hüpft“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Mara hüpft über die Pfütze.",
+              "choices": [
+                "hüpft",
+                "Mara",
+                "Pfütze"
+              ],
+              "id": "verben-05"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "schwimmt",
+              "explanation": "Richtig ist „schwimmt“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Die Ente schwimmt im Teich.",
+              "choices": [
+                "schwimmt",
+                "Ente",
+                "Teich"
+              ],
+              "id": "verben-06"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "findet",
+              "explanation": "Richtig ist „findet“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Jona findet eine Muschel.",
+              "choices": [
+                "findet",
+                "Jona",
+                "Muschel"
+              ],
+              "id": "verben-07"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "rechnet",
+              "explanation": "Richtig ist „rechnet“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Lena rechnet im Heft.",
+              "choices": [
+                "rechnet",
+                "Lena",
+                "Heft"
+              ],
+              "id": "verben-08"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "fährt",
+              "explanation": "Richtig ist „fährt“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Der Zug fährt schnell.",
+              "choices": [
+                "fährt",
+                "Zug",
+                "schnell"
+              ],
+              "id": "verben-09"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "kocht",
+              "explanation": "Richtig ist „kocht“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Opa kocht eine Suppe.",
+              "choices": [
+                "kocht",
+                "Opa",
+                "Suppe"
+              ],
+              "id": "verben-10"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "tanzt",
+              "explanation": "Richtig ist „tanzt“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Ida tanzt im Kreis.",
+              "choices": [
+                "tanzt",
+                "Ida",
+                "Kreis"
+              ],
+              "id": "verben-11"
+            },
+            {
+              "prompt": "Welches Wort ist hier ein Verb?",
+              "answer": "tickt",
+              "explanation": "Richtig ist „tickt“. Verben zeigen etwa, was jemand tut oder was geschieht.",
+              "context": "Die kleine Uhr tickt.",
+              "choices": [
+                "tickt",
+                "kleine",
+                "Uhr"
+              ],
+              "id": "verben-12"
+            }
+          ]
+        },
+        {
+          "id": "zeitformen",
+          "title": "Jetzt oder früher",
+          "summary": "Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+          "example": "„Ich lese.“ passiert jetzt. „Ich las.“ erzählt von früher.",
+          "questions": [
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "lief",
+              "explanation": "Richtig ist „lief“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Gestern ___ ich sehr schnell nach Hause.",
+              "choices": [
+                "lief",
+                "laufe",
+                "läufst"
+              ],
+              "id": "zeitformen-01"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "malt",
+              "explanation": "Richtig ist „malt“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Gerade ___ Timo ein Bild.",
+              "choices": [
+                "malt",
+                "malte",
+                "malen"
+              ],
+              "id": "zeitformen-02"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "schrieb",
+              "explanation": "Richtig ist „schrieb“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Vor einer Woche ___ Mira einen Brief.",
+              "choices": [
+                "schrieb",
+                "schreibt",
+                "schreibst"
+              ],
+              "id": "zeitformen-03"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "tanzen",
+              "explanation": "Richtig ist „tanzen“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Jetzt ___ wir im Kreis.",
+              "choices": [
+                "tanzen",
+                "tanzten",
+                "tanzt"
+              ],
+              "id": "zeitformen-04"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "schwamm",
+              "explanation": "Richtig ist „schwamm“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Gestern ___ Pia im Teich.",
+              "choices": [
+                "schwamm",
+                "schwimmt",
+                "schwimmst"
+              ],
+              "id": "zeitformen-05"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "lese",
+              "explanation": "Richtig ist „lese“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Heute ___ ich ein Buch.",
+              "choices": [
+                "lese",
+                "las",
+                "liest"
+              ],
+              "id": "zeitformen-06"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "erzählte",
+              "explanation": "Richtig ist „erzählte“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Damals ___ der Vater oft Geschichten.",
+              "choices": [
+                "erzählte",
+                "erzählt",
+                "erzählen"
+              ],
+              "id": "zeitformen-07"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "weht",
+              "explanation": "Richtig ist „weht“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Gerade ___ der Wind besonders stark.",
+              "choices": [
+                "weht",
+                "wehte",
+                "wehen"
+              ],
+              "id": "zeitformen-08"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "wohnte",
+              "explanation": "Richtig ist „wohnte“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Früher ___ Oma in einem Dorf.",
+              "choices": [
+                "wohnte",
+                "wohnt",
+                "wohnen"
+              ],
+              "id": "zeitformen-09"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "singst",
+              "explanation": "Richtig ist „singst“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Jetzt ___ du ein Lied.",
+              "choices": [
+                "singst",
+                "sangst",
+                "singen"
+              ],
+              "id": "zeitformen-10"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "kochten",
+              "explanation": "Richtig ist „kochten“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Gestern ___ wir die Suppe gemeinsam.",
+              "choices": [
+                "kochten",
+                "kochen",
+                "kocht"
+              ],
+              "id": "zeitformen-11"
+            },
+            {
+              "prompt": "Welche Verbform passt zu diesem Satz?",
+              "answer": "putze",
+              "explanation": "Richtig ist „putze“. Das Verb kann anzeigen, wann etwas passiert. „Läuft“ gehört zur Gegenwart und „lief“ zur Vergangenheit.",
+              "context": "Im Moment ___ ich meine Schuhe.",
+              "choices": [
+                "putze",
+                "putzte",
+                "putzt"
+              ],
+              "id": "zeitformen-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mitteilen",
+      "title": "Erzählen und Nachrichten schreiben",
+      "summary": "Bringe Ereignisse in eine Reihenfolge und sprich Menschen passend an.",
+      "subtopics": [
+        {
+          "id": "erzaehlen",
+          "title": "Eine Reihenfolge erkennen",
+          "summary": "Wörter wie „zuerst“, „danach“ und „zuletzt“ helfen beim Ordnen.",
+          "example": "Zuerst male ich, danach räume ich die Farben weg.",
+          "questions": [
+            {
+              "prompt": "Was geschah unmittelbar vor dem Backen?",
+              "answer": "Nino rührte den Teig.",
+              "explanation": "„Nino rührte den Teig.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Zuerst wurden die Zutaten geholt. Danach rührte Nino den Teig. Zuletzt kam der Kuchen in den Ofen.",
+              "choices": [
+                "Nino rührte den Teig.",
+                "Die Zutaten wurden geholt.",
+                "Der Kuchen war schon fertig."
+              ],
+              "id": "erzaehlen-01"
+            },
+            {
+              "prompt": "Was geschah als Erstes?",
+              "answer": "Mara legte die Jacke ab.",
+              "explanation": "„Mara legte die Jacke ab.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Zuerst legte Mara ihre Jacke ab. Danach setzte sie sich. Zuletzt öffnete sie das Buch.",
+              "choices": [
+                "Mara legte die Jacke ab.",
+                "Sie öffnete das Buch.",
+                "Sie setzte sich."
+              ],
+              "id": "erzaehlen-02"
+            },
+            {
+              "prompt": "Was geschah als Zweites?",
+              "answer": "Er wischte den Tisch ab.",
+              "explanation": "„Er wischte den Tisch ab.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Edi räumte zuerst das Papier weg. Dann wischte er den Tisch ab.",
+              "choices": [
+                "Er wischte den Tisch ab.",
+                "Er räumte das Papier weg.",
+                "Er holte einen Stuhl."
+              ],
+              "id": "erzaehlen-03"
+            },
+            {
+              "prompt": "Was passierte später?",
+              "answer": "Sie hängte das Schild an die Tür.",
+              "explanation": "„Sie hängte das Schild an die Tür.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Erst bastelte Lea ein Schild, später hängte sie es an die Tür.",
+              "choices": [
+                "Sie hängte das Schild an die Tür.",
+                "Sie bastelte das Schild.",
+                "Sie öffnete das Fenster."
+              ],
+              "id": "erzaehlen-04"
+            },
+            {
+              "prompt": "Was war vorher in der Vase?",
+              "answer": "Wasser.",
+              "explanation": "„Wasser.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Erst füllte Jose Wasser ein. Dann gab er die Blumen in die Vase.",
+              "choices": [
+                "Wasser.",
+                "Blumen.",
+                "Murmeln."
+              ],
+              "id": "erzaehlen-05"
+            },
+            {
+              "prompt": "Welches Kleidungsstück kam als Zweites?",
+              "answer": "Die Jacke.",
+              "explanation": "„Die Jacke.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Zuerst band Chi die Schuhe. Danach zog Chi die Jacke an.",
+              "choices": [
+                "Die Jacke.",
+                "Die Schuhe.",
+                "Der Schal."
+              ],
+              "id": "erzaehlen-06"
+            },
+            {
+              "prompt": "Was war der letzte Schritt?",
+              "answer": "Einen Namen schreiben.",
+              "explanation": "„Einen Namen schreiben.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Sam fand ein Blatt. Als Nächstes suchte Sam einen Stift. Am Schluss schrieb Sam einen Namen.",
+              "choices": [
+                "Einen Namen schreiben.",
+                "Ein Blatt finden.",
+                "Einen Stift suchen."
+              ],
+              "id": "erzaehlen-07"
+            },
+            {
+              "prompt": "Wohin ging die Karte zuletzt?",
+              "answer": "Zu Bo.",
+              "explanation": "„Zu Bo.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Mila malte Plätzchen auf eine Einladung. Später brachte sie die Karte zu Bo.",
+              "choices": [
+                "Zu Bo.",
+                "In den Ofen.",
+                "Zur Bäckerei."
+              ],
+              "id": "erzaehlen-08"
+            },
+            {
+              "prompt": "Was bemerkte Elif zuerst?",
+              "answer": "Das Miauen.",
+              "explanation": "„Das Miauen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Zuerst hörte Elif das Miauen. Dann entdeckte sie die Katze auf dem Zaun.",
+              "choices": [
+                "Das Miauen.",
+                "Den Zaun.",
+                "Den Napf."
+              ],
+              "id": "erzaehlen-09"
+            },
+            {
+              "prompt": "Was tat Ben nach dem Lesen?",
+              "answer": "Er erzählte davon.",
+              "explanation": "„Er erzählte davon.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ben wählte ein Buch, las das erste Kapitel und erzählte davon.",
+              "choices": [
+                "Er erzählte davon.",
+                "Er wählte das Buch.",
+                "Er begann das erste Kapitel."
+              ],
+              "id": "erzaehlen-10"
+            },
+            {
+              "prompt": "Was holte Ali zuletzt?",
+              "answer": "Eine Gießkanne.",
+              "explanation": "„Eine Gießkanne.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Zuerst ging Ali in den Garten. Zum Schluss holte er eine Gießkanne aus dem Schuppen.",
+              "choices": [
+                "Eine Gießkanne.",
+                "Eine Schaufel.",
+                "Eine Tasche."
+              ],
+              "id": "erzaehlen-11"
+            },
+            {
+              "prompt": "Was geschah nach dem Spiel?",
+              "answer": "Der Ball kam in die Kiste.",
+              "explanation": "„Der Ball kam in die Kiste.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Vor dem Spiel nahm Kaya einen Ball. Nach dem Spiel legte Kaya ihn in die Kiste.",
+              "choices": [
+                "Der Ball kam in die Kiste.",
+                "Kaya nahm den Ball.",
+                "Das Spiel begann."
+              ],
+              "id": "erzaehlen-12"
+            }
+          ]
+        },
+        {
+          "id": "nachrichten",
+          "title": "Kurze Nachrichten schreiben",
+          "summary": "Sag deutlich, an wen du schreibst und was die Person wissen soll.",
+          "example": "„Liebe Sara, wir treffen uns um vier am Tor. Viele Grüße, Sami“ nennt Person, Zeit und Ort.",
+          "questions": [
+            {
+              "prompt": "Welche Anrede passt?",
+              "answer": "Liebe Oma,",
+              "explanation": "„Liebe Oma,“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du schreibst eine freundliche Nachricht an Oma.",
+              "choices": [
+                "Liebe Oma,",
+                "Viele Grüße, Ben",
+                "Bis morgen!"
+              ],
+              "id": "nachrichten-01"
+            },
+            {
+              "prompt": "Welcher Satz nennt Zeit und Ort?",
+              "answer": "Komm um drei Uhr zu mir nach Hause.",
+              "explanation": "„Komm um drei Uhr zu mir nach Hause.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du willst Eli zum Spielen einladen.",
+              "choices": [
+                "Komm um drei Uhr zu mir nach Hause.",
+                "Wir könnten bald spielen.",
+                "Ich mag Spiele."
+              ],
+              "id": "nachrichten-02"
+            },
+            {
+              "prompt": "Was passt ans Ende?",
+              "answer": "Viele Grüße, Mira",
+              "explanation": "„Viele Grüße, Mira“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Am Ende deiner Nachricht willst du dich verabschieden.",
+              "choices": [
+                "Viele Grüße, Mira",
+                "Lieber Niko,",
+                "Eine Nachricht"
+              ],
+              "id": "nachrichten-03"
+            },
+            {
+              "prompt": "Was ist eine klare Nachricht?",
+              "answer": "Ich bringe deinen Ball morgen zur Schule.",
+              "explanation": "„Ich bringe deinen Ball morgen zur Schule.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du schreibst Tom und möchtest einen geliehenen Ball zurückgeben.",
+              "choices": [
+                "Ich bringe deinen Ball morgen zur Schule.",
+                "Der Ball ist rund.",
+                "Mein Heft ist blau."
+              ],
+              "id": "nachrichten-04"
+            },
+            {
+              "prompt": "Für wen ist der Brief?",
+              "answer": "Für Ana.",
+              "explanation": "„Für Ana.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Dein Brief beginnt mit „Liebe Ana,“.",
+              "choices": [
+                "Für Ana.",
+                "Für alle Kinder.",
+                "Für den Briefträger."
+              ],
+              "id": "nachrichten-05"
+            },
+            {
+              "prompt": "Welche Nachricht ist hilfreich?",
+              "answer": "Ich komme heute um fünf statt um vier.",
+              "explanation": "„Ich komme heute um fünf statt um vier.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du sagst Opa Bescheid, dass du später kommst.",
+              "choices": [
+                "Ich komme heute um fünf statt um vier.",
+                "Heute oder morgen vielleicht.",
+                "Ich komme irgendwann."
+              ],
+              "id": "nachrichten-06"
+            },
+            {
+              "prompt": "Welcher Satz passt?",
+              "answer": "Danke für das Buch.",
+              "explanation": "„Danke für das Buch.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du möchtest dich für ein Geschenk bedanken.",
+              "choices": [
+                "Danke für das Buch.",
+                "Gib mir das Buch.",
+                "Wo ist das Buch?"
+              ],
+              "id": "nachrichten-07"
+            },
+            {
+              "prompt": "Welche Angabe bezeichnet eine Uhrzeit?",
+              "answer": "Um 16 Uhr.",
+              "explanation": "„Um 16 Uhr.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du sollst eine Uhrzeit für das Treffen schreiben.",
+              "choices": [
+                "Um 16 Uhr.",
+                "Im Garten.",
+                "Mit dem Rad."
+              ],
+              "id": "nachrichten-08"
+            },
+            {
+              "prompt": "Welcher Satz nennt einen Ort?",
+              "answer": "Ich warte am Eingang der Bibliothek.",
+              "explanation": "„Ich warte am Eingang der Bibliothek.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du schreibst einer Freundin, wo du auf sie wartest.",
+              "choices": [
+                "Ich warte am Eingang der Bibliothek.",
+                "Ich warte später.",
+                "Ich warte geduldig."
+              ],
+              "id": "nachrichten-09"
+            },
+            {
+              "prompt": "Was zeigt eindeutig, von wem sie kommt?",
+              "answer": "Viele Grüße, Leni",
+              "explanation": "„Viele Grüße, Leni“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du möchtest einen Namen unter deine Nachricht setzen.",
+              "choices": [
+                "Viele Grüße, Leni",
+                "Liebe Mara,",
+                "Alles Gute!"
+              ],
+              "id": "nachrichten-10"
+            },
+            {
+              "prompt": "Welcher Satz passt?",
+              "answer": "Wo treffen wir uns?",
+              "explanation": "„Wo treffen wir uns?“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Die Nachricht soll nach einem Treffpunkt fragen.",
+              "choices": [
+                "Wo treffen wir uns?",
+                "Ich freue mich.",
+                "Der Bus ist rot."
+              ],
+              "id": "nachrichten-11"
+            },
+            {
+              "prompt": "Welche Information gehört in die Einladung?",
+              "answer": "Wann und wo das Fest stattfindet.",
+              "explanation": "„Wann und wo das Fest stattfindet.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du lädst jemanden zu deinem Geburtstag ein.",
+              "choices": [
+                "Wann und wo das Fest stattfindet.",
+                "Welche Schuhe du letztes Jahr hattest.",
+                "Die Namen aller Figuren aus deinem Buch."
+              ],
+              "id": "nachrichten-12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

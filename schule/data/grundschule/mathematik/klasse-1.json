@@ -1,0 +1,1208 @@
+{
+  "school": "grundschule",
+  "subject": "mathematik",
+  "grade": 1,
+  "sources": [
+    {
+      "title": "KMK · Bildungsstandards Mathematik für den Primarbereich",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf"
+    },
+    {
+      "title": "Bayern · LehrplanPLUS Mathematik 1/2",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/1/mathematik"
+    },
+    {
+      "title": "Sachsen · Grundschule Mathematik",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/912/Mpk0iAibe4ONjV3PndYR"
+    }
+  ],
+  "topics": [
+    {
+      "id": "zahlen",
+      "title": "Zahlen bis 20",
+      "summary": "Zahlen verstehen, ordnen und auf dem Zahlenstrahl einordnen.",
+      "subtopics": [
+        {
+          "id": "zahlen-erkennen",
+          "title": "Nachbarzahlen",
+          "summary": "Zähle jeweils einen Schritt vor oder zurück.",
+          "example": "Vor 9 kommt die 8. Nach 9 kommt die 10.",
+          "questions": [
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt vor 3?",
+              "answer": "2",
+              "explanation": "Zähle von 3 aus einen Schritt zurück.",
+              "id": "zahlen-erkennen-01"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt nach 4?",
+              "answer": "5",
+              "explanation": "Zähle von 4 aus einen Schritt weiter.",
+              "id": "zahlen-erkennen-02"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt vor 5?",
+              "answer": "4",
+              "explanation": "Zähle von 5 aus einen Schritt zurück.",
+              "id": "zahlen-erkennen-03"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt nach 6?",
+              "answer": "7",
+              "explanation": "Zähle von 6 aus einen Schritt weiter.",
+              "id": "zahlen-erkennen-04"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt vor 7?",
+              "answer": "6",
+              "explanation": "Zähle von 7 aus einen Schritt zurück.",
+              "id": "zahlen-erkennen-05"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt nach 8?",
+              "answer": "9",
+              "explanation": "Zähle von 8 aus einen Schritt weiter.",
+              "id": "zahlen-erkennen-06"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt vor 9?",
+              "answer": "8",
+              "explanation": "Zähle von 9 aus einen Schritt zurück.",
+              "id": "zahlen-erkennen-07"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt nach 10?",
+              "answer": "11",
+              "explanation": "Zähle von 10 aus einen Schritt weiter.",
+              "id": "zahlen-erkennen-08"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt vor 11?",
+              "answer": "10",
+              "explanation": "Zähle von 11 aus einen Schritt zurück.",
+              "id": "zahlen-erkennen-09"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt nach 12?",
+              "answer": "13",
+              "explanation": "Zähle von 12 aus einen Schritt weiter.",
+              "id": "zahlen-erkennen-10"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt vor 13?",
+              "answer": "12",
+              "explanation": "Zähle von 13 aus einen Schritt zurück.",
+              "id": "zahlen-erkennen-11"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt nach 14?",
+              "answer": "15",
+              "explanation": "Zähle von 14 aus einen Schritt weiter.",
+              "id": "zahlen-erkennen-12"
+            },
+            {
+              "prompt": "Welche Zahl kommt beim Zählen direkt vor 15?",
+              "answer": "14",
+              "explanation": "Zähle von 15 aus einen Schritt zurück.",
+              "id": "zahlen-erkennen-13"
+            }
+          ]
+        },
+        {
+          "id": "zahlen-einordnen",
+          "title": "Zahlen vergleichen",
+          "summary": "Mit <, > und = zeigst du, wie zwei Zahlen zueinander stehen.",
+          "example": "8 < 12 bedeutet: 8 ist kleiner als 12.",
+          "questions": [
+            {
+              "prompt": "Welches Zeichen passt zwischen 3 und 17?",
+              "answer": "<",
+              "explanation": "3 ist kleiner als 17.",
+              "choices": [
+                "<",
+                ">",
+                "="
+              ],
+              "id": "zahlen-einordnen-01"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 4 und 16?",
+              "answer": "<",
+              "explanation": "4 ist kleiner als 16.",
+              "choices": [
+                "<",
+                ">",
+                "="
+              ],
+              "id": "zahlen-einordnen-02"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 5 und 15?",
+              "answer": "<",
+              "explanation": "5 ist kleiner als 15.",
+              "choices": [
+                "<",
+                ">",
+                "="
+              ],
+              "id": "zahlen-einordnen-03"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 6 und 14?",
+              "answer": "<",
+              "explanation": "6 ist kleiner als 14.",
+              "choices": [
+                "<",
+                ">",
+                "="
+              ],
+              "id": "zahlen-einordnen-04"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 7 und 13?",
+              "answer": "<",
+              "explanation": "7 ist kleiner als 13.",
+              "choices": [
+                "<",
+                ">",
+                "="
+              ],
+              "id": "zahlen-einordnen-05"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 8 und 12?",
+              "answer": "<",
+              "explanation": "8 ist kleiner als 12.",
+              "choices": [
+                "<",
+                ">",
+                "="
+              ],
+              "id": "zahlen-einordnen-06"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 9 und 11?",
+              "answer": "<",
+              "explanation": "9 ist kleiner als 11.",
+              "choices": [
+                "<",
+                ">",
+                "="
+              ],
+              "id": "zahlen-einordnen-07"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 10 und 10?",
+              "answer": "=",
+              "explanation": "10 und 10 sind gleich.",
+              "choices": [
+                "=",
+                "<",
+                ">"
+              ],
+              "id": "zahlen-einordnen-08"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 11 und 9?",
+              "answer": ">",
+              "explanation": "9 ist kleiner als 11.",
+              "choices": [
+                ">",
+                "<",
+                "="
+              ],
+              "id": "zahlen-einordnen-09"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 12 und 8?",
+              "answer": ">",
+              "explanation": "8 ist kleiner als 12.",
+              "choices": [
+                ">",
+                "<",
+                "="
+              ],
+              "id": "zahlen-einordnen-10"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 13 und 7?",
+              "answer": ">",
+              "explanation": "7 ist kleiner als 13.",
+              "choices": [
+                ">",
+                "<",
+                "="
+              ],
+              "id": "zahlen-einordnen-11"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 14 und 6?",
+              "answer": ">",
+              "explanation": "6 ist kleiner als 14.",
+              "choices": [
+                ">",
+                "<",
+                "="
+              ],
+              "id": "zahlen-einordnen-12"
+            },
+            {
+              "prompt": "Welches Zeichen passt zwischen 15 und 5?",
+              "answer": ">",
+              "explanation": "5 ist kleiner als 15.",
+              "choices": [
+                ">",
+                "<",
+                "="
+              ],
+              "id": "zahlen-einordnen-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rechnen",
+      "title": "Plus und Minus",
+      "summary": "Rechenaufgaben lösen und das Ergebnis prüfen.",
+      "subtopics": [
+        {
+          "id": "plus-minus",
+          "title": "Plus rechnen",
+          "summary": "Bei Plus kommen Mengen dazu.",
+          "example": "5 + 3 ergibt 8.",
+          "questions": [
+            {
+              "prompt": "2 + 2 = ?",
+              "answer": "4",
+              "explanation": "Starte bei 2 und zähle 2 weiter.",
+              "id": "plus-minus-01"
+            },
+            {
+              "prompt": "3 + 3 = ?",
+              "answer": "6",
+              "explanation": "Starte bei 3 und zähle 3 weiter.",
+              "id": "plus-minus-02"
+            },
+            {
+              "prompt": "4 + 4 = ?",
+              "answer": "8",
+              "explanation": "Starte bei 4 und zähle 4 weiter.",
+              "id": "plus-minus-03"
+            },
+            {
+              "prompt": "5 + 5 = ?",
+              "answer": "10",
+              "explanation": "Starte bei 5 und zähle 5 weiter.",
+              "id": "plus-minus-04"
+            },
+            {
+              "prompt": "6 + 2 = ?",
+              "answer": "8",
+              "explanation": "Starte bei 6 und zähle 2 weiter.",
+              "id": "plus-minus-05"
+            },
+            {
+              "prompt": "7 + 3 = ?",
+              "answer": "10",
+              "explanation": "Starte bei 7 und zähle 3 weiter.",
+              "id": "plus-minus-06"
+            },
+            {
+              "prompt": "8 + 4 = ?",
+              "answer": "12",
+              "explanation": "Starte bei 8 und zähle 4 weiter.",
+              "id": "plus-minus-07"
+            },
+            {
+              "prompt": "9 + 5 = ?",
+              "answer": "14",
+              "explanation": "Starte bei 9 und zähle 5 weiter.",
+              "id": "plus-minus-08"
+            },
+            {
+              "prompt": "10 + 2 = ?",
+              "answer": "12",
+              "explanation": "Starte bei 10 und zähle 2 weiter.",
+              "id": "plus-minus-09"
+            },
+            {
+              "prompt": "11 + 3 = ?",
+              "answer": "14",
+              "explanation": "Starte bei 11 und zähle 3 weiter.",
+              "id": "plus-minus-10"
+            },
+            {
+              "prompt": "12 + 4 = ?",
+              "answer": "16",
+              "explanation": "Starte bei 12 und zähle 4 weiter.",
+              "id": "plus-minus-11"
+            },
+            {
+              "prompt": "13 + 5 = ?",
+              "answer": "18",
+              "explanation": "Starte bei 13 und zähle 5 weiter.",
+              "id": "plus-minus-12"
+            },
+            {
+              "prompt": "14 + 2 = ?",
+              "answer": "16",
+              "explanation": "Starte bei 14 und zähle 2 weiter.",
+              "id": "plus-minus-13"
+            }
+          ]
+        },
+        {
+          "id": "umkehren",
+          "title": "Minus in Geschichten",
+          "summary": "Wenn du etwas wegnimmst, rechnest du Minus.",
+          "example": "Von 9 Stiften gehen 2 weg. 9 − 2 ergibt 7.",
+          "questions": [
+            {
+              "prompt": "6 Murmeln liegen in einer Schachtel. Du nimmst 2 weg. Wie viele bleiben?",
+              "answer": "4",
+              "explanation": "Du rechnest 6 − 2 = 4.",
+              "id": "umkehren-01"
+            },
+            {
+              "prompt": "7 Murmeln liegen in einer Schachtel. Du nimmst 3 weg. Wie viele bleiben?",
+              "answer": "4",
+              "explanation": "Du rechnest 7 − 3 = 4.",
+              "id": "umkehren-02"
+            },
+            {
+              "prompt": "8 Murmeln liegen in einer Schachtel. Du nimmst 4 weg. Wie viele bleiben?",
+              "answer": "4",
+              "explanation": "Du rechnest 8 − 4 = 4.",
+              "id": "umkehren-03"
+            },
+            {
+              "prompt": "9 Murmeln liegen in einer Schachtel. Du nimmst 5 weg. Wie viele bleiben?",
+              "answer": "4",
+              "explanation": "Du rechnest 9 − 5 = 4.",
+              "id": "umkehren-04"
+            },
+            {
+              "prompt": "10 Murmeln liegen in einer Schachtel. Du nimmst 2 weg. Wie viele bleiben?",
+              "answer": "8",
+              "explanation": "Du rechnest 10 − 2 = 8.",
+              "id": "umkehren-05"
+            },
+            {
+              "prompt": "11 Murmeln liegen in einer Schachtel. Du nimmst 3 weg. Wie viele bleiben?",
+              "answer": "8",
+              "explanation": "Du rechnest 11 − 3 = 8.",
+              "id": "umkehren-06"
+            },
+            {
+              "prompt": "12 Murmeln liegen in einer Schachtel. Du nimmst 4 weg. Wie viele bleiben?",
+              "answer": "8",
+              "explanation": "Du rechnest 12 − 4 = 8.",
+              "id": "umkehren-07"
+            },
+            {
+              "prompt": "13 Murmeln liegen in einer Schachtel. Du nimmst 5 weg. Wie viele bleiben?",
+              "answer": "8",
+              "explanation": "Du rechnest 13 − 5 = 8.",
+              "id": "umkehren-08"
+            },
+            {
+              "prompt": "14 Murmeln liegen in einer Schachtel. Du nimmst 2 weg. Wie viele bleiben?",
+              "answer": "12",
+              "explanation": "Du rechnest 14 − 2 = 12.",
+              "id": "umkehren-09"
+            },
+            {
+              "prompt": "15 Murmeln liegen in einer Schachtel. Du nimmst 3 weg. Wie viele bleiben?",
+              "answer": "12",
+              "explanation": "Du rechnest 15 − 3 = 12.",
+              "id": "umkehren-10"
+            },
+            {
+              "prompt": "16 Murmeln liegen in einer Schachtel. Du nimmst 4 weg. Wie viele bleiben?",
+              "answer": "12",
+              "explanation": "Du rechnest 16 − 4 = 12.",
+              "id": "umkehren-11"
+            },
+            {
+              "prompt": "17 Murmeln liegen in einer Schachtel. Du nimmst 5 weg. Wie viele bleiben?",
+              "answer": "12",
+              "explanation": "Du rechnest 17 − 5 = 12.",
+              "id": "umkehren-12"
+            },
+            {
+              "prompt": "18 Murmeln liegen in einer Schachtel. Du nimmst 2 weg. Wie viele bleiben?",
+              "answer": "16",
+              "explanation": "Du rechnest 18 − 2 = 16.",
+              "id": "umkehren-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formen",
+      "title": "Formen, Raum und Muster",
+      "summary": "Formen erkennen, Muster fortsetzen und geometrische Eigenschaften nutzen.",
+      "subtopics": [
+        {
+          "id": "formen-erkennen",
+          "title": "Kreis, Dreieck und Viereck",
+          "summary": "Ecken und Seiten helfen dir, Formen zu unterscheiden.",
+          "example": "Ein Dreieck hat drei Ecken und drei Seiten.",
+          "questions": [
+            {
+              "prompt": "Ein Dreieck auf Papier. Wie viele Ecken hat die Form?",
+              "answer": "3",
+              "explanation": "Ein Dreieck hat 3 Ecken.",
+              "choices": [
+                "3",
+                "4",
+                "0"
+              ],
+              "id": "formen-erkennen-01"
+            },
+            {
+              "prompt": "Ein Rechteck auf Papier. Wie viele Ecken hat die Form?",
+              "answer": "4",
+              "explanation": "Ein Rechteck hat 4 Ecken.",
+              "choices": [
+                "4",
+                "3",
+                "5"
+              ],
+              "id": "formen-erkennen-02"
+            },
+            {
+              "prompt": "Ein Kreis auf Papier. Wie viele Ecken hat die Form?",
+              "answer": "0",
+              "explanation": "Ein Kreis hat 0 Ecken.",
+              "choices": [
+                "0",
+                "1",
+                "2"
+              ],
+              "id": "formen-erkennen-03"
+            },
+            {
+              "prompt": "Ein Quadrat auf Papier. Wie viele Ecken hat die Form?",
+              "answer": "4",
+              "explanation": "Ein Quadrat hat 4 Ecken.",
+              "choices": [
+                "4",
+                "2",
+                "6"
+              ],
+              "id": "formen-erkennen-04"
+            },
+            {
+              "prompt": "Ein Fünfeck auf Papier. Wie viele Ecken hat die Form?",
+              "answer": "5",
+              "explanation": "Ein Fünfeck hat 5 Ecken.",
+              "choices": [
+                "5",
+                "4",
+                "6"
+              ],
+              "id": "formen-erkennen-05"
+            },
+            {
+              "prompt": "Ein Sechseck auf Papier. Wie viele Ecken hat die Form?",
+              "answer": "6",
+              "explanation": "Ein Sechseck hat 6 Ecken.",
+              "choices": [
+                "6",
+                "5",
+                "8"
+              ],
+              "id": "formen-erkennen-06"
+            },
+            {
+              "prompt": "Die Form ist rund und hat keine Ecken.",
+              "answer": "Kreis",
+              "explanation": "Die Beschreibung passt zu dieser Form. ›Kreis‹ ist richtig.",
+              "choices": [
+                "Kreis",
+                "Quadrat",
+                "Dreieck"
+              ],
+              "id": "formen-erkennen-07"
+            },
+            {
+              "prompt": "Die Form hat drei gerade Seiten.",
+              "answer": "Dreieck",
+              "explanation": "Die Beschreibung passt zu dieser Form. ›Dreieck‹ ist richtig.",
+              "choices": [
+                "Dreieck",
+                "Kreis",
+                "Rechteck"
+              ],
+              "id": "formen-erkennen-08"
+            },
+            {
+              "prompt": "Die Form hat vier gleich lange Seiten und vier rechte Winkel.",
+              "answer": "Quadrat",
+              "explanation": "Die Beschreibung passt zu dieser Form. ›Quadrat‹ ist richtig.",
+              "choices": [
+                "Quadrat",
+                "Kreis",
+                "Dreieck"
+              ],
+              "id": "formen-erkennen-09"
+            },
+            {
+              "prompt": "Die Form hat vier Ecken und sieht aus wie die Vorderseite eines Buches.",
+              "answer": "Rechteck",
+              "explanation": "Die Beschreibung passt zu dieser Form. ›Rechteck‹ ist richtig.",
+              "choices": [
+                "Rechteck",
+                "Dreieck",
+                "Kreis"
+              ],
+              "id": "formen-erkennen-10"
+            },
+            {
+              "prompt": "Die Form hat fünf gerade Seiten.",
+              "answer": "Fünfeck",
+              "explanation": "Die Beschreibung passt zu dieser Form. ›Fünfeck‹ ist richtig.",
+              "choices": [
+                "Fünfeck",
+                "Dreieck",
+                "Viereck"
+              ],
+              "id": "formen-erkennen-11"
+            },
+            {
+              "prompt": "Die Form hat sechs gerade Seiten.",
+              "answer": "Sechseck",
+              "explanation": "Die Beschreibung passt zu dieser Form. ›Sechseck‹ ist richtig.",
+              "choices": [
+                "Sechseck",
+                "Kreis",
+                "Quadrat"
+              ],
+              "id": "formen-erkennen-12"
+            },
+            {
+              "prompt": "Die Form hat vier gerade Seiten. Wie nennt man jede solche Form?",
+              "answer": "Viereck",
+              "explanation": "Die Beschreibung passt zu dieser Form. ›Viereck‹ ist richtig.",
+              "choices": [
+                "Viereck",
+                "Dreieck",
+                "Kreis"
+              ],
+              "id": "formen-erkennen-13"
+            }
+          ]
+        },
+        {
+          "id": "muster-folgen",
+          "title": "Formenmuster fortsetzen",
+          "summary": "Suche die Reihe von Formen, die sich wiederholt.",
+          "example": "Bei ● ▲ ● ▲ folgt wieder ●.",
+          "questions": [
+            {
+              "prompt": "Welche Form kommt als Nächstes? ● ▲ ● ▲ …",
+              "answer": "●",
+              "explanation": "● und ▲ wechseln sich ab.",
+              "choices": [
+                "●",
+                "▲",
+                "■"
+              ],
+              "id": "muster-folgen-01"
+            },
+            {
+              "prompt": "Welche Form kommt als Nächstes? ■ ● ■ ● …",
+              "answer": "■",
+              "explanation": "■ und ● wechseln sich ab.",
+              "choices": [
+                "■",
+                "●",
+                "▲"
+              ],
+              "id": "muster-folgen-02"
+            },
+            {
+              "prompt": "Welche Form kommt als Nächstes? ▲ ■ ▲ ■ …",
+              "answer": "▲",
+              "explanation": "▲ und ■ wechseln sich ab.",
+              "choices": [
+                "▲",
+                "■",
+                "●"
+              ],
+              "id": "muster-folgen-03"
+            },
+            {
+              "prompt": "Welche Form kommt als Nächstes? ★ ◇ ★ ◇ …",
+              "answer": "★",
+              "explanation": "★ und ◇ wechseln sich ab.",
+              "choices": [
+                "★",
+                "◇",
+                "●"
+              ],
+              "id": "muster-folgen-04"
+            },
+            {
+              "prompt": "Welche Form kommt als Nächstes? ◆ ○ ◆ ○ …",
+              "answer": "◆",
+              "explanation": "◆ und ○ wechseln sich ab.",
+              "choices": [
+                "◆",
+                "○",
+                "★"
+              ],
+              "id": "muster-folgen-05"
+            },
+            {
+              "prompt": "Welche Form kommt als Nächstes? □ △ □ △ …",
+              "answer": "□",
+              "explanation": "□ und △ wechseln sich ab.",
+              "choices": [
+                "□",
+                "△",
+                "◇"
+              ],
+              "id": "muster-folgen-06"
+            },
+            {
+              "prompt": "Welche Form fehlt im Muster? ● ● ▲ ● … ▲",
+              "answer": "●",
+              "explanation": "Immer zwei ● stehen vor einem ▲.",
+              "choices": [
+                "●",
+                "▲",
+                "■"
+              ],
+              "id": "muster-folgen-07"
+            },
+            {
+              "prompt": "Welche Form fehlt im Muster? ■ ■ ● ■ … ●",
+              "answer": "■",
+              "explanation": "Immer zwei ■ stehen vor einem ●.",
+              "choices": [
+                "■",
+                "●",
+                "▲"
+              ],
+              "id": "muster-folgen-08"
+            },
+            {
+              "prompt": "Welche Form fehlt im Muster? ▲ ▲ ■ ▲ … ■",
+              "answer": "▲",
+              "explanation": "Immer zwei ▲ stehen vor einem ■.",
+              "choices": [
+                "▲",
+                "■",
+                "●"
+              ],
+              "id": "muster-folgen-09"
+            },
+            {
+              "prompt": "Welche Form fehlt im Muster? ★ ★ ◇ ★ … ◇",
+              "answer": "★",
+              "explanation": "Immer zwei ★ stehen vor einem ◇.",
+              "choices": [
+                "★",
+                "◇",
+                "●"
+              ],
+              "id": "muster-folgen-10"
+            },
+            {
+              "prompt": "Welche Form fehlt im Muster? ◆ ◆ ○ ◆ … ○",
+              "answer": "◆",
+              "explanation": "Immer zwei ◆ stehen vor einem ○.",
+              "choices": [
+                "◆",
+                "○",
+                "★"
+              ],
+              "id": "muster-folgen-11"
+            },
+            {
+              "prompt": "Welche Form fehlt im Muster? □ □ △ □ … △",
+              "answer": "□",
+              "explanation": "Immer zwei □ stehen vor einem △.",
+              "choices": [
+                "□",
+                "△",
+                "◇"
+              ],
+              "id": "muster-folgen-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groessen",
+      "title": "Größen im Alltag",
+      "summary": "Mit Geld, Längen, Gewichten oder Uhrzeiten umgehen.",
+      "subtopics": [
+        {
+          "id": "messen",
+          "title": "Geld zählen",
+          "summary": "Euro-Münzen können verschiedene Werte haben. Zähle die Werte zusammen.",
+          "example": "2 Euro und 1 Euro sind zusammen 3 Euro.",
+          "questions": [
+            {
+              "prompt": "Du hast 1 Euro. Du bekommst noch eine 1-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "2",
+              "explanation": "1 plus 1 ergibt 2 Euro.",
+              "id": "messen-01"
+            },
+            {
+              "prompt": "Du hast 3 Euro. Du bekommst noch eine 2-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "5",
+              "explanation": "3 plus 2 ergibt 5 Euro.",
+              "id": "messen-02"
+            },
+            {
+              "prompt": "Du hast 5 Euro. Du bekommst noch eine 1-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "6",
+              "explanation": "5 plus 1 ergibt 6 Euro.",
+              "id": "messen-03"
+            },
+            {
+              "prompt": "Du hast 7 Euro. Du bekommst noch eine 2-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "9",
+              "explanation": "7 plus 2 ergibt 9 Euro.",
+              "id": "messen-04"
+            },
+            {
+              "prompt": "Du hast 9 Euro. Du bekommst noch eine 1-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "10",
+              "explanation": "9 plus 1 ergibt 10 Euro.",
+              "id": "messen-05"
+            },
+            {
+              "prompt": "Du hast 11 Euro. Du bekommst noch eine 2-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "13",
+              "explanation": "11 plus 2 ergibt 13 Euro.",
+              "id": "messen-06"
+            },
+            {
+              "prompt": "Du hast 13 Euro. Du bekommst noch eine 1-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "14",
+              "explanation": "13 plus 1 ergibt 14 Euro.",
+              "id": "messen-07"
+            },
+            {
+              "prompt": "Du hast 15 Euro. Du bekommst noch eine 2-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "17",
+              "explanation": "15 plus 2 ergibt 17 Euro.",
+              "id": "messen-08"
+            },
+            {
+              "prompt": "Du hast 2 Euro. Du bekommst noch eine 1-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "3",
+              "explanation": "2 plus 1 ergibt 3 Euro.",
+              "id": "messen-09"
+            },
+            {
+              "prompt": "Du hast 4 Euro. Du bekommst noch eine 2-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "6",
+              "explanation": "4 plus 2 ergibt 6 Euro.",
+              "id": "messen-10"
+            },
+            {
+              "prompt": "Du hast 6 Euro. Du bekommst noch eine 1-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "7",
+              "explanation": "6 plus 1 ergibt 7 Euro.",
+              "id": "messen-11"
+            },
+            {
+              "prompt": "Du hast 8 Euro. Du bekommst noch eine 2-Euro-Münze. Wie viele Euro hast du jetzt?",
+              "answer": "10",
+              "explanation": "8 plus 2 ergibt 10 Euro.",
+              "id": "messen-12"
+            }
+          ]
+        },
+        {
+          "id": "zeit-lesen",
+          "title": "Volle Stunden",
+          "summary": "Bei der vollen Stunde steht der große Zeiger auf der 12.",
+          "example": "Der kleine Zeiger auf 4 und der große auf 12 zeigt 4 Uhr.",
+          "questions": [
+            {
+              "prompt": "An der Uhr über der Tür steht der große Zeiger auf der 12, der kleine auf der 1. Wie spät ist es?",
+              "answer": "1 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 1 Uhr.",
+              "choices": [
+                "1 Uhr",
+                "2 Uhr",
+                "3 Uhr"
+              ],
+              "id": "zeit-lesen-01"
+            },
+            {
+              "prompt": "An der Uhr am Fenster steht der große Zeiger auf der 12, der kleine auf der 2. Wie spät ist es?",
+              "answer": "2 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 2 Uhr.",
+              "choices": [
+                "2 Uhr",
+                "3 Uhr",
+                "4 Uhr"
+              ],
+              "id": "zeit-lesen-02"
+            },
+            {
+              "prompt": "An der Uhr über der Tür steht der große Zeiger auf der 12, der kleine auf der 3. Wie spät ist es?",
+              "answer": "3 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 3 Uhr.",
+              "choices": [
+                "3 Uhr",
+                "4 Uhr",
+                "5 Uhr"
+              ],
+              "id": "zeit-lesen-03"
+            },
+            {
+              "prompt": "An der Uhr am Fenster steht der große Zeiger auf der 12, der kleine auf der 4. Wie spät ist es?",
+              "answer": "4 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 4 Uhr.",
+              "choices": [
+                "4 Uhr",
+                "5 Uhr",
+                "6 Uhr"
+              ],
+              "id": "zeit-lesen-04"
+            },
+            {
+              "prompt": "An der Uhr über der Tür steht der große Zeiger auf der 12, der kleine auf der 5. Wie spät ist es?",
+              "answer": "5 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 5 Uhr.",
+              "choices": [
+                "5 Uhr",
+                "6 Uhr",
+                "7 Uhr"
+              ],
+              "id": "zeit-lesen-05"
+            },
+            {
+              "prompt": "An der Uhr am Fenster steht der große Zeiger auf der 12, der kleine auf der 6. Wie spät ist es?",
+              "answer": "6 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 6 Uhr.",
+              "choices": [
+                "6 Uhr",
+                "7 Uhr",
+                "8 Uhr"
+              ],
+              "id": "zeit-lesen-06"
+            },
+            {
+              "prompt": "An der Uhr über der Tür steht der große Zeiger auf der 12, der kleine auf der 7. Wie spät ist es?",
+              "answer": "7 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 7 Uhr.",
+              "choices": [
+                "7 Uhr",
+                "8 Uhr",
+                "9 Uhr"
+              ],
+              "id": "zeit-lesen-07"
+            },
+            {
+              "prompt": "An der Uhr am Fenster steht der große Zeiger auf der 12, der kleine auf der 8. Wie spät ist es?",
+              "answer": "8 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 8 Uhr.",
+              "choices": [
+                "8 Uhr",
+                "9 Uhr",
+                "10 Uhr"
+              ],
+              "id": "zeit-lesen-08"
+            },
+            {
+              "prompt": "An der Uhr über der Tür steht der große Zeiger auf der 12, der kleine auf der 9. Wie spät ist es?",
+              "answer": "9 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 9 Uhr.",
+              "choices": [
+                "9 Uhr",
+                "10 Uhr",
+                "11 Uhr"
+              ],
+              "id": "zeit-lesen-09"
+            },
+            {
+              "prompt": "An der Uhr am Fenster steht der große Zeiger auf der 12, der kleine auf der 10. Wie spät ist es?",
+              "answer": "10 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 10 Uhr.",
+              "choices": [
+                "10 Uhr",
+                "11 Uhr",
+                "12 Uhr"
+              ],
+              "id": "zeit-lesen-10"
+            },
+            {
+              "prompt": "An der Uhr über der Tür steht der große Zeiger auf der 12, der kleine auf der 11. Wie spät ist es?",
+              "answer": "11 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 11 Uhr.",
+              "choices": [
+                "11 Uhr",
+                "12 Uhr",
+                "13 Uhr"
+              ],
+              "id": "zeit-lesen-11"
+            },
+            {
+              "prompt": "An der Uhr am Fenster steht der große Zeiger auf der 12, der kleine auf der 12. Wie spät ist es?",
+              "answer": "12 Uhr",
+              "explanation": "Bei einer vollen Stunde zeigt der kleine Zeiger die Stunde an. Es ist 12 Uhr.",
+              "choices": [
+                "12 Uhr",
+                "13 Uhr",
+                "14 Uhr"
+              ],
+              "id": "zeit-lesen-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daten",
+      "title": "Daten und Zufall",
+      "summary": "Sammle oder lies Daten und vergleiche Chancen.",
+      "subtopics": [
+        {
+          "id": "daten-lesen",
+          "title": "Strichlisten",
+          "summary": "Jeder Strich ist eine Stimme. Der Querstrich schließt eine Gruppe von fünf ab.",
+          "example": "||||/ || zeigt sieben Stimmen.",
+          "questions": [
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "2",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-01"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: |||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "3",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-02"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "4",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-03"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "5",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-04"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ |. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "6",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-05"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ ||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "7",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-06"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ |||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "8",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-07"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ ||||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "9",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-08"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ ||||/. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "10",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-09"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ ||||/ |. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "11",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-10"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ ||||/ ||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "12",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-11"
+            },
+            {
+              "prompt": "Die Strichliste für Lieblingsfarben zeigt: ||||/ ||||/ |||. Wie viele Kinder haben diese Farbe gewählt?",
+              "answer": "13",
+              "explanation": "Jede Gruppe mit einem Querstrich zählt fünf. Dazu kommen die einzelnen Striche.",
+              "id": "daten-lesen-12"
+            }
+          ]
+        },
+        {
+          "id": "zufall",
+          "title": "Sicher, möglich oder unmöglich",
+          "summary": "Sicher passiert immer, unmöglich nie. Dazwischen gibt es mögliche Ergebnisse.",
+          "example": "Sind alle Karten blau, ist Blau sicher und Rot unmöglich.",
+          "questions": [
+            {
+              "prompt": "Du ziehst einen roten Stift. Wie schätzt du das Ziehen ein?",
+              "answer": "sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist sicher.",
+              "context": "Die Schachtel enthält nur rote Stifte.",
+              "choices": [
+                "sicher",
+                "unmöglich",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-01"
+            },
+            {
+              "prompt": "Du ziehst eine gelbe Kugel. Wie schätzt du das Ziehen ein?",
+              "answer": "unmöglich",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist unmöglich.",
+              "context": "Der Beutel enthält nur blaue Kugeln.",
+              "choices": [
+                "unmöglich",
+                "sicher",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-02"
+            },
+            {
+              "prompt": "Du ziehst einen grünen Zettel. Wie schätzt du das Ziehen ein?",
+              "answer": "möglich, aber nicht sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist möglich, aber nicht sicher.",
+              "context": "Auf dem Tisch liegen ein roter und ein grüner Zettel.",
+              "choices": [
+                "möglich, aber nicht sicher",
+                "sicher",
+                "unmöglich"
+              ],
+              "id": "zufall-03"
+            },
+            {
+              "prompt": "Du ziehst einen viereckigen Knopf. Wie schätzt du das Ziehen ein?",
+              "answer": "unmöglich",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist unmöglich.",
+              "context": "In der Dose liegen nur runde Knöpfe.",
+              "choices": [
+                "unmöglich",
+                "sicher",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-04"
+            },
+            {
+              "prompt": "Du greifst einen Apfel. Wie schätzt du das Ziehen ein?",
+              "answer": "sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist sicher.",
+              "context": "Im Korb liegen nur Äpfel.",
+              "choices": [
+                "sicher",
+                "unmöglich",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-05"
+            },
+            {
+              "prompt": "Du nimmst blind eine Birne. Wie schätzt du das Ziehen ein?",
+              "answer": "möglich, aber nicht sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist möglich, aber nicht sicher.",
+              "context": "Auf dem Teller sind eine Birne und ein Apfel.",
+              "choices": [
+                "möglich, aber nicht sicher",
+                "sicher",
+                "unmöglich"
+              ],
+              "id": "zufall-06"
+            },
+            {
+              "prompt": "Du ziehst einen Bauklotz. Wie schätzt du das Ziehen ein?",
+              "answer": "unmöglich",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist unmöglich.",
+              "context": "Im Karton sind nur Spielzeugautos.",
+              "choices": [
+                "unmöglich",
+                "sicher",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-07"
+            },
+            {
+              "prompt": "Du ziehst einen Stern. Wie schätzt du das Ziehen ein?",
+              "answer": "sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist sicher.",
+              "context": "Die Karten zeigen alle einen Stern.",
+              "choices": [
+                "sicher",
+                "unmöglich",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-08"
+            },
+            {
+              "prompt": "Du ziehst einen roten Stein. Wie schätzt du das Ziehen ein?",
+              "answer": "möglich, aber nicht sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist möglich, aber nicht sicher.",
+              "context": "Im Beutel sind zwei gelbe und ein roter Stein.",
+              "choices": [
+                "möglich, aber nicht sicher",
+                "sicher",
+                "unmöglich"
+              ],
+              "id": "zufall-09"
+            },
+            {
+              "prompt": "Du ziehst einen grünen Würfel. Wie schätzt du das Ziehen ein?",
+              "answer": "sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist sicher.",
+              "context": "In der Kiste liegen nur Würfel mit der Farbe Grün.",
+              "choices": [
+                "sicher",
+                "unmöglich",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-10"
+            },
+            {
+              "prompt": "Du ziehst eine rote Perle. Wie schätzt du das Ziehen ein?",
+              "answer": "unmöglich",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist unmöglich.",
+              "context": "Im Eimer sind nur blaue Perlen.",
+              "choices": [
+                "unmöglich",
+                "sicher",
+                "möglich, aber nicht sicher"
+              ],
+              "id": "zufall-11"
+            },
+            {
+              "prompt": "Du ziehst einen Kreis. Wie schätzt du das Ziehen ein?",
+              "answer": "möglich, aber nicht sicher",
+              "explanation": "Prüfe, was in der Sammlung liegt. Dieses Ergebnis ist möglich, aber nicht sicher.",
+              "context": "Im Beutel sind ein Kreis und ein Dreieck.",
+              "choices": [
+                "möglich, aber nicht sicher",
+                "sicher",
+                "unmöglich"
+              ],
+              "id": "zufall-12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

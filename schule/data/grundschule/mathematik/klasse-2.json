@@ -1,0 +1,1083 @@
+{
+  "school": "grundschule",
+  "subject": "mathematik",
+  "grade": 2,
+  "sources": [
+    {
+      "title": "KMK · Bildungsstandards Mathematik für den Primarbereich",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf"
+    },
+    {
+      "title": "Bayern · LehrplanPLUS Mathematik 1/2",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/2/mathematik"
+    },
+    {
+      "title": "Sachsen · Grundschule Mathematik",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/912/Mpk0iAibe4ONjV3PndYR"
+    }
+  ],
+  "topics": [
+    {
+      "id": "zahlen",
+      "title": "Zahlen bis 100",
+      "summary": "Zahlen verstehen, ordnen und auf dem Zahlenstrahl einordnen.",
+      "subtopics": [
+        {
+          "id": "zahlen-erkennen",
+          "title": "Stellenwerte",
+          "summary": "Die Stelle einer Ziffer zeigt ihren Wert an.",
+          "example": "In 47 stehen vier Zehner und sieben Einer.",
+          "questions": [
+            {
+              "prompt": "Welche Ziffer steht bei 24 an der Zehnerstelle?",
+              "answer": "2",
+              "explanation": "Die Stelle steht für Zehner. In 24 hat sie die Ziffer 2.",
+              "id": "zahlen-erkennen-01"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 29 an der Zehnerstelle?",
+              "answer": "2",
+              "explanation": "Die Stelle steht für Zehner. In 29 hat sie die Ziffer 2.",
+              "id": "zahlen-erkennen-02"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 34 an der Zehnerstelle?",
+              "answer": "3",
+              "explanation": "Die Stelle steht für Zehner. In 34 hat sie die Ziffer 3.",
+              "id": "zahlen-erkennen-03"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 39 an der Zehnerstelle?",
+              "answer": "3",
+              "explanation": "Die Stelle steht für Zehner. In 39 hat sie die Ziffer 3.",
+              "id": "zahlen-erkennen-04"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 44 an der Zehnerstelle?",
+              "answer": "4",
+              "explanation": "Die Stelle steht für Zehner. In 44 hat sie die Ziffer 4.",
+              "id": "zahlen-erkennen-05"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 49 an der Zehnerstelle?",
+              "answer": "4",
+              "explanation": "Die Stelle steht für Zehner. In 49 hat sie die Ziffer 4.",
+              "id": "zahlen-erkennen-06"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 54 an der Zehnerstelle?",
+              "answer": "5",
+              "explanation": "Die Stelle steht für Zehner. In 54 hat sie die Ziffer 5.",
+              "id": "zahlen-erkennen-07"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 59 an der Zehnerstelle?",
+              "answer": "5",
+              "explanation": "Die Stelle steht für Zehner. In 59 hat sie die Ziffer 5.",
+              "id": "zahlen-erkennen-08"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 64 an der Zehnerstelle?",
+              "answer": "6",
+              "explanation": "Die Stelle steht für Zehner. In 64 hat sie die Ziffer 6.",
+              "id": "zahlen-erkennen-09"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 69 an der Zehnerstelle?",
+              "answer": "6",
+              "explanation": "Die Stelle steht für Zehner. In 69 hat sie die Ziffer 6.",
+              "id": "zahlen-erkennen-10"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 74 an der Zehnerstelle?",
+              "answer": "7",
+              "explanation": "Die Stelle steht für Zehner. In 74 hat sie die Ziffer 7.",
+              "id": "zahlen-erkennen-11"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 79 an der Zehnerstelle?",
+              "answer": "7",
+              "explanation": "Die Stelle steht für Zehner. In 79 hat sie die Ziffer 7.",
+              "id": "zahlen-erkennen-12"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 84 an der Zehnerstelle?",
+              "answer": "8",
+              "explanation": "Die Stelle steht für Zehner. In 84 hat sie die Ziffer 8.",
+              "id": "zahlen-erkennen-13"
+            }
+          ]
+        },
+        {
+          "id": "zahlen-einordnen",
+          "title": "Nachbarzehner",
+          "summary": "Zehnerzahlen enden auf 0. Die Nachbarzehner umgeben eine Zahl.",
+          "example": "42 liegt zwischen den Nachbarzehnern 40 und 50.",
+          "questions": [
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 24?",
+              "answer": "30",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-01"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 29?",
+              "answer": "30",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-02"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 34?",
+              "answer": "40",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-03"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 39?",
+              "answer": "40",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-04"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 44?",
+              "answer": "50",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-05"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 49?",
+              "answer": "50",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-06"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 54?",
+              "answer": "60",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-07"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 59?",
+              "answer": "60",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-08"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 64?",
+              "answer": "70",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-09"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 69?",
+              "answer": "70",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-10"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 74?",
+              "answer": "80",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-11"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 79?",
+              "answer": "80",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-12"
+            },
+            {
+              "prompt": "Welcher Zehner kommt beim Weiterzählen direkt nach 84?",
+              "answer": "90",
+              "explanation": "Der nächste Zehner ist die nächstgrößere Zahl, die auf 0 endet.",
+              "id": "zahlen-einordnen-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rechnen",
+      "title": "Rechnen und Rechenwege",
+      "summary": "Rechenaufgaben lösen und das Ergebnis prüfen.",
+      "subtopics": [
+        {
+          "id": "plus-minus",
+          "title": "Plus und Minus bis 100",
+          "summary": "Zerlege eine Zahl in Stellenwerte. Bei der schriftlichen Rechnung stehen gleiche Stellen untereinander.",
+          "example": "Bei 58 + 24 rechne erst +20 und dann +4. Das ergibt 82.",
+          "questions": [
+            {
+              "prompt": "35 + 16 = ?",
+              "answer": "51",
+              "explanation": "Du kannst 16 in Stellenwerte zerlegen und diese nacheinander zu 35 addieren. Das ergibt 51.",
+              "id": "plus-minus-01"
+            },
+            {
+              "prompt": "38 − 18 = ?",
+              "answer": "20",
+              "explanation": "Die Probe ist 20 + 18 = 38.",
+              "id": "plus-minus-02"
+            },
+            {
+              "prompt": "41 + 20 = ?",
+              "answer": "61",
+              "explanation": "Du kannst 20 in Stellenwerte zerlegen und diese nacheinander zu 41 addieren. Das ergibt 61.",
+              "id": "plus-minus-03"
+            },
+            {
+              "prompt": "44 − 22 = ?",
+              "answer": "22",
+              "explanation": "Die Probe ist 22 + 22 = 44.",
+              "id": "plus-minus-04"
+            },
+            {
+              "prompt": "47 + 16 = ?",
+              "answer": "63",
+              "explanation": "Du kannst 16 in Stellenwerte zerlegen und diese nacheinander zu 47 addieren. Das ergibt 63.",
+              "id": "plus-minus-05"
+            },
+            {
+              "prompt": "50 − 18 = ?",
+              "answer": "32",
+              "explanation": "Die Probe ist 32 + 18 = 50.",
+              "id": "plus-minus-06"
+            },
+            {
+              "prompt": "53 + 20 = ?",
+              "answer": "73",
+              "explanation": "Du kannst 20 in Stellenwerte zerlegen und diese nacheinander zu 53 addieren. Das ergibt 73.",
+              "id": "plus-minus-07"
+            },
+            {
+              "prompt": "56 − 22 = ?",
+              "answer": "34",
+              "explanation": "Die Probe ist 34 + 22 = 56.",
+              "id": "plus-minus-08"
+            },
+            {
+              "prompt": "59 + 16 = ?",
+              "answer": "75",
+              "explanation": "Du kannst 16 in Stellenwerte zerlegen und diese nacheinander zu 59 addieren. Das ergibt 75.",
+              "id": "plus-minus-09"
+            },
+            {
+              "prompt": "62 − 18 = ?",
+              "answer": "44",
+              "explanation": "Die Probe ist 44 + 18 = 62.",
+              "id": "plus-minus-10"
+            },
+            {
+              "prompt": "65 + 20 = ?",
+              "answer": "85",
+              "explanation": "Du kannst 20 in Stellenwerte zerlegen und diese nacheinander zu 65 addieren. Das ergibt 85.",
+              "id": "plus-minus-11"
+            },
+            {
+              "prompt": "68 − 22 = ?",
+              "answer": "46",
+              "explanation": "Die Probe ist 46 + 22 = 68.",
+              "id": "plus-minus-12"
+            },
+            {
+              "prompt": "71 + 16 = ?",
+              "answer": "87",
+              "explanation": "Du kannst 16 in Stellenwerte zerlegen und diese nacheinander zu 71 addieren. Das ergibt 87.",
+              "id": "plus-minus-13"
+            }
+          ]
+        },
+        {
+          "id": "umkehren",
+          "title": "Malnehmen und Teilen",
+          "summary": "Malnehmen wiederholt gleich große Gruppen. Teilen ist die Umkehrung.",
+          "example": "5 Gruppen mit je 4 Karten sind 20 Karten. 20 : 5 ergibt 4.",
+          "questions": [
+            {
+              "prompt": "2 × 2 = ?",
+              "answer": "4",
+              "explanation": "Addiere 2-mal 2. Das ergibt 4.",
+              "id": "umkehren-01"
+            },
+            {
+              "prompt": "6 : 2 = ?",
+              "answer": "3",
+              "explanation": "Die Umkehraufgabe 3 × 2 ergibt 6.",
+              "id": "umkehren-02"
+            },
+            {
+              "prompt": "4 × 3 = ?",
+              "answer": "12",
+              "explanation": "Addiere 3-mal 4. Das ergibt 12.",
+              "id": "umkehren-03"
+            },
+            {
+              "prompt": "15 : 3 = ?",
+              "answer": "5",
+              "explanation": "Die Umkehraufgabe 5 × 3 ergibt 15.",
+              "id": "umkehren-04"
+            },
+            {
+              "prompt": "6 × 4 = ?",
+              "answer": "24",
+              "explanation": "Addiere 4-mal 6. Das ergibt 24.",
+              "id": "umkehren-05"
+            },
+            {
+              "prompt": "28 : 4 = ?",
+              "answer": "7",
+              "explanation": "Die Umkehraufgabe 7 × 4 ergibt 28.",
+              "id": "umkehren-06"
+            },
+            {
+              "prompt": "8 × 5 = ?",
+              "answer": "40",
+              "explanation": "Addiere 5-mal 8. Das ergibt 40.",
+              "id": "umkehren-07"
+            },
+            {
+              "prompt": "10 : 5 = ?",
+              "answer": "2",
+              "explanation": "Die Umkehraufgabe 2 × 5 ergibt 10.",
+              "id": "umkehren-08"
+            },
+            {
+              "prompt": "3 × 6 = ?",
+              "answer": "18",
+              "explanation": "Addiere 6-mal 3. Das ergibt 18.",
+              "id": "umkehren-09"
+            },
+            {
+              "prompt": "24 : 6 = ?",
+              "answer": "4",
+              "explanation": "Die Umkehraufgabe 4 × 6 ergibt 24.",
+              "id": "umkehren-10"
+            },
+            {
+              "prompt": "5 × 7 = ?",
+              "answer": "35",
+              "explanation": "Addiere 7-mal 5. Das ergibt 35.",
+              "id": "umkehren-11"
+            },
+            {
+              "prompt": "42 : 7 = ?",
+              "answer": "6",
+              "explanation": "Die Umkehraufgabe 6 × 7 ergibt 42.",
+              "id": "umkehren-12"
+            },
+            {
+              "prompt": "7 × 8 = ?",
+              "answer": "56",
+              "explanation": "Addiere 8-mal 7. Das ergibt 56.",
+              "id": "umkehren-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formen",
+      "title": "Formen, Raum und Muster",
+      "summary": "Formen erkennen, Muster fortsetzen und geometrische Eigenschaften nutzen.",
+      "subtopics": [
+        {
+          "id": "formen-erkennen",
+          "title": "Körper im Alltag",
+          "summary": "Körper haben Flächen, Kanten und manchmal Ecken.",
+          "example": "Ein Würfel hat sechs quadratische Flächen und acht Ecken.",
+          "questions": [
+            {
+              "prompt": "Wie heißt ein Körper mit sechs gleich großen quadratischen Flächen?",
+              "answer": "Würfel",
+              "explanation": "Ein Würfel hat sechs gleich große Quadrate als Flächen.",
+              "choices": [
+                "Würfel",
+                "Kugel",
+                "Kegel"
+              ],
+              "id": "formen-erkennen-01"
+            },
+            {
+              "prompt": "Welche Form hat ein Ball?",
+              "answer": "Kugel",
+              "explanation": "Eine Kugel ist von allen Seiten rund.",
+              "choices": [
+                "Kugel",
+                "Zylinder",
+                "Würfel"
+              ],
+              "id": "formen-erkennen-02"
+            },
+            {
+              "prompt": "Welche Form hat eine gerade Konservendose?",
+              "answer": "Zylinder",
+              "explanation": "Eine Dose hat zwei gleich große Kreise als Grund- und Deckfläche.",
+              "choices": [
+                "Zylinder",
+                "Kegel",
+                "Kugel"
+              ],
+              "id": "formen-erkennen-03"
+            },
+            {
+              "prompt": "Welcher Körper passt zu einer runden Tüte mit einer Spitze?",
+              "answer": "Kegel",
+              "explanation": "Ein Kegel hat unten einen Kreis und oben eine Spitze.",
+              "choices": [
+                "Kegel",
+                "Quader",
+                "Kugel"
+              ],
+              "id": "formen-erkennen-04"
+            },
+            {
+              "prompt": "Wie viele Ecken hat ein Würfel?",
+              "answer": "8",
+              "explanation": "Ein Würfel hat oben vier und unten vier Ecken.",
+              "choices": [
+                "8",
+                "6",
+                "12"
+              ],
+              "id": "formen-erkennen-05"
+            },
+            {
+              "prompt": "Wie viele Flächen hat ein Quader?",
+              "answer": "6",
+              "explanation": "Vorne, hinten, links, rechts, oben und unten sind sechs Flächen.",
+              "choices": [
+                "6",
+                "4",
+                "8"
+              ],
+              "id": "formen-erkennen-06"
+            },
+            {
+              "prompt": "Wie viele Kanten hat ein Würfel?",
+              "answer": "12",
+              "explanation": "Vier Kanten oben, vier unten und vier dazwischen ergeben zwölf.",
+              "choices": [
+                "12",
+                "8",
+                "6"
+              ],
+              "id": "formen-erkennen-07"
+            },
+            {
+              "prompt": "Welcher Körper passt zu einem Schuhkarton?",
+              "answer": "Quader",
+              "explanation": "Ein Schuhkarton besteht aus sechs rechteckigen Flächen.",
+              "choices": [
+                "Quader",
+                "Kugel",
+                "Kegel"
+              ],
+              "id": "formen-erkennen-08"
+            },
+            {
+              "prompt": "Welcher Körper kann auf einer schrägen Platte in jede Richtung rollen?",
+              "answer": "Kugel",
+              "explanation": "Eine Kugel ist in alle Richtungen rund.",
+              "choices": [
+                "Kugel",
+                "Würfel",
+                "Quader"
+              ],
+              "id": "formen-erkennen-09"
+            },
+            {
+              "prompt": "Welche Form passt zur Grundfläche eines quadratischen Würfels?",
+              "answer": "Quadrat",
+              "explanation": "Jede Würfelfläche ist ein Quadrat.",
+              "choices": [
+                "Quadrat",
+                "Kreis",
+                "Dreieck"
+              ],
+              "id": "formen-erkennen-10"
+            },
+            {
+              "prompt": "Welcher Körper hat eine Spitze und keine quadratische Grundfläche?",
+              "answer": "Kegel",
+              "explanation": "Ein Kegel hat eine runde Grundfläche und eine Spitze.",
+              "choices": [
+                "Kegel",
+                "Würfel",
+                "Zylinder"
+              ],
+              "id": "formen-erkennen-11"
+            },
+            {
+              "prompt": "Wie viele gleich große Kreisflächen hat ein gerader Zylinder?",
+              "answer": "2",
+              "explanation": "Oben und unten liegt je eine Kreisfläche.",
+              "choices": [
+                "2",
+                "1",
+                "4"
+              ],
+              "id": "formen-erkennen-12"
+            },
+            {
+              "prompt": "Welche Form kann eine ausgebreitete Würfelfläche haben?",
+              "answer": "Quadrat",
+              "explanation": "Auch im Würfelnetz ist jede einzelne Fläche quadratisch.",
+              "choices": [
+                "Quadrat",
+                "Dreieck",
+                "Kreis"
+              ],
+              "id": "formen-erkennen-13"
+            }
+          ]
+        },
+        {
+          "id": "muster-folgen",
+          "title": "Zahlenmuster entdecken",
+          "summary": "Schau, um wie viel sich zwei benachbarte Zahlen unterscheiden. Setze die Regel fort.",
+          "example": "7, 12, 17, 22 wächst immer um 5. Danach kommt 27.",
+          "questions": [
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 5, 7, 9, 11, …",
+              "answer": "13",
+              "explanation": "Du gehst immer 2 Schritte weiter.",
+              "id": "muster-folgen-01"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 8, 11, 14, 17, …",
+              "answer": "20",
+              "explanation": "Du gehst immer 3 Schritte weiter.",
+              "id": "muster-folgen-02"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 11, 15, 19, 23, …",
+              "answer": "27",
+              "explanation": "Du gehst immer 4 Schritte weiter.",
+              "id": "muster-folgen-03"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 14, 19, 24, 29, …",
+              "answer": "34",
+              "explanation": "Du gehst immer 5 Schritte weiter.",
+              "id": "muster-folgen-04"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 17, 23, 29, 35, …",
+              "answer": "41",
+              "explanation": "Du gehst immer 6 Schritte weiter.",
+              "id": "muster-folgen-05"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 20, 22, 24, 26, …",
+              "answer": "28",
+              "explanation": "Du gehst immer 2 Schritte weiter.",
+              "id": "muster-folgen-06"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 23, 26, 29, 32, …",
+              "answer": "35",
+              "explanation": "Du gehst immer 3 Schritte weiter.",
+              "id": "muster-folgen-07"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 26, 30, 34, 38, …",
+              "answer": "42",
+              "explanation": "Du gehst immer 4 Schritte weiter.",
+              "id": "muster-folgen-08"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 29, 34, 39, 44, …",
+              "answer": "49",
+              "explanation": "Du gehst immer 5 Schritte weiter.",
+              "id": "muster-folgen-09"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 32, 38, 44, 50, …",
+              "answer": "56",
+              "explanation": "Du gehst immer 6 Schritte weiter.",
+              "id": "muster-folgen-10"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 35, 37, 39, 41, …",
+              "answer": "43",
+              "explanation": "Du gehst immer 2 Schritte weiter.",
+              "id": "muster-folgen-11"
+            },
+            {
+              "prompt": "Welche Zahl setzt die Reihe fort? 38, 41, 44, 47, …",
+              "answer": "50",
+              "explanation": "Du gehst immer 3 Schritte weiter.",
+              "id": "muster-folgen-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groessen",
+      "title": "Größen im Alltag",
+      "summary": "Mit Geld, Längen, Gewichten oder Uhrzeiten umgehen.",
+      "subtopics": [
+        {
+          "id": "messen",
+          "title": "Meter und Zentimeter",
+          "summary": "Ein Meter besteht aus 100 Zentimetern.",
+          "example": "3 m sind 300 cm.",
+          "questions": [
+            {
+              "prompt": "Wie viele Zentimeter sind 1 m?",
+              "answer": "100",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 1 mit 100.",
+              "id": "messen-01"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 2 m?",
+              "answer": "200",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 2 mit 100.",
+              "id": "messen-02"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 3 m?",
+              "answer": "300",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 3 mit 100.",
+              "id": "messen-03"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 4 m?",
+              "answer": "400",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 4 mit 100.",
+              "id": "messen-04"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 5 m?",
+              "answer": "500",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 5 mit 100.",
+              "id": "messen-05"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 6 m?",
+              "answer": "600",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 6 mit 100.",
+              "id": "messen-06"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 7 m?",
+              "answer": "700",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 7 mit 100.",
+              "id": "messen-07"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 8 m?",
+              "answer": "800",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 8 mit 100.",
+              "id": "messen-08"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 9 m?",
+              "answer": "900",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 9 mit 100.",
+              "id": "messen-09"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 10 m?",
+              "answer": "1000",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 10 mit 100.",
+              "id": "messen-10"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 11 m?",
+              "answer": "1100",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 11 mit 100.",
+              "id": "messen-11"
+            },
+            {
+              "prompt": "Wie viele Zentimeter sind 12 m?",
+              "answer": "1200",
+              "explanation": "Ein Meter hat 100 Zentimeter. Multipliziere 12 mit 100.",
+              "id": "messen-12"
+            }
+          ]
+        },
+        {
+          "id": "zeit-lesen",
+          "title": "Volle und halbe Stunden",
+          "summary": "Bei einer halben Stunde steht der große Zeiger auf der 6.",
+          "example": "Um 8:30 steht der kleine Zeiger zwischen 8 und 9.",
+          "questions": [
+            {
+              "prompt": "Der Minutenzeiger steht auf der 12 und der Stundenzeiger auf der 1. Welche Uhrzeit passt?",
+              "answer": "1:00 Uhr",
+              "explanation": "Das ist 1:00 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "1:00 Uhr",
+                "2:00 Uhr",
+                "1:30 Uhr"
+              ],
+              "id": "zeit-lesen-01"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 6 und der Stundenzeiger zwischen 2 und 3. Welche Uhrzeit passt?",
+              "answer": "2:30 Uhr",
+              "explanation": "Das ist 2:30 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "2:30 Uhr",
+                "3:30 Uhr",
+                "2:00 Uhr"
+              ],
+              "id": "zeit-lesen-02"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 12 und der Stundenzeiger auf der 3. Welche Uhrzeit passt?",
+              "answer": "3:00 Uhr",
+              "explanation": "Das ist 3:00 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "3:00 Uhr",
+                "4:00 Uhr",
+                "3:30 Uhr"
+              ],
+              "id": "zeit-lesen-03"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 6 und der Stundenzeiger zwischen 4 und 5. Welche Uhrzeit passt?",
+              "answer": "4:30 Uhr",
+              "explanation": "Das ist 4:30 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "4:30 Uhr",
+                "5:30 Uhr",
+                "4:00 Uhr"
+              ],
+              "id": "zeit-lesen-04"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 12 und der Stundenzeiger auf der 5. Welche Uhrzeit passt?",
+              "answer": "5:00 Uhr",
+              "explanation": "Das ist 5:00 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "5:00 Uhr",
+                "6:00 Uhr",
+                "5:30 Uhr"
+              ],
+              "id": "zeit-lesen-05"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 6 und der Stundenzeiger zwischen 6 und 7. Welche Uhrzeit passt?",
+              "answer": "6:30 Uhr",
+              "explanation": "Das ist 6:30 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "6:30 Uhr",
+                "7:30 Uhr",
+                "6:00 Uhr"
+              ],
+              "id": "zeit-lesen-06"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 12 und der Stundenzeiger auf der 7. Welche Uhrzeit passt?",
+              "answer": "7:00 Uhr",
+              "explanation": "Das ist 7:00 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "7:00 Uhr",
+                "8:00 Uhr",
+                "7:30 Uhr"
+              ],
+              "id": "zeit-lesen-07"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 6 und der Stundenzeiger zwischen 8 und 9. Welche Uhrzeit passt?",
+              "answer": "8:30 Uhr",
+              "explanation": "Das ist 8:30 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "8:30 Uhr",
+                "9:30 Uhr",
+                "8:00 Uhr"
+              ],
+              "id": "zeit-lesen-08"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 12 und der Stundenzeiger auf der 9. Welche Uhrzeit passt?",
+              "answer": "9:00 Uhr",
+              "explanation": "Das ist 9:00 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "9:00 Uhr",
+                "10:00 Uhr",
+                "9:30 Uhr"
+              ],
+              "id": "zeit-lesen-09"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 6 und der Stundenzeiger zwischen 10 und 11. Welche Uhrzeit passt?",
+              "answer": "10:30 Uhr",
+              "explanation": "Das ist 10:30 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "10:30 Uhr",
+                "11:30 Uhr",
+                "10:00 Uhr"
+              ],
+              "id": "zeit-lesen-10"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 12 und der Stundenzeiger auf der 11. Welche Uhrzeit passt?",
+              "answer": "11:00 Uhr",
+              "explanation": "Das ist 11:00 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "11:00 Uhr",
+                "12:00 Uhr",
+                "11:30 Uhr"
+              ],
+              "id": "zeit-lesen-11"
+            },
+            {
+              "prompt": "Der Minutenzeiger steht auf der 6 und der Stundenzeiger zwischen 12 und 13. Welche Uhrzeit passt?",
+              "answer": "12:30 Uhr",
+              "explanation": "Das ist 12:30 Uhr. Die 6 steht für 30 Minuten, die 12 für 0 Minuten.",
+              "choices": [
+                "12:30 Uhr",
+                "13:30 Uhr",
+                "12:00 Uhr"
+              ],
+              "id": "zeit-lesen-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daten",
+      "title": "Daten und Zufall",
+      "summary": "Sammle oder lies Daten und vergleiche Chancen.",
+      "subtopics": [
+        {
+          "id": "daten-lesen",
+          "title": "Werte aus einer Liste addieren",
+          "summary": "Lies die passenden Zahlen ab und zähle sie zusammen.",
+          "example": "5 Roller und 7 Fahrräder sind zusammen 12 Fahrzeuge.",
+          "questions": [
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "8",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 5 + 3.",
+              "context": "Fahrräder: 5 · Roller: 3 · Zu Fuß: 7",
+              "id": "daten-lesen-01"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "14",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 9 + 5.",
+              "context": "Fahrräder: 9 · Roller: 5 · Zu Fuß: 10",
+              "id": "daten-lesen-02"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "20",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 13 + 7.",
+              "context": "Fahrräder: 13 · Roller: 7 · Zu Fuß: 13",
+              "id": "daten-lesen-03"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "26",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 17 + 9.",
+              "context": "Fahrräder: 17 · Roller: 9 · Zu Fuß: 16",
+              "id": "daten-lesen-04"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "32",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 21 + 11.",
+              "context": "Fahrräder: 21 · Roller: 11 · Zu Fuß: 19",
+              "id": "daten-lesen-05"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "38",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 25 + 13.",
+              "context": "Fahrräder: 25 · Roller: 13 · Zu Fuß: 22",
+              "id": "daten-lesen-06"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "44",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 29 + 15.",
+              "context": "Fahrräder: 29 · Roller: 15 · Zu Fuß: 25",
+              "id": "daten-lesen-07"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "50",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 33 + 17.",
+              "context": "Fahrräder: 33 · Roller: 17 · Zu Fuß: 28",
+              "id": "daten-lesen-08"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "56",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 37 + 19.",
+              "context": "Fahrräder: 37 · Roller: 19 · Zu Fuß: 31",
+              "id": "daten-lesen-09"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "62",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 41 + 21.",
+              "context": "Fahrräder: 41 · Roller: 21 · Zu Fuß: 34",
+              "id": "daten-lesen-10"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "68",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 45 + 23.",
+              "context": "Fahrräder: 45 · Roller: 23 · Zu Fuß: 37",
+              "id": "daten-lesen-11"
+            },
+            {
+              "prompt": "Wie viele Kinder kamen zusammen mit dem Fahrrad oder dem Roller?",
+              "answer": "74",
+              "explanation": "Addiere die Werte für Fahrräder und Roller: 49 + 25.",
+              "context": "Fahrräder: 49 · Roller: 25 · Zu Fuß: 40",
+              "id": "daten-lesen-12"
+            }
+          ]
+        },
+        {
+          "id": "zufall",
+          "title": "Chancen vergleichen",
+          "summary": "Je mehr Kugeln derselben Farbe, desto eher ziehst du diese Farbe, wenn jede Kugel gleich leicht gezogen wird.",
+          "example": "Bei 5 blauen und 2 roten Kugeln ist Blau wahrscheinlicher.",
+          "questions": [
+            {
+              "prompt": "Im Beutel liegen 3 rote und 7 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-01"
+            },
+            {
+              "prompt": "Im Beutel liegen 4 rote und 9 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-02"
+            },
+            {
+              "prompt": "Im Beutel liegen 5 rote und 11 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-03"
+            },
+            {
+              "prompt": "Im Beutel liegen 6 rote und 13 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-04"
+            },
+            {
+              "prompt": "Im Beutel liegen 7 rote und 15 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-05"
+            },
+            {
+              "prompt": "Im Beutel liegen 8 rote und 17 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-06"
+            },
+            {
+              "prompt": "Im Beutel liegen 9 rote und 19 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-07"
+            },
+            {
+              "prompt": "Im Beutel liegen 10 rote und 21 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-08"
+            },
+            {
+              "prompt": "Im Beutel liegen 11 rote und 23 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-09"
+            },
+            {
+              "prompt": "Im Beutel liegen 12 rote und 25 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-10"
+            },
+            {
+              "prompt": "Im Beutel liegen 13 rote und 27 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-11"
+            },
+            {
+              "prompt": "Im Beutel liegen 14 rote und 29 blaue Steine. Welche Farbe ziehst du mit größerer Chance?",
+              "answer": "Blau",
+              "explanation": "Blaue Steine sind häufiger. Deshalb ist Blau wahrscheinlicher.",
+              "choices": [
+                "Blau",
+                "Rot",
+                "Beide gleich wahrscheinlich"
+              ],
+              "id": "zufall-12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

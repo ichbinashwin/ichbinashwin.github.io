@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Entdecke Schulfächer für Grundschule und Gymnasium in Shragavi’s Learning Lab. Probiere kleine Aufgaben aus und teste dein Wissen im Mini-Quiz.">
+    <meta name="theme-color" content="#fcfaf4">
+    <title>Shragavi’s Learning Lab · Grundschule und Gymnasium</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body id="start">
+    <a class="skip-link" href="#faecher">Direkt zu den Fächern</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="#start" lang="en">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          <span class="brand-name"><span class="brand-prefix">Shragavi’s Learning</span> Lab</span>
+        </a>
+        <nav aria-label="Hauptnavigation">
+          <a class="nav-link" href="#faecher">Fächer</a>
+          <button class="nav-quiz" type="button" data-quiz><span aria-hidden="true">✦</span> Mini-Quiz</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <div id="home-view">
+        <p class="site-note">Kostenlos lernen. Ohne Anmeldung.</p>
+
+        <section class="subjects" id="faecher" aria-labelledby="subjects-title" tabindex="-1">
+          <div class="section-heading">
+            <div>
+              <h1 id="subjects-title">Was lernst du heute?</h1>
+              <p>Wähle zuerst ein Fach und dann deine Klasse.</p>
+            </div>
+            <div class="school-tabs" role="tablist" aria-label="Schulart">
+              <button id="tab-grundschule" class="school-tab" type="button" role="tab" aria-controls="panel-grundschule" aria-selected="true">Grundschule</button>
+              <button id="tab-gymnasium" class="school-tab" type="button" role="tab" aria-controls="panel-gymnasium" aria-selected="false" tabindex="-1">Gymnasium</button>
+            </div>
+          </div>
+          <div id="panel-grundschule" role="tabpanel" aria-labelledby="tab-grundschule">
+            <ul class="subject-grid" id="grundschule-grid"></ul>
+          </div>
+          <div id="panel-gymnasium" role="tabpanel" aria-labelledby="tab-gymnasium" hidden>
+            <ul class="subject-grid" id="gymnasium-grid"></ul>
+          </div>
+          <noscript>Aktiviere JavaScript, um die Fächer zu öffnen und das Mini-Quiz zu spielen.</noscript>
+        </section>
+
+        <aside class="quiz-banner" aria-labelledby="quiz-banner-title">
+          <span class="quiz-star" aria-hidden="true">✦</span>
+          <div>
+            <h2 id="quiz-banner-title">Lust auf eine Überraschungsfrage?</h2>
+            <p>Zieh eine Frage aus deiner Schulart.</p>
+          </div>
+          <button class="secondary-button" type="button" data-quiz>Mini-Quiz starten <span aria-hidden="true">→</span></button>
+        </aside>
+      </div>
+
+      <section id="study-view" class="study-view" aria-labelledby="study-title" hidden>
+        <nav class="study-nav" aria-label="Lernpfad"><ol></ol></nav>
+        <div class="study-header">
+          <span class="study-icon card-symbol" aria-hidden="true"></span>
+          <div>
+            <p class="study-label"></p>
+            <h1 id="study-title" tabindex="-1"></h1>
+          </div>
+        </div>
+        <div id="study-content" class="study-content"></div>
+      </section>
+    </main>
+
+    <footer class="shell site-footer">
+      <span lang="en">Shragavi’s Learning Lab</span>
+      <div class="footer-notes">
+        <p>Die Fächer und Themen können je nach Schule, Klassenstufe und Bundesland variieren.</p>
+        <p>GitHub Pages protokolliert IP-Adressen aus Sicherheitsgründen. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Hinweise von GitHub</a></p>
+      </div>
+      <a id="back-to-top" href="#start">Nach oben <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <template id="subject-template">
+      <li>
+        <a class="subject-card">
+          <span class="card-symbol" aria-hidden="true"></span>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+          <span class="card-title"></span>
+          <span class="card-summary"></span>
+        </a>
+      </li>
+    </template>
+
+  </body>
+</html>

@@ -1,0 +1,1636 @@
+{
+  "school": "grundschule",
+  "subject": "deutsch",
+  "grade": 3,
+  "sources": [
+    {
+      "title": "KMK · Bildungsstandards Deutsch für den Primarbereich",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Deutsch.pdf"
+    },
+    {
+      "title": "Bayern · LehrplanPLUS Deutsch 3/4",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/3/deutsch"
+    },
+    {
+      "title": "Sachsen · Grundschule Deutsch",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/908/1tblk6cNNahu0dAWKRuO"
+    }
+  ],
+  "topics": [
+    {
+      "id": "woerter",
+      "title": "Wortfamilien und Satzglieder",
+      "summary": "Erkenne verwandte Wörter und frage, wer oder was im Satz handelt.",
+      "subtopics": [
+        {
+          "id": "wortfamilien",
+          "title": "Wortstämme finden",
+          "summary": "Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+          "example": "„Spiel“, „spielen“ und „Spielplatz“ gehören zusammen.",
+          "questions": [
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Spielzeug",
+              "explanation": "Richtig ist „Spielzeug“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "spielen · Spielplatz",
+              "choices": [
+                "Spielzeug",
+                "Sport",
+                "Stich"
+              ],
+              "id": "wortfamilien-01"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Fahrrad",
+              "explanation": "Richtig ist „Fahrrad“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "fahren · Fahrkarte",
+              "choices": [
+                "Fahrrad",
+                "Straße",
+                "Falle"
+              ],
+              "id": "wortfamilien-02"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Gesang",
+              "explanation": "Richtig ist „Gesang“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "singen · Sänger",
+              "choices": [
+                "Gesang",
+                "Lied",
+                "springen"
+              ],
+              "id": "wortfamilien-03"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Käufer",
+              "explanation": "Richtig ist „Käufer“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "kaufen · Einkauf",
+              "choices": [
+                "Käufer",
+                "Laden",
+                "schauen"
+              ],
+              "id": "wortfamilien-04"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Lesebuch",
+              "explanation": "Richtig ist „Lesebuch“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "lesen · Vorleserin",
+              "choices": [
+                "Lesebuch",
+                "Gedicht",
+                "lösen"
+              ],
+              "id": "wortfamilien-05"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Maler",
+              "explanation": "Richtig ist „Maler“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "malen · Malfarbe",
+              "choices": [
+                "Maler",
+                "Kreide",
+                "mahlen"
+              ],
+              "id": "wortfamilien-06"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Schrift",
+              "explanation": "Richtig ist „Schrift“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "schreiben · Schreibtisch",
+              "choices": [
+                "Schrift",
+                "Papier",
+                "schieben"
+              ],
+              "id": "wortfamilien-07"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Gebäck",
+              "explanation": "Richtig ist „Gebäck“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "backen · Bäckerei",
+              "choices": [
+                "Gebäck",
+                "Mehl",
+                "packen"
+              ],
+              "id": "wortfamilien-08"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Rechnung",
+              "explanation": "Richtig ist „Rechnung“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "rechnen · Rechner",
+              "choices": [
+                "Rechnung",
+                "Heft",
+                "Regen"
+              ],
+              "id": "wortfamilien-09"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Laufbahn",
+              "explanation": "Richtig ist „Laufbahn“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "laufen · Läufer",
+              "choices": [
+                "Laufbahn",
+                "Schuh",
+                "Laub"
+              ],
+              "id": "wortfamilien-10"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Baustelle",
+              "explanation": "Richtig ist „Baustelle“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "bauen · Bauwerk",
+              "choices": [
+                "Baustelle",
+                "Werkzeug",
+                "baden"
+              ],
+              "id": "wortfamilien-11"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Zeichnerin",
+              "explanation": "Richtig ist „Zeichnerin“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "zeichnen · Zeichnung",
+              "choices": [
+                "Zeichnerin",
+                "Papier",
+                "zeigen"
+              ],
+              "id": "wortfamilien-12"
+            },
+            {
+              "prompt": "Welches Wort gehört zur Familie?",
+              "answer": "Flugzeug",
+              "explanation": "Richtig ist „Flugzeug“. Wörter einer Familie haben einen gemeinsamen Stamm und eine verwandte Bedeutung.",
+              "context": "fliegen · Flieger",
+              "choices": [
+                "Flugzeug",
+                "Himmel",
+                "fließen"
+              ],
+              "id": "wortfamilien-13"
+            }
+          ]
+        },
+        {
+          "id": "satzglieder",
+          "title": "Das Subjekt finden",
+          "summary": "Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+          "example": "In „Auf dem Dach sitzt ein Vogel“ ist „ein Vogel“ das Subjekt.",
+          "questions": [
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "eine rote Rose",
+              "explanation": "Richtig ist „eine rote Rose“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Im Garten blüht eine rote Rose.",
+              "choices": [
+                "eine rote Rose",
+                "Im Garten",
+                "blüht"
+              ],
+              "id": "satzglieder-01"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "der Bus",
+              "explanation": "Richtig ist „der Bus“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Am Morgen fährt der Bus zum Markt.",
+              "choices": [
+                "der Bus",
+                "Am Morgen",
+                "zum Markt"
+              ],
+              "id": "satzglieder-02"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "zwei Kinder",
+              "explanation": "Richtig ist „zwei Kinder“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Hinter dem Haus spielen zwei Kinder.",
+              "choices": [
+                "zwei Kinder",
+                "Hinter dem Haus",
+                "spielen"
+              ],
+              "id": "satzglieder-03"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "die Torhüterin",
+              "explanation": "Richtig ist „die Torhüterin“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Den roten Ball fängt die Torhüterin.",
+              "choices": [
+                "die Torhüterin",
+                "Den roten Ball",
+                "fängt"
+              ],
+              "id": "satzglieder-04"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "ein Glas Wasser",
+              "explanation": "Richtig ist „ein Glas Wasser“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Auf dem Tisch steht ein Glas Wasser.",
+              "choices": [
+                "ein Glas Wasser",
+                "Auf dem Tisch",
+                "steht"
+              ],
+              "id": "satzglieder-05"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "der Igel",
+              "explanation": "Richtig ist „der Igel“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Im Winter schläft der Igel lange.",
+              "choices": [
+                "der Igel",
+                "Im Winter",
+                "lange"
+              ],
+              "id": "satzglieder-06"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "Die warme Suppe",
+              "explanation": "Richtig ist „Die warme Suppe“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Die warme Suppe kocht auf dem Herd.",
+              "choices": [
+                "Die warme Suppe",
+                "auf dem Herd",
+                "kocht"
+              ],
+              "id": "satzglieder-07"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "ein Käfer",
+              "explanation": "Richtig ist „ein Käfer“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Unter dem Stein krabbelt ein Käfer.",
+              "choices": [
+                "ein Käfer",
+                "Unter dem Stein",
+                "krabbelt"
+              ],
+              "id": "satzglieder-08"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "mein Bruder",
+              "explanation": "Richtig ist „mein Bruder“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Den Brief schreibt mein Bruder.",
+              "choices": [
+                "mein Bruder",
+                "Den Brief",
+                "schreibt"
+              ],
+              "id": "satzglieder-09"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "der Chor",
+              "explanation": "Richtig ist „der Chor“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Gestern sang der Chor im Saal.",
+              "choices": [
+                "der Chor",
+                "Gestern",
+                "im Saal"
+              ],
+              "id": "satzglieder-10"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "ein großes Bild",
+              "explanation": "Richtig ist „ein großes Bild“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "An der Wand hängt ein großes Bild.",
+              "choices": [
+                "ein großes Bild",
+                "An der Wand",
+                "hängt"
+              ],
+              "id": "satzglieder-11"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "die Gruppe",
+              "explanation": "Richtig ist „die Gruppe“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Am See beobachtet die Gruppe zwei Schwäne.",
+              "choices": [
+                "die Gruppe",
+                "Am See",
+                "zwei Schwäne"
+              ],
+              "id": "satzglieder-12"
+            },
+            {
+              "prompt": "Wer oder was ist das Subjekt im Satz?",
+              "answer": "Lea",
+              "explanation": "Richtig ist „Lea“. Frage „Wer oder was?“ nach dem Subjekt. Es kann aus mehreren Wörtern bestehen.",
+              "context": "Heute trägt Lea ihre blaue Mütze.",
+              "choices": [
+                "Lea",
+                "Heute",
+                "ihre blaue Mütze"
+              ],
+              "id": "satzglieder-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "title": "Sachtexte und Erzählungen erschließen",
+      "summary": "Finde wichtige Informationen und kombiniere Hinweise aus einem Text.",
+      "subtopics": [
+        {
+          "id": "sachtext-verstehen",
+          "title": "Wichtige Informationen finden",
+          "summary": "Wähle die Information, die genau zur Frage passt, und zeige die passende Stelle.",
+          "example": "Wenn nach einem Grund gefragt wird, suche nach Hinweisen wie „weil“ oder „deshalb“.",
+          "questions": [
+            {
+              "prompt": "Warum bleiben sie regungslos?",
+              "answer": "Damit sie weniger auffallen.",
+              "explanation": "„Damit sie weniger auffallen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Rehkitze liegen in ihren ersten Wochen oft regungslos im hohen Gras. So fallen sie weniger auf.",
+              "choices": [
+                "Damit sie weniger auffallen.",
+                "Damit sie schneller wachsen.",
+                "Damit das Gras trocknet."
+              ],
+              "id": "sachtext-verstehen-01"
+            },
+            {
+              "prompt": "Wobei helfen gepflegte Federn?",
+              "answer": "Beim Fliegen und beim Schutz vor Nässe.",
+              "explanation": "„Beim Fliegen und beim Schutz vor Nässe.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Viele Vögel putzen ihre Federn. Gut gepflegte Federn helfen ihnen beim Fliegen und schützen vor Nässe.",
+              "choices": [
+                "Beim Fliegen und beim Schutz vor Nässe.",
+                "Beim Graben unter der Erde.",
+                "Beim Sehen im Dunkeln."
+              ],
+              "id": "sachtext-verstehen-02"
+            },
+            {
+              "prompt": "Welche Haltestelle liegt zwischen Bücherei und Schule?",
+              "answer": "Rathaus.",
+              "explanation": "„Rathaus.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Schulbus nimmt morgens zuerst die Kinder an der Bücherei mit. Danach hält er am Rathaus und fährt zur Schule.",
+              "choices": [
+                "Rathaus.",
+                "Bahnhof.",
+                "Sporthalle."
+              ],
+              "id": "sachtext-verstehen-03"
+            },
+            {
+              "prompt": "Was lässt sich damit prüfen?",
+              "answer": "Wie warm die Luft ist.",
+              "explanation": "„Wie warm die Luft ist.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Thermometer misst die Temperatur. Es ist kein Messgerät für Windgeschwindigkeit.",
+              "choices": [
+                "Wie warm die Luft ist.",
+                "Aus welcher Richtung der Wind weht.",
+                "Wie viel Regen gefallen ist."
+              ],
+              "id": "sachtext-verstehen-04"
+            },
+            {
+              "prompt": "Was bedeutet „Rückgabedatum“?",
+              "answer": "Spätester Termin für die Rückgabe.",
+              "explanation": "„Spätester Termin für die Rückgabe.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Bei einer Bücherausleihe ist ein Rückgabedatum wichtig. Es zeigt, bis wann die Medien zurück sein sollen.",
+              "choices": [
+                "Spätester Termin für die Rückgabe.",
+                "Erster Öffnungstag der Bücherei.",
+                "Tag, an dem das Buch gedruckt wurde."
+              ],
+              "id": "sachtext-verstehen-05"
+            },
+            {
+              "prompt": "Wie kann Blütenstaub weitergetragen werden?",
+              "answer": "Er bleibt am Körper der Biene hängen.",
+              "explanation": "„Er bleibt am Körper der Biene hängen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Bienen fliegen von Blüte zu Blüte. Blütenstaub kann dabei an ihrem Körper hängen bleiben.",
+              "choices": [
+                "Er bleibt am Körper der Biene hängen.",
+                "Er wandert durch die Wurzel.",
+                "Er sammelt sich in einem Schneckenhaus."
+              ],
+              "id": "sachtext-verstehen-06"
+            },
+            {
+              "prompt": "Warum war der Steg gesperrt?",
+              "answer": "Die Bretter waren locker.",
+              "explanation": "„Die Bretter waren locker.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Steg wurde gesperrt, weil Bretter locker waren. Nach der Reparatur wurde er geöffnet.",
+              "choices": [
+                "Die Bretter waren locker.",
+                "Das Wasser war blau.",
+                "Der Steg war zu kurz."
+              ],
+              "id": "sachtext-verstehen-07"
+            },
+            {
+              "prompt": "Wo kann Reif sichtbar werden?",
+              "answer": "An kalten Oberflächen.",
+              "explanation": "„An kalten Oberflächen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Bei kalten Nächten kann Wasserdampf an kalten Oberflächen als Reif sichtbar werden.",
+              "choices": [
+                "An kalten Oberflächen.",
+                "Nur im warmen Sand.",
+                "Nur unter fließendem Wasser."
+              ],
+              "id": "sachtext-verstehen-08"
+            },
+            {
+              "prompt": "Was steht direkt nach dem Basteln auf dem Plan?",
+              "answer": "Ein Ausflug.",
+              "explanation": "„Ein Ausflug.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Am Dienstag gibt es im Hort Spiele. Am Mittwoch folgt das Basteln, am Donnerstag ein Ausflug.",
+              "choices": [
+                "Ein Ausflug.",
+                "Spiele.",
+                "Ein Film."
+              ],
+              "id": "sachtext-verstehen-09"
+            },
+            {
+              "prompt": "Was hilft ihnen beim Schwimmen?",
+              "answer": "Ihre Flügel.",
+              "explanation": "„Ihre Flügel.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Viele Pinguine fangen ihre Nahrung im Wasser. Ihre Flügel helfen ihnen dabei wie Flossen.",
+              "choices": [
+                "Ihre Flügel.",
+                "Ihre Schnäbel.",
+                "Ihr Gefieder allein."
+              ],
+              "id": "sachtext-verstehen-10"
+            },
+            {
+              "prompt": "Wann kannst du sie heute besuchen?",
+              "answer": "Um zwölf Uhr.",
+              "explanation": "„Um zwölf Uhr.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Die Stadtbücherei öffnet heute um zehn und schließt um sechzehn Uhr. Dazwischen ist sie durchgehend geöffnet.",
+              "choices": [
+                "Um zwölf Uhr.",
+                "Um acht Uhr.",
+                "Um achtzehn Uhr."
+              ],
+              "id": "sachtext-verstehen-11"
+            },
+            {
+              "prompt": "Wozu werden die Pflanzenteile?",
+              "answer": "Zu lockerer Erde.",
+              "explanation": "„Zu lockerer Erde.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Eine Kompostkiste sammelt abgestorbene Pflanzenteile. Diese werden nach und nach zu lockerer Erde.",
+              "choices": [
+                "Zu lockerer Erde.",
+                "Zu Glas.",
+                "Zu Kieselsteinen."
+              ],
+              "id": "sachtext-verstehen-12"
+            },
+            {
+              "prompt": "In welchen Container kommt das klare Glas?",
+              "answer": "In den weißen.",
+              "explanation": "„In den weißen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Am Sammelpunkt stehen weiße, grüne und braune Glascontainer. Ein klares Marmeladenglas gehört zum Weißglas.",
+              "choices": [
+                "In den weißen.",
+                "In den grünen.",
+                "In den braunen."
+              ],
+              "id": "sachtext-verstehen-13"
+            }
+          ]
+        },
+        {
+          "id": "erzaehlung-hinweise",
+          "title": "Hinweise in Geschichten verbinden",
+          "summary": "Achte auf Taten und Aussagen. Daraus kannst du auf Gefühle oder Gründe schließen.",
+          "example": "Wer zittert und nach einer Jacke fragt, friert wahrscheinlich.",
+          "questions": [
+            {
+              "prompt": "Wie fühlt sich Leo wahrscheinlich?",
+              "answer": "Aufgeregt.",
+              "explanation": "„Aufgeregt.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Die Klassenaufführung sollte gleich beginnen. Leo hielt sein Blatt fest und atmete tief, bevor er auf die Bühne ging.",
+              "choices": [
+                "Aufgeregt.",
+                "Gelangweilt.",
+                "Schläfrig."
+              ],
+              "id": "erzaehlung-hinweise-01"
+            },
+            {
+              "prompt": "Was verrät Minas Verhalten?",
+              "answer": "Sie freut sich.",
+              "explanation": "„Sie freut sich.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Mina las die Nachricht und grinste. Dann rannte sie zu ihrem Bruder: „Es klappt!“",
+              "choices": [
+                "Sie freut sich.",
+                "Sie ist verärgert.",
+                "Sie versteht nichts."
+              ],
+              "id": "erzaehlung-hinweise-02"
+            },
+            {
+              "prompt": "Was hat Nils wahrscheinlich entdeckt?",
+              "answer": "Den gesuchten Pinsel.",
+              "explanation": "„Den gesuchten Pinsel.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Seit Tagen fehlte Nils der rote Pinsel. Als er den Ranzen ausleerte, rollte ein roter Stiel unter dem Heft hervor.",
+              "choices": [
+                "Den gesuchten Pinsel.",
+                "Eine Murmel.",
+                "Einen blauen Stift."
+              ],
+              "id": "erzaehlung-hinweise-03"
+            },
+            {
+              "prompt": "Warum änderte Leni den Platz?",
+              "answer": "Das Eis sollte langsamer schmelzen.",
+              "explanation": "„Das Eis sollte langsamer schmelzen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Das Eis im Becher wurde immer weicher. Leni schob den Becher in den Schatten.",
+              "choices": [
+                "Das Eis sollte langsamer schmelzen.",
+                "Sie wollte den Becher aufwärmen.",
+                "Sie wollte mehr Sonne am Becher."
+              ],
+              "id": "erzaehlung-hinweise-04"
+            },
+            {
+              "prompt": "Warum versteckte sie sich wahrscheinlich?",
+              "answer": "Sie erschrak vor dem Geräusch.",
+              "explanation": "„Sie erschrak vor dem Geräusch.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Die Katze zuckte mit den Ohren und huschte unter das Sofa, als der Staubsauger anging.",
+              "choices": [
+                "Sie erschrak vor dem Geräusch.",
+                "Sie wollte gefüttert werden.",
+                "Sie wollte aus dem Fenster schauen."
+              ],
+              "id": "erzaehlung-hinweise-05"
+            },
+            {
+              "prompt": "Wofür ist der zweite Teller wahrscheinlich?",
+              "answer": "Für Mama.",
+              "explanation": "„Für Mama.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Yara legte einen zweiten Teller auf den Tisch. „Mama müsste bald da sein“, sagte sie.",
+              "choices": [
+                "Für Mama.",
+                "Für das Haustier.",
+                "Für die Blumenerde."
+              ],
+              "id": "erzaehlung-hinweise-06"
+            },
+            {
+              "prompt": "Was wollte Sam wahrscheinlich schützen?",
+              "answer": "Das Buch.",
+              "explanation": "„Das Buch.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Im Regen blieb Sam stehen, zog die Kapuze hoch und drückte das Buch unter die Jacke.",
+              "choices": [
+                "Das Buch.",
+                "Die Schuhe.",
+                "Den Regen."
+              ],
+              "id": "erzaehlung-hinweise-07"
+            },
+            {
+              "prompt": "Wie fühlt sich Jo vermutlich?",
+              "answer": "Stolz und froh.",
+              "explanation": "„Stolz und froh.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Jo zeigte allen die Urkunde und konnte kaum aufhören zu lächeln.",
+              "choices": [
+                "Stolz und froh.",
+                "Enttäuscht.",
+                "Wütend."
+              ],
+              "id": "erzaehlung-hinweise-08"
+            },
+            {
+              "prompt": "Was hat Ava wahrscheinlich vor?",
+              "answer": "Etwas Heißes aus dem Ofen nehmen.",
+              "explanation": "„Etwas Heißes aus dem Ofen nehmen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Der Timer klingelte. Ava zog schnell die Ofenhandschuhe an.",
+              "choices": [
+                "Etwas Heißes aus dem Ofen nehmen.",
+                "Ein Glas Wasser aus dem Kühlschrank holen.",
+                "Die Hände waschen."
+              ],
+              "id": "erzaehlung-hinweise-09"
+            },
+            {
+              "prompt": "Warum wischte Uli die Schuhe ab?",
+              "answer": "Der Boden sollte sauber bleiben.",
+              "explanation": "„Der Boden sollte sauber bleiben.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Uli wischte die Schuhe auf der Matte ab. Im Flur war der Boden frisch gewischt.",
+              "choices": [
+                "Der Boden sollte sauber bleiben.",
+                "Die Matte sollte nass werden.",
+                "Uli wollte die Schuhe finden."
+              ],
+              "id": "erzaehlung-hinweise-10"
+            },
+            {
+              "prompt": "Was überprüft Ben?",
+              "answer": "Ob er vor der richtigen Tür steht.",
+              "explanation": "„Ob er vor der richtigen Tür steht.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Der Schlüssel passte nicht in das Schloss. Ben las die Zahlen an beiden Türen noch einmal.",
+              "choices": [
+                "Ob er vor der richtigen Tür steht.",
+                "Ob der Schlüssel rot ist.",
+                "Ob es draußen regnet."
+              ],
+              "id": "erzaehlung-hinweise-11"
+            },
+            {
+              "prompt": "Was könnte Sara vorhaben?",
+              "answer": "Mit den Füßen ins Wasser gehen.",
+              "explanation": "„Mit den Füßen ins Wasser gehen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Am Ufer zog Sara die Socken aus und stellte die Schuhe weit vom Wasser entfernt ab.",
+              "choices": [
+                "Mit den Füßen ins Wasser gehen.",
+                "Auf dem Teppich spielen.",
+                "Im Bus schlafen."
+              ],
+              "id": "erzaehlung-hinweise-12"
+            },
+            {
+              "prompt": "Was war wahrscheinlich gerade passiert?",
+              "answer": "Jemand hatte Brot gebacken.",
+              "explanation": "„Jemand hatte Brot gebacken.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Als Bo nach Hause kam, roch es nach frischem Brot. Auf der Arbeitsplatte lag Mehl.",
+              "choices": [
+                "Jemand hatte Brot gebacken.",
+                "Jemand hatte den Garten gegossen.",
+                "Jemand hatte die Fenster geöffnet."
+              ],
+              "id": "erzaehlung-hinweise-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "title": "Rechtschreibstrategien",
+      "summary": "Nutze verwandte Wörter und achte darauf, wie ein Vokal klingt.",
+      "subtopics": [
+        {
+          "id": "ableiten",
+          "title": "Ä und äu ableiten",
+          "summary": "Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+          "example": "„Häuser“ kommt von „Haus“ und bekommt deshalb äu.",
+          "questions": [
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Häuser",
+              "explanation": "Richtig ist „Häuser“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Haus → viele",
+              "choices": [
+                "Häuser",
+                "Heuser",
+                "Haiser"
+              ],
+              "id": "ableiten-01"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Bäume",
+              "explanation": "Richtig ist „Bäume“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Baum → viele",
+              "choices": [
+                "Bäume",
+                "Beume",
+                "Baume"
+              ],
+              "id": "ableiten-02"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Träume",
+              "explanation": "Richtig ist „Träume“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Traum → viele",
+              "choices": [
+                "Träume",
+                "Treume",
+                "Traume"
+              ],
+              "id": "ableiten-03"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Mäuse",
+              "explanation": "Richtig ist „Mäuse“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Maus → viele",
+              "choices": [
+                "Mäuse",
+                "Meuse",
+                "Mause"
+              ],
+              "id": "ableiten-04"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Läuferin",
+              "explanation": "Richtig ist „Läuferin“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Lauf → eine Person, die läuft",
+              "choices": [
+                "Läuferin",
+                "Leuferin",
+                "Lauferin"
+              ],
+              "id": "ableiten-05"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Zäune",
+              "explanation": "Richtig ist „Zäune“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Zaun → viele",
+              "choices": [
+                "Zäune",
+                "Zeune",
+                "Zaune"
+              ],
+              "id": "ableiten-06"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Räume",
+              "explanation": "Richtig ist „Räume“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Raum → viele",
+              "choices": [
+                "Räume",
+                "Reume",
+                "Raume"
+              ],
+              "id": "ableiten-07"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Hände",
+              "explanation": "Richtig ist „Hände“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Hand → viele",
+              "choices": [
+                "Hände",
+                "Hende",
+                "Hande"
+              ],
+              "id": "ableiten-08"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Bälle",
+              "explanation": "Richtig ist „Bälle“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Ball → viele",
+              "choices": [
+                "Bälle",
+                "Belle",
+                "Balle"
+              ],
+              "id": "ableiten-09"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Blätter",
+              "explanation": "Richtig ist „Blätter“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Blatt → viele",
+              "choices": [
+                "Blätter",
+                "Bletter",
+                "Blatter"
+              ],
+              "id": "ableiten-10"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Länder",
+              "explanation": "Richtig ist „Länder“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Land → viele",
+              "choices": [
+                "Länder",
+                "Lender",
+                "Lander"
+              ],
+              "id": "ableiten-11"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Gärten",
+              "explanation": "Richtig ist „Gärten“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Garten → viele",
+              "choices": [
+                "Gärten",
+                "Gerten",
+                "Garten"
+              ],
+              "id": "ableiten-12"
+            },
+            {
+              "prompt": "Wie schreibt man das passende verwandte Wort?",
+              "answer": "Dächer",
+              "explanation": "Richtig ist „Dächer“. Verwandte Wörter mit a oder au helfen dir bei ä oder äu.",
+              "context": "Dach → viele",
+              "choices": [
+                "Dächer",
+                "Decher",
+                "Dacher"
+              ],
+              "id": "ableiten-13"
+            }
+          ]
+        },
+        {
+          "id": "doppelkonsonanten",
+          "title": "Doppelte Mitlaute",
+          "summary": "Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+          "example": "Bei „Sonne“ ist das o kurz. Das n wird verdoppelt.",
+          "questions": [
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Sonne",
+              "explanation": "Richtig ist „Sonne“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Der Himmel ist blau. Das Wort für das Licht am Tag lautet …",
+              "choices": [
+                "Sonne",
+                "Sone",
+                "Sonnne"
+              ],
+              "id": "doppelkonsonanten-01"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Kissen",
+              "explanation": "Richtig ist „Kissen“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Du legst den Kopf darauf, wenn du schläfst.",
+              "choices": [
+                "Kissen",
+                "Kisen",
+                "Kisssen"
+              ],
+              "id": "doppelkonsonanten-02"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Löffel",
+              "explanation": "Richtig ist „Löffel“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Damit isst du Suppe.",
+              "choices": [
+                "Löffel",
+                "Löfel",
+                "Löfffel"
+              ],
+              "id": "doppelkonsonanten-03"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Fluss",
+              "explanation": "Richtig ist „Fluss“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Das Wasser fließt durch die Landschaft.",
+              "choices": [
+                "Fluss",
+                "Flus",
+                "Flusss"
+              ],
+              "id": "doppelkonsonanten-04"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Katze",
+              "explanation": "Richtig ist „Katze“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Dieses Tier miaut.",
+              "choices": [
+                "Katze",
+                "Kaze",
+                "Kattze"
+              ],
+              "id": "doppelkonsonanten-05"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Treppe",
+              "explanation": "Richtig ist „Treppe“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Über ihre Stufen kommst du nach oben.",
+              "choices": [
+                "Treppe",
+                "Trepe",
+                "Trepppe"
+              ],
+              "id": "doppelkonsonanten-06"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Klinke",
+              "explanation": "Richtig ist „Klinke“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Du brauchst sie, um eine Tür leise zu schließen: die … herunterdrücken.",
+              "choices": [
+                "Klinke",
+                "Kllinke",
+                "Klinnke"
+              ],
+              "id": "doppelkonsonanten-07"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Tasse",
+              "explanation": "Richtig ist „Tasse“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Zum Teetrinken benutzt du eine …",
+              "choices": [
+                "Tasse",
+                "Tase",
+                "Tassse"
+              ],
+              "id": "doppelkonsonanten-08"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Glocke",
+              "explanation": "Richtig ist „Glocke“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Du hörst sie manchmal aus einem Turm läuten.",
+              "choices": [
+                "Glocke",
+                "Gloke",
+                "Glokke"
+              ],
+              "id": "doppelkonsonanten-09"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Wolke",
+              "explanation": "Richtig ist „Wolke“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Am Himmel hängt sie manchmal dunkel über der Stadt.",
+              "choices": [
+                "Wolke",
+                "Wollke",
+                "Wolkke"
+              ],
+              "id": "doppelkonsonanten-10"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Socken",
+              "explanation": "Richtig ist „Socken“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Du ziehst sie an deine Füße, bevor du Schuhe anziehst.",
+              "choices": [
+                "Socken",
+                "Soken",
+                "Sokken"
+              ],
+              "id": "doppelkonsonanten-11"
+            },
+            {
+              "prompt": "Welches Wort ist richtig geschrieben?",
+              "answer": "Kamm",
+              "explanation": "Richtig ist „Kamm“. Nach einem betonten kurzen Vokal schreibt man bei einem einzigen folgenden Mitlaut oft zwei gleiche Buchstaben.",
+              "context": "Damit kämmst du deine Haare.",
+              "choices": [
+                "Kamm",
+                "Kam",
+                "Kammm"
+              ],
+              "id": "doppelkonsonanten-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprache",
+      "title": "Rede und Zeitformen",
+      "summary": "Schreibe Gesprochenes mit Anführungszeichen und erkenne Zeitformen.",
+      "subtopics": [
+        {
+          "id": "woertliche-rede",
+          "title": "Wörtliche Rede nach einem Begleitsatz",
+          "summary": "Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+          "example": "Mila sagt: „Ich bin bereit.“",
+          "questions": [
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Tom sagt: „Ich male.“",
+              "explanation": "Richtig ist „Tom sagt: „Ich male.““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Tom sagt. Inhalt: Ich male.",
+              "choices": [
+                "Tom sagt: „Ich male.“",
+                "Tom sagt „Ich male“.",
+                "Tom sagt, „Ich male“."
+              ],
+              "id": "woertliche-rede-01"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Mia ruft: „Es schneit!“",
+              "explanation": "Richtig ist „Mia ruft: „Es schneit!““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Mia ruft. Inhalt: Es schneit!",
+              "choices": [
+                "Mia ruft: „Es schneit!“",
+                "Mia ruft, „Es schneit“!",
+                "Mia ruft „Es schneit!“:"
+              ],
+              "id": "woertliche-rede-02"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Mara fragt: „Wo ist Jo?“",
+              "explanation": "Richtig ist „Mara fragt: „Wo ist Jo?““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Mara fragt. Inhalt: Wo ist Jo?",
+              "choices": [
+                "Mara fragt: „Wo ist Jo?“",
+                "Mara fragt, „Wo ist Jo“?",
+                "Mara fragt „Wo ist Jo“."
+              ],
+              "id": "woertliche-rede-03"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Ben sagt: „Der Bus kommt.“",
+              "explanation": "Richtig ist „Ben sagt: „Der Bus kommt.““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Ben sagt. Inhalt: Der Bus kommt.",
+              "choices": [
+                "Ben sagt: „Der Bus kommt.“",
+                "Ben sagt „Der Bus kommt“.",
+                "Ben sagt, „Der Bus kommt“."
+              ],
+              "id": "woertliche-rede-04"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Noa fragt: „Ist das dein Buch?“",
+              "explanation": "Richtig ist „Noa fragt: „Ist das dein Buch?““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Noa fragt. Inhalt: Ist das dein Buch?",
+              "choices": [
+                "Noa fragt: „Ist das dein Buch?“",
+                "Noa fragt, „Ist das dein Buch“?",
+                "Noa fragt „Ist das dein Buch“."
+              ],
+              "id": "woertliche-rede-05"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Opa sagt: „Der Tee ist warm.“",
+              "explanation": "Richtig ist „Opa sagt: „Der Tee ist warm.““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Opa sagt. Inhalt: Der Tee ist warm.",
+              "choices": [
+                "Opa sagt: „Der Tee ist warm.“",
+                "Opa sagt „Der Tee ist warm“.",
+                "Opa sagt, „Der Tee ist warm“."
+              ],
+              "id": "woertliche-rede-06"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Lina ruft: „Schaut her!“",
+              "explanation": "Richtig ist „Lina ruft: „Schaut her!““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Lina ruft. Inhalt: Schaut her!",
+              "choices": [
+                "Lina ruft: „Schaut her!“",
+                "Lina ruft, „Schaut her“!",
+                "Lina ruft „Schaut her!“:"
+              ],
+              "id": "woertliche-rede-07"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Nico sagt: „Ich hole den Ball.“",
+              "explanation": "Richtig ist „Nico sagt: „Ich hole den Ball.““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Nico sagt. Inhalt: Ich hole den Ball.",
+              "choices": [
+                "Nico sagt: „Ich hole den Ball.“",
+                "Nico sagt „Ich hole den Ball“.",
+                "Nico sagt, „Ich hole den Ball“."
+              ],
+              "id": "woertliche-rede-08"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Sami fragt: „Wann beginnt das Spiel?“",
+              "explanation": "Richtig ist „Sami fragt: „Wann beginnt das Spiel?““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Sami fragt. Inhalt: Wann beginnt das Spiel?",
+              "choices": [
+                "Sami fragt: „Wann beginnt das Spiel?“",
+                "Sami fragt, „Wann beginnt das Spiel“?",
+                "Sami fragt „Wann beginnt das Spiel“."
+              ],
+              "id": "woertliche-rede-09"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Sara sagt: „Das Fenster ist offen.“",
+              "explanation": "Richtig ist „Sara sagt: „Das Fenster ist offen.““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Sara sagt. Inhalt: Das Fenster ist offen.",
+              "choices": [
+                "Sara sagt: „Das Fenster ist offen.“",
+                "Sara sagt „Das Fenster ist offen“.",
+                "Sara sagt, „Das Fenster ist offen“."
+              ],
+              "id": "woertliche-rede-10"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Toni ruft: „Das hat geklappt!“",
+              "explanation": "Richtig ist „Toni ruft: „Das hat geklappt!““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Toni ruft. Inhalt: Das hat geklappt!",
+              "choices": [
+                "Toni ruft: „Das hat geklappt!“",
+                "Toni ruft, „Das hat geklappt“!",
+                "Toni ruft „Das hat geklappt!“:"
+              ],
+              "id": "woertliche-rede-11"
+            },
+            {
+              "prompt": "Welche Schreibweise ist richtig?",
+              "answer": "Iva fragt: „Wer kommt mit?“",
+              "explanation": "Richtig ist „Iva fragt: „Wer kommt mit?““. Nach „sie sagt“ kann ein Doppelpunkt folgen. Setze die gesprochenen Wörter in Anführungszeichen.",
+              "context": "Iva fragt. Inhalt: Wer kommt mit?",
+              "choices": [
+                "Iva fragt: „Wer kommt mit?“",
+                "Iva fragt, „Wer kommt mit“?",
+                "Iva fragt „Wer kommt mit“."
+              ],
+              "id": "woertliche-rede-12"
+            }
+          ]
+        },
+        {
+          "id": "verbzeiten",
+          "title": "Präsens, Präteritum und Perfekt",
+          "summary": "Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+          "example": "„sie liest“ · „sie las“ · „sie hat gelesen“",
+          "questions": [
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präsens",
+              "explanation": "Richtig ist „Präsens“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Der Hund bellt.",
+              "choices": [
+                "Präsens",
+                "Präteritum",
+                "Perfekt"
+              ],
+              "id": "verbzeiten-01"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präteritum",
+              "explanation": "Richtig ist „Präteritum“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Der Zug fuhr los.",
+              "choices": [
+                "Präteritum",
+                "Präsens",
+                "Perfekt"
+              ],
+              "id": "verbzeiten-02"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Perfekt",
+              "explanation": "Richtig ist „Perfekt“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Ava hat ein Bild gemalt.",
+              "choices": [
+                "Perfekt",
+                "Präsens",
+                "Präteritum"
+              ],
+              "id": "verbzeiten-03"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präsens",
+              "explanation": "Richtig ist „Präsens“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Heute scheint die Sonne.",
+              "choices": [
+                "Präsens",
+                "Präteritum",
+                "Perfekt"
+              ],
+              "id": "verbzeiten-04"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präteritum",
+              "explanation": "Richtig ist „Präteritum“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Lina fand den Schlüssel.",
+              "choices": [
+                "Präteritum",
+                "Perfekt",
+                "Präsens"
+              ],
+              "id": "verbzeiten-05"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Perfekt",
+              "explanation": "Richtig ist „Perfekt“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Wir sind schnell gerannt.",
+              "choices": [
+                "Perfekt",
+                "Präteritum",
+                "Präsens"
+              ],
+              "id": "verbzeiten-06"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präsens",
+              "explanation": "Richtig ist „Präsens“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Niko trägt den Korb.",
+              "choices": [
+                "Präsens",
+                "Perfekt",
+                "Präteritum"
+              ],
+              "id": "verbzeiten-07"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präteritum",
+              "explanation": "Richtig ist „Präteritum“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Den Brief schrieb sie am Abend.",
+              "choices": [
+                "Präteritum",
+                "Präsens",
+                "Perfekt"
+              ],
+              "id": "verbzeiten-08"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Perfekt",
+              "explanation": "Richtig ist „Perfekt“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Ich habe das Buch gelesen.",
+              "choices": [
+                "Perfekt",
+                "Präsens",
+                "Präteritum"
+              ],
+              "id": "verbzeiten-09"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präsens",
+              "explanation": "Richtig ist „Präsens“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Du gehst zum Laden.",
+              "choices": [
+                "Präsens",
+                "Perfekt",
+                "Präteritum"
+              ],
+              "id": "verbzeiten-10"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Präteritum",
+              "explanation": "Richtig ist „Präteritum“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Der Hammer lag im Schuppen.",
+              "choices": [
+                "Präteritum",
+                "Präsens",
+                "Perfekt"
+              ],
+              "id": "verbzeiten-11"
+            },
+            {
+              "prompt": "In welcher Zeitform steht der Satz?",
+              "answer": "Perfekt",
+              "explanation": "Richtig ist „Perfekt“. Das Präsens ist die Gegenwartsform. Das Präteritum ist eine einfache Vergangenheitsform. Perfekt bildet man mit „haben“ oder „sein“ und einem weiteren Verbteil.",
+              "context": "Sie ist nach oben gegangen.",
+              "choices": [
+                "Perfekt",
+                "Präteritum",
+                "Präsens"
+              ],
+              "id": "verbzeiten-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mitteilen",
+      "title": "Anleiten und Rückmeldung geben",
+      "summary": "Ordne genaue Schritte und sprich verständlich über eine Aufgabe.",
+      "subtopics": [
+        {
+          "id": "anleitung",
+          "title": "Schritte einer Anleitung",
+          "summary": "Eine Anleitung nennt Handlungsschritte in sinnvoller Reihenfolge.",
+          "example": "Beim Papierboot kommt das Falten vor dem Auseinanderziehen.",
+          "questions": [
+            {
+              "prompt": "Was geschieht direkt nach dem Falten?",
+              "answer": "Den Falz glatt streichen.",
+              "explanation": "„Den Falz glatt streichen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Lege das Blatt quer. Falte es in der Mitte. Streiche den Falz glatt.",
+              "choices": [
+                "Den Falz glatt streichen.",
+                "Das Blatt querlegen.",
+                "Das Blatt wegwerfen."
+              ],
+              "id": "anleitung-01"
+            },
+            {
+              "prompt": "Was wird feucht gehalten?",
+              "answer": "Die Watte.",
+              "explanation": "„Die Watte.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Lege eine Bohne auf feuchte Watte. Stelle das Gefäß hell. Halte die Watte feucht.",
+              "choices": [
+                "Die Watte.",
+                "Der Tisch.",
+                "Das Fenster."
+              ],
+              "id": "anleitung-02"
+            },
+            {
+              "prompt": "Was muss vor dem Ausschneiden passieren?",
+              "answer": "Den Kreis zeichnen.",
+              "explanation": "„Den Kreis zeichnen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Sammle Papier, Schere und Stift. Zeichne einen Kreis. Schneide den Kreis aus.",
+              "choices": [
+                "Den Kreis zeichnen.",
+                "Die Schere weglegen.",
+                "Einen zweiten Kreis ausschneiden."
+              ],
+              "id": "anleitung-03"
+            },
+            {
+              "prompt": "Was kommt als letzter Schritt?",
+              "answer": "Den Deckel zuschrauben.",
+              "explanation": "„Den Deckel zuschrauben.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Putze die Flasche. Fülle Wasser ein. Schraube den Deckel zu.",
+              "choices": [
+                "Den Deckel zuschrauben.",
+                "Die Flasche putzen.",
+                "Wasser einfüllen."
+              ],
+              "id": "anleitung-04"
+            },
+            {
+              "prompt": "Was steckt beim Zukleben schon im Umschlag?",
+              "answer": "Der Brief.",
+              "explanation": "„Der Brief.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Schreibe die Adresse auf den Umschlag. Stecke den Brief hinein. Klebe ihn zu.",
+              "choices": [
+                "Der Brief.",
+                "Ein Stift.",
+                "Eine Schere."
+              ],
+              "id": "anleitung-05"
+            },
+            {
+              "prompt": "Was muss zum Lesen aufgeschlagen werden?",
+              "answer": "Seite 15.",
+              "explanation": "„Seite 15.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Lege ein Buch auf den Tisch. Öffne es auf Seite 15. Lies den ersten Absatz.",
+              "choices": [
+                "Seite 15.",
+                "Der Buchrücken.",
+                "Seite 50."
+              ],
+              "id": "anleitung-06"
+            },
+            {
+              "prompt": "Wie ist die Knete kurz vor dem Ausstanzen?",
+              "answer": "Flach.",
+              "explanation": "„Flach.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Knete eine Kugel. Drücke sie platt. Stanze eine Form aus.",
+              "choices": [
+                "Flach.",
+                "Flüssig.",
+                "Zu einer Kette geformt."
+              ],
+              "id": "anleitung-07"
+            },
+            {
+              "prompt": "Welcher Schritt benötigt die Markierungen?",
+              "answer": "Zwei gegenüberliegende Ecken verbinden.",
+              "explanation": "„Zwei gegenüberliegende Ecken verbinden.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Zeichne ein Rechteck. Markiere die vier Ecken. Verbinde zwei gegenüberliegende Ecken.",
+              "choices": [
+                "Zwei gegenüberliegende Ecken verbinden.",
+                "Das Rechteck zunächst zeichnen.",
+                "Den Stift weglegen."
+              ],
+              "id": "anleitung-08"
+            },
+            {
+              "prompt": "Was kommt auf die Matte?",
+              "answer": "Die Schuhe.",
+              "explanation": "„Die Schuhe.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Hänge den Mantel auf. Ziehe die Schuhe aus. Stelle sie auf die Matte.",
+              "choices": [
+                "Die Schuhe.",
+                "Der Mantel.",
+                "Der Kleiderhaken."
+              ],
+              "id": "anleitung-09"
+            },
+            {
+              "prompt": "Wann kreist du eine Lösung ein?",
+              "answer": "Nachdem du die Frage gelesen hast.",
+              "explanation": "„Nachdem du die Frage gelesen hast.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Schreibe deinen Namen ganz oben. Lies danach die erste Frage. Kreise die Lösung ein.",
+              "choices": [
+                "Nachdem du die Frage gelesen hast.",
+                "Bevor du die Frage liest.",
+                "Bevor du deinen Namen schreibst."
+              ],
+              "id": "anleitung-10"
+            },
+            {
+              "prompt": "Was tust du, bevor du die Enden verbindest?",
+              "answer": "Die Perlen auffädeln.",
+              "explanation": "„Die Perlen auffädeln.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Hole drei Perlen. Fädle sie auf. Binde die Enden zusammen.",
+              "choices": [
+                "Die Perlen auffädeln.",
+                "Die Enden festkleben.",
+                "Die Perlen abschneiden."
+              ],
+              "id": "anleitung-11"
+            },
+            {
+              "prompt": "Woran erkennst du die passende Wassermenge?",
+              "answer": "An der Markierung.",
+              "explanation": "„An der Markierung.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Fülle die Gießkanne bis zur Markierung. Gieße die Pflanze. Stelle die Kanne zurück.",
+              "choices": [
+                "An der Markierung.",
+                "An der Farbe der Erde.",
+                "Am Namen der Pflanze."
+              ],
+              "id": "anleitung-12"
+            }
+          ]
+        },
+        {
+          "id": "rueckmeldung",
+          "title": "Hilfreiche Rückmeldungen",
+          "summary": "Eine hilfreiche Rückmeldung nennt etwas Konkretes und kann eine umsetzbare Idee geben.",
+          "example": "„Deine Karte hat alle Orte. Ergänze noch die Namen der Straßen.“",
+          "questions": [
+            {
+              "prompt": "Welche Rückmeldung hilft am meisten?",
+              "answer": "Die Bilder sind klar. Schreibe die Überschrift größer.",
+              "explanation": "„Die Bilder sind klar. Schreibe die Überschrift größer.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Kind zeigt ein Plakat. Die Überschrift ist zu klein, aber die Zeichnungen sind verständlich.",
+              "choices": [
+                "Die Bilder sind klar. Schreibe die Überschrift größer.",
+                "Das Plakat ist halt schlecht.",
+                "Na und?"
+              ],
+              "id": "rueckmeldung-01"
+            },
+            {
+              "prompt": "Wie kannst du freundlich um eine Veränderung bitten?",
+              "answer": "Kannst du den ersten Absatz etwas lauter lesen?",
+              "explanation": "„Kannst du den ersten Absatz etwas lauter lesen?“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Nora liest zu leise vor.",
+              "choices": [
+                "Kannst du den ersten Absatz etwas lauter lesen?",
+                "Hör auf zu lesen.",
+                "Was liest du überhaupt?"
+              ],
+              "id": "rueckmeldung-02"
+            },
+            {
+              "prompt": "Was schlägst du konkret vor?",
+              "answer": "Zeigt zu jedem wichtigen Punkt ein Beispiel.",
+              "explanation": "„Zeigt zu jedem wichtigen Punkt ein Beispiel.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Team nennt beim Vortrag keine Beispiele.",
+              "choices": [
+                "Zeigt zu jedem wichtigen Punkt ein Beispiel.",
+                "Macht alles anders.",
+                "Redet einfach irgendwas."
+              ],
+              "id": "rueckmeldung-03"
+            },
+            {
+              "prompt": "Wie kannst du die Wirkung beschreiben?",
+              "answer": "Bei der schnellen Aufzählung konnte ich nicht alles verstehen.",
+              "explanation": "„Bei der schnellen Aufzählung konnte ich nicht alles verstehen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Mika zählt bei einem Vortrag zu schnell auf.",
+              "choices": [
+                "Bei der schnellen Aufzählung konnte ich nicht alles verstehen.",
+                "Du kannst nie gut erklären.",
+                "Alle finden dich anstrengend."
+              ],
+              "id": "rueckmeldung-04"
+            },
+            {
+              "prompt": "Was zeigt, dass du zuhörst?",
+              "answer": "Ich warte und fasse danach den wichtigsten Punkt zusammen.",
+              "explanation": "„Ich warte und fasse danach den wichtigsten Punkt zusammen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Jemand hat die Antwort auf deine Frage noch nicht beendet.",
+              "choices": [
+                "Ich warte und fasse danach den wichtigsten Punkt zusammen.",
+                "Ich rede über ein anderes Thema.",
+                "Ich beantworte meine Frage selbst."
+              ],
+              "id": "rueckmeldung-05"
+            },
+            {
+              "prompt": "Welche Bitte ist konkret?",
+              "answer": "Schreibt bitte alle Vornamen unter den Text.",
+              "explanation": "„Schreibt bitte alle Vornamen unter den Text.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Im Gruppenheft fehlen die Namen der Autorinnen und Autoren.",
+              "choices": [
+                "Schreibt bitte alle Vornamen unter den Text.",
+                "Verbessert das Heft.",
+                "Nehmt ein ganz anderes Thema."
+              ],
+              "id": "rueckmeldung-06"
+            },
+            {
+              "prompt": "Welche Rückmeldung bezieht sich auf das Bild?",
+              "answer": "Ich kann die hintere Figur kaum sehen.",
+              "explanation": "„Ich kann die hintere Figur kaum sehen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Auf dem Bild sind zwei Figuren. Eine ist verdeckt.",
+              "choices": [
+                "Ich kann die hintere Figur kaum sehen.",
+                "Das ist schlecht gemacht.",
+                "Du malst immer schnell."
+              ],
+              "id": "rueckmeldung-07"
+            },
+            {
+              "prompt": "Welche Nachfrage hilft?",
+              "answer": "Wie viele Milliliter Wasser brauchen wir?",
+              "explanation": "„Wie viele Milliliter Wasser brauchen wir?“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Bei einer Anleitung fehlt, wie viel Wasser gebraucht wird.",
+              "choices": [
+                "Wie viele Milliliter Wasser brauchen wir?",
+                "Wie spät ist es?",
+                "Ist die Seite schön?"
+              ],
+              "id": "rueckmeldung-08"
+            },
+            {
+              "prompt": "Was kannst du sagen?",
+              "answer": "Kannst du die ersten Gründe noch einmal nennen?",
+              "explanation": "„Kannst du die ersten Gründe noch einmal nennen?“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Lea erklärt mehrere Gründe für ihre Wahl. Du verstehst nur den letzten Grund.",
+              "choices": [
+                "Kannst du die ersten Gründe noch einmal nennen?",
+                "Ich habe verstanden, obwohl ich es nicht habe.",
+                "Du musst aufhören."
+              ],
+              "id": "rueckmeldung-09"
+            },
+            {
+              "prompt": "Was kannst du ihn bitten?",
+              "answer": "Erkläre mir die Schritte in deinen eigenen Worten.",
+              "explanation": "„Erkläre mir die Schritte in deinen eigenen Worten.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Freund hat deine Erklärung verstanden und hilft dir, sie zu prüfen.",
+              "choices": [
+                "Erkläre mir die Schritte in deinen eigenen Worten.",
+                "Sag schnell „ja“.",
+                "Versuche, die Frage zu vergessen."
+              ],
+              "id": "rueckmeldung-10"
+            },
+            {
+              "prompt": "Welche Reaktion lädt zum Weiterreden ein?",
+              "answer": "Warum siehst du das anders?",
+              "explanation": "„Warum siehst du das anders?“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Im Gespräch hat Jo eine andere Meinung.",
+              "choices": [
+                "Warum siehst du das anders?",
+                "Du liegst immer falsch.",
+                "Wir hören jetzt auf."
+              ],
+              "id": "rueckmeldung-11"
+            },
+            {
+              "prompt": "Welche Rückmeldung nennt einen konkreten Grund?",
+              "answer": "Der Schluss überrascht mich, weil vorher niemand die Katze erwähnt.",
+              "explanation": "„Der Schluss überrascht mich, weil vorher niemand die Katze erwähnt.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Kind hat bei der Geschichte einen überraschenden Schluss geschrieben.",
+              "choices": [
+                "Der Schluss überrascht mich, weil vorher niemand die Katze erwähnt.",
+                "Der Text ist einfach cool.",
+                "Schreib nie wieder über Katzen."
+              ],
+              "id": "rueckmeldung-12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

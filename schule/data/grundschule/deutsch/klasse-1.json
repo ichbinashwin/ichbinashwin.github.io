@@ -1,0 +1,1636 @@
+{
+  "school": "grundschule",
+  "subject": "deutsch",
+  "grade": 1,
+  "sources": [
+    {
+      "title": "KMK · Bildungsstandards Deutsch für den Primarbereich",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Deutsch.pdf"
+    },
+    {
+      "title": "Bayern · LehrplanPLUS Deutsch 1/2",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/1/deutsch"
+    },
+    {
+      "title": "Sachsen · Grundschule Deutsch",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/908/1tblk6cNNahu0dAWKRuO"
+    }
+  ],
+  "topics": [
+    {
+      "id": "woerter",
+      "title": "Laute und Silben",
+      "summary": "Höre genau hin und zerlege Wörter in kleine Teile.",
+      "subtopics": [
+        {
+          "id": "anlaute",
+          "title": "Anlaute hören",
+          "summary": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+          "example": "Maus beginnt mit M.",
+          "questions": [
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "M",
+              "explanation": "Richtig ist „M“. Er steht ganz am Anfang des Wortes.",
+              "context": "Maus",
+              "choices": [
+                "M",
+                "N",
+                "L"
+              ],
+              "id": "anlaute-01"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "S",
+              "explanation": "Richtig ist „S“. Er steht ganz am Anfang des Wortes.",
+              "context": "Sofa",
+              "choices": [
+                "S",
+                "F",
+                "O"
+              ],
+              "id": "anlaute-02"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "L",
+              "explanation": "Richtig ist „L“. Er steht ganz am Anfang des Wortes.",
+              "context": "Lama",
+              "choices": [
+                "L",
+                "M",
+                "A"
+              ],
+              "id": "anlaute-03"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "R",
+              "explanation": "Richtig ist „R“. Er steht ganz am Anfang des Wortes.",
+              "context": "Rose",
+              "choices": [
+                "R",
+                "S",
+                "O"
+              ],
+              "id": "anlaute-04"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "N",
+              "explanation": "Richtig ist „N“. Er steht ganz am Anfang des Wortes.",
+              "context": "Nase",
+              "choices": [
+                "N",
+                "M",
+                "E"
+              ],
+              "id": "anlaute-05"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "T",
+              "explanation": "Richtig ist „T“. Er steht ganz am Anfang des Wortes.",
+              "context": "Tasse",
+              "choices": [
+                "T",
+                "A",
+                "K"
+              ],
+              "id": "anlaute-06"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "H",
+              "explanation": "Richtig ist „H“. Er steht ganz am Anfang des Wortes.",
+              "context": "Hase",
+              "choices": [
+                "H",
+                "N",
+                "A"
+              ],
+              "id": "anlaute-07"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "B",
+              "explanation": "Richtig ist „B“. Er steht ganz am Anfang des Wortes.",
+              "context": "Bus",
+              "choices": [
+                "B",
+                "D",
+                "P"
+              ],
+              "id": "anlaute-08"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "F",
+              "explanation": "Richtig ist „F“. Er steht ganz am Anfang des Wortes.",
+              "context": "Fenster",
+              "choices": [
+                "F",
+                "T",
+                "E"
+              ],
+              "id": "anlaute-09"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "K",
+              "explanation": "Richtig ist „K“. Er steht ganz am Anfang des Wortes.",
+              "context": "Katze",
+              "choices": [
+                "K",
+                "T",
+                "Z"
+              ],
+              "id": "anlaute-10"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "D",
+              "explanation": "Richtig ist „D“. Er steht ganz am Anfang des Wortes.",
+              "context": "Dose",
+              "choices": [
+                "D",
+                "T",
+                "S"
+              ],
+              "id": "anlaute-11"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "R",
+              "explanation": "Richtig ist „R“. Er steht ganz am Anfang des Wortes.",
+              "context": "Rakete",
+              "choices": [
+                "R",
+                "K",
+                "A"
+              ],
+              "id": "anlaute-12"
+            },
+            {
+              "prompt": "Mit welchem Buchstaben beginnt das Wort?",
+              "answer": "P",
+              "explanation": "Richtig ist „P“. Er steht ganz am Anfang des Wortes.",
+              "context": "Panda",
+              "choices": [
+                "P",
+                "B",
+                "D"
+              ],
+              "id": "anlaute-13"
+            }
+          ]
+        },
+        {
+          "id": "silben",
+          "title": "Silben klatschen",
+          "summary": "Zu jeder Silbe kannst du einmal klatschen. Sag das Wort langsam und zähle mit.",
+          "example": "Ra-ke-te hat drei Silben.",
+          "questions": [
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "2",
+              "explanation": "Son-ne hat zwei Silben.",
+              "context": "Sonne",
+              "choices": [
+                "2",
+                "1",
+                "3"
+              ],
+              "id": "silben-01"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "1",
+              "explanation": "Ball kannst du mit einem Klatschen sprechen.",
+              "context": "Ball",
+              "choices": [
+                "1",
+                "2",
+                "3"
+              ],
+              "id": "silben-02"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "3",
+              "explanation": "To-ma-te hat drei Silben.",
+              "context": "Tomate",
+              "choices": [
+                "3",
+                "2",
+                "4"
+              ],
+              "id": "silben-03"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "3",
+              "explanation": "Ba-na-ne hat drei Silben.",
+              "context": "Banane",
+              "choices": [
+                "3",
+                "1",
+                "2"
+              ],
+              "id": "silben-04"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "1",
+              "explanation": "Brot hat eine Silbe.",
+              "context": "Brot",
+              "choices": [
+                "1",
+                "2",
+                "3"
+              ],
+              "id": "silben-05"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "2",
+              "explanation": "Kis-te hat zwei Silben.",
+              "context": "Kiste",
+              "choices": [
+                "2",
+                "1",
+                "3"
+              ],
+              "id": "silben-06"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "2",
+              "explanation": "Li-mo hat zwei Silben.",
+              "context": "Limo",
+              "choices": [
+                "2",
+                "1",
+                "4"
+              ],
+              "id": "silben-07"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "2",
+              "explanation": "Nu-del hat zwei Silben.",
+              "context": "Nudel",
+              "choices": [
+                "2",
+                "1",
+                "3"
+              ],
+              "id": "silben-08"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "3",
+              "explanation": "E-le-fant hat drei Silben.",
+              "context": "Elefant",
+              "choices": [
+                "3",
+                "2",
+                "4"
+              ],
+              "id": "silben-09"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "1",
+              "explanation": "Eis hat eine Silbe.",
+              "context": "Eis",
+              "choices": [
+                "1",
+                "2",
+                "3"
+              ],
+              "id": "silben-10"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "5",
+              "explanation": "Lo-ko-mo-ti-ve hat fünf Silben.",
+              "context": "Lokomotive",
+              "choices": [
+                "5",
+                "4",
+                "3"
+              ],
+              "id": "silben-11"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "2",
+              "explanation": "En-te hat zwei Silben.",
+              "context": "Ente",
+              "choices": [
+                "2",
+                "1",
+                "3"
+              ],
+              "id": "silben-12"
+            },
+            {
+              "prompt": "Wie viele Silben hat das Wort?",
+              "answer": "1",
+              "explanation": "Hut hat eine Silbe.",
+              "context": "Hut",
+              "choices": [
+                "1",
+                "2",
+                "3"
+              ],
+              "id": "silben-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "title": "Erste Wörter und Sätze lesen",
+      "summary": "Lies kurze Texte und finde das Wort oder die Information, die passt.",
+      "subtopics": [
+        {
+          "id": "lesewoerter",
+          "title": "Wörter passend einsetzen",
+          "summary": "Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+          "example": "„Im Garten blüht eine ___“ passt zu „Blume“.",
+          "questions": [
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Bellen",
+              "explanation": "Richtig ist „Bellen“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Der Hund bellt. Man hört sein ___.",
+              "choices": [
+                "Bellen",
+                "Malen",
+                "Schlafen"
+              ],
+              "id": "lesewoerter-01"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Ente",
+              "explanation": "Richtig ist „Ente“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Die ___ schwimmt im Teich und quakt.",
+              "choices": [
+                "Ente",
+                "Katze",
+                "Maus"
+              ],
+              "id": "lesewoerter-02"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Licht",
+              "explanation": "Richtig ist „Licht“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Es ist dunkel. Pia macht das ___ an.",
+              "choices": [
+                "Licht",
+                "Heft",
+                "Brot"
+              ],
+              "id": "lesewoerter-03"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Handschuhe",
+              "explanation": "Richtig ist „Handschuhe“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Im Schnee trägt Bo warme ___ an den Händen.",
+              "choices": [
+                "Handschuhe",
+                "Schuhe",
+                "Hüte"
+              ],
+              "id": "lesewoerter-04"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Elefantenkuh",
+              "explanation": "Richtig ist „Elefantenkuh“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Die ___ hat einen langen Rüssel.",
+              "choices": [
+                "Elefantenkuh",
+                "Katze",
+                "Ziege"
+              ],
+              "id": "lesewoerter-05"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Schnee",
+              "explanation": "Richtig ist „Schnee“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Im Winter fällt weißer ___ vom Himmel.",
+              "choices": [
+                "Schnee",
+                "Sand",
+                "Saft"
+              ],
+              "id": "lesewoerter-06"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Apfel",
+              "explanation": "Richtig ist „Apfel“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Im Korb liegt ein runder, roter ___.",
+              "choices": [
+                "Apfel",
+                "Pinsel",
+                "Tisch"
+              ],
+              "id": "lesewoerter-07"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Gras",
+              "explanation": "Richtig ist „Gras“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Auf der Wiese wächst grünes ___.",
+              "choices": [
+                "Gras",
+                "Salz",
+                "Glas"
+              ],
+              "id": "lesewoerter-08"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Becher",
+              "explanation": "Richtig ist „Becher“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Zum Trinken fülle ich Wasser in einen ___.",
+              "choices": [
+                "Becher",
+                "Topflappen",
+                "Schuh"
+              ],
+              "id": "lesewoerter-09"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Sonne",
+              "explanation": "Richtig ist „Sonne“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Am Himmel scheint die ___ hell.",
+              "choices": [
+                "Sonne",
+                "Suppe",
+                "Socke"
+              ],
+              "id": "lesewoerter-10"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Schere",
+              "explanation": "Richtig ist „Schere“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Leni schneidet Papier mit der ___.",
+              "choices": [
+                "Schere",
+                "Tasse",
+                "Hose"
+              ],
+              "id": "lesewoerter-11"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Stift",
+              "explanation": "Richtig ist „Stift“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Ben malt bunte Streifen mit einem ___.",
+              "choices": [
+                "Stift",
+                "Kissen",
+                "Ball"
+              ],
+              "id": "lesewoerter-12"
+            },
+            {
+              "prompt": "Welches Wort passt am besten in die Lücke?",
+              "answer": "Wasser",
+              "explanation": "Richtig ist „Wasser“. Lies den ganzen Satz. Suche ein Wort, das zum Hinweis im Satz passt.",
+              "context": "Der Fisch atmet im ___.",
+              "choices": [
+                "Wasser",
+                "Sandkasten",
+                "Schrank"
+              ],
+              "id": "lesewoerter-13"
+            }
+          ]
+        },
+        {
+          "id": "saetze-lesen",
+          "title": "Kurze Sätze verstehen",
+          "summary": "Lies den Satz bis zum Ende. Finde darin das Wort, das die Frage beantwortet.",
+          "example": "„Mila hat drei Stifte.“ Auf „Wie viele?“ antwortest du mit „drei“.",
+          "questions": [
+            {
+              "prompt": "Wohin legt Nila den Hut?",
+              "answer": "Auf den Stuhl.",
+              "explanation": "„Auf den Stuhl.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Nila legt den roten Hut auf den Stuhl.",
+              "choices": [
+                "Auf den Stuhl.",
+                "Unter das Bett.",
+                "In die Tasche."
+              ],
+              "id": "saetze-lesen-01"
+            },
+            {
+              "prompt": "Was trinkt Ari?",
+              "answer": "Wasser.",
+              "explanation": "„Wasser.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ari isst eine Birne und trinkt Wasser.",
+              "choices": [
+                "Wasser.",
+                "Milch.",
+                "Saft."
+              ],
+              "id": "saetze-lesen-02"
+            },
+            {
+              "prompt": "Wie viele Bälle liegen im Hof?",
+              "answer": "Zwei.",
+              "explanation": "„Zwei.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Im Hof liegen zwei Bälle und ein Seil.",
+              "choices": [
+                "Zwei.",
+                "Drei.",
+                "Einer."
+              ],
+              "id": "saetze-lesen-03"
+            },
+            {
+              "prompt": "Welche Farbe hat das Boot?",
+              "answer": "Grün.",
+              "explanation": "„Grün.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Das grüne Boot fährt über den See.",
+              "choices": [
+                "Grün.",
+                "Blau.",
+                "Rot."
+              ],
+              "id": "saetze-lesen-04"
+            },
+            {
+              "prompt": "Was holt Emma?",
+              "answer": "Ein Buch.",
+              "explanation": "„Ein Buch.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Emma holt ihr Buch aus dem Regal.",
+              "choices": [
+                "Ein Buch.",
+                "Einen Stift.",
+                "Eine Tasche."
+              ],
+              "id": "saetze-lesen-05"
+            },
+            {
+              "prompt": "Wo schläft der Hund?",
+              "answer": "Neben der Tür.",
+              "explanation": "„Neben der Tür.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Der kleine Hund schläft neben der Tür.",
+              "choices": [
+                "Neben der Tür.",
+                "Auf dem Bett.",
+                "Im Garten."
+              ],
+              "id": "saetze-lesen-06"
+            },
+            {
+              "prompt": "Wer bringt die Äpfel?",
+              "answer": "Oma.",
+              "explanation": "„Oma.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Oma bringt zwei Äpfel in die Küche.",
+              "choices": [
+                "Oma.",
+                "Opa.",
+                "Mia."
+              ],
+              "id": "saetze-lesen-07"
+            },
+            {
+              "prompt": "Wann kommt der Bus?",
+              "answer": "Nach der Pause.",
+              "explanation": "„Nach der Pause.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Der Bus kommt nach der Pause.",
+              "choices": [
+                "Nach der Pause.",
+                "Vor der Pause.",
+                "In der Nacht."
+              ],
+              "id": "saetze-lesen-08"
+            },
+            {
+              "prompt": "Welche Form klebt Mio auf?",
+              "answer": "Einen Stern.",
+              "explanation": "„Einen Stern.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Mio klebt einen Stern auf die Karte.",
+              "choices": [
+                "Einen Stern.",
+                "Einen Kreis.",
+                "Ein Dreieck."
+              ],
+              "id": "saetze-lesen-09"
+            },
+            {
+              "prompt": "Wie bewegt sich das Pferd?",
+              "answer": "Langsam.",
+              "explanation": "„Langsam.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Das Pferd trottet langsam zum Zaun.",
+              "choices": [
+                "Langsam.",
+                "Hüpfend.",
+                "Rasend schnell."
+              ],
+              "id": "saetze-lesen-10"
+            },
+            {
+              "prompt": "Wo findet Eli die Tasche?",
+              "answer": "Im Flur.",
+              "explanation": "„Im Flur.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Eli findet die gelbe Tasche im Flur.",
+              "choices": [
+                "Im Flur.",
+                "Im Bad.",
+                "Auf der Straße."
+              ],
+              "id": "saetze-lesen-11"
+            },
+            {
+              "prompt": "Woraus besteht der Turm?",
+              "answer": "Aus Holz.",
+              "explanation": "„Aus Holz.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ida und Bo bauen einen Turm aus Holz.",
+              "choices": [
+                "Aus Holz.",
+                "Aus Glas.",
+                "Aus Stein."
+              ],
+              "id": "saetze-lesen-12"
+            },
+            {
+              "prompt": "Welche Farbe hat die Mütze?",
+              "answer": "Blau.",
+              "explanation": "„Blau.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Die rote Jacke gehört dem Kind mit der blauen Mütze.",
+              "choices": [
+                "Blau.",
+                "Rot.",
+                "Gelb."
+              ],
+              "id": "saetze-lesen-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "title": "Sätze richtig schreiben",
+      "summary": "Satzanfänge erkennen und am Ende das richtige Zeichen setzen.",
+      "subtopics": [
+        {
+          "id": "satzanfang",
+          "title": "Am Satzanfang großschreiben",
+          "summary": "Das erste Wort im Satz schreibst du groß.",
+          "example": "Aus „heute gehen wir“ wird „Heute gehen wir.“",
+          "questions": [
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Heute",
+              "explanation": "Richtig ist „Heute“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ gehen wir in den Park.",
+              "choices": [
+                "Heute",
+                "heute",
+                "HEute"
+              ],
+              "id": "satzanfang-01"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Das",
+              "explanation": "Richtig ist „Das“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ ist mein Buch.",
+              "choices": [
+                "Das",
+                "das",
+                "dAs"
+              ],
+              "id": "satzanfang-02"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Er",
+              "explanation": "Richtig ist „Er“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ läuft zum Bus.",
+              "choices": [
+                "Er",
+                "er",
+                "eR"
+              ],
+              "id": "satzanfang-03"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Wir",
+              "explanation": "Richtig ist „Wir“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ holen den Ball.",
+              "choices": [
+                "Wir",
+                "wir",
+                "wIr"
+              ],
+              "id": "satzanfang-04"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Morgen",
+              "explanation": "Richtig ist „Morgen“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ scheint die Sonne.",
+              "choices": [
+                "Morgen",
+                "morgen",
+                "mOrgen"
+              ],
+              "id": "satzanfang-05"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Jetzt",
+              "explanation": "Richtig ist „Jetzt“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ wache ich auf.",
+              "choices": [
+                "Jetzt",
+                "jetzt",
+                "jEtzt"
+              ],
+              "id": "satzanfang-06"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Draußen",
+              "explanation": "Richtig ist „Draußen“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ regnet es in der Stadt.",
+              "choices": [
+                "Draußen",
+                "draußen",
+                "drauẞen"
+              ],
+              "id": "satzanfang-07"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Dann",
+              "explanation": "Richtig ist „Dann“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ springt die Katze ins Gras.",
+              "choices": [
+                "Dann",
+                "dann",
+                "dAnn"
+              ],
+              "id": "satzanfang-08"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Dort",
+              "explanation": "Richtig ist „Dort“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ ruft ein Kind.",
+              "choices": [
+                "Dort",
+                "dort",
+                "dOrt"
+              ],
+              "id": "satzanfang-09"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Gleich",
+              "explanation": "Richtig ist „Gleich“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ beginnt das Spiel.",
+              "choices": [
+                "Gleich",
+                "gleich",
+                "glEich"
+              ],
+              "id": "satzanfang-10"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Manchmal",
+              "explanation": "Richtig ist „Manchmal“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ trägt sie rote Schuhe.",
+              "choices": [
+                "Manchmal",
+                "manchmal",
+                "mAnchmAl"
+              ],
+              "id": "satzanfang-11"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Hier",
+              "explanation": "Richtig ist „Hier“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ höre ich Musik.",
+              "choices": [
+                "Hier",
+                "hier",
+                "hIer"
+              ],
+              "id": "satzanfang-12"
+            },
+            {
+              "prompt": "Welches Wort gehört an den Anfang dieses Satzes?",
+              "answer": "Bald",
+              "explanation": "Richtig ist „Bald“. Das erste Wort im Satz schreibst du groß.",
+              "context": "___ landet der Vogel.",
+              "choices": [
+                "Bald",
+                "bald",
+                "bAld"
+              ],
+              "id": "satzanfang-13"
+            }
+          ]
+        },
+        {
+          "id": "satzende",
+          "title": "Punkt oder Fragezeichen",
+          "summary": "Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+          "example": "„Kommst du mit?“ fragt. „Ich komme mit.“ erzählt etwas.",
+          "questions": [
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": "?",
+              "explanation": "Richtig ist „?“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Wo ist meine Mütze ___",
+              "choices": [
+                "?",
+                ".",
+                ","
+              ],
+              "id": "satzende-01"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": ".",
+              "explanation": "Richtig ist „.“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Der Vogel sitzt auf dem Ast ___",
+              "choices": [
+                ".",
+                "?",
+                ","
+              ],
+              "id": "satzende-02"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": "?",
+              "explanation": "Richtig ist „?“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Wie heißt dein Hund ___",
+              "choices": [
+                "?",
+                ".",
+                ","
+              ],
+              "id": "satzende-03"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": ".",
+              "explanation": "Richtig ist „.“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Ben trägt eine blaue Jacke ___",
+              "choices": [
+                ".",
+                "?",
+                ","
+              ],
+              "id": "satzende-04"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": "?",
+              "explanation": "Richtig ist „?“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Kommst du morgen zu uns ___",
+              "choices": [
+                "?",
+                ".",
+                ","
+              ],
+              "id": "satzende-05"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": ".",
+              "explanation": "Richtig ist „.“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Mia malt ein rotes Haus ___",
+              "choices": [
+                ".",
+                "?",
+                ","
+              ],
+              "id": "satzende-06"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": "?",
+              "explanation": "Richtig ist „?“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Wann fährt der Zug ___",
+              "choices": [
+                "?",
+                ".",
+                ","
+              ],
+              "id": "satzende-07"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": ".",
+              "explanation": "Richtig ist „.“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Die Ente schwimmt im Teich ___",
+              "choices": [
+                ".",
+                "?",
+                ","
+              ],
+              "id": "satzende-08"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": "?",
+              "explanation": "Richtig ist „?“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Wer hat das Seil ___",
+              "choices": [
+                "?",
+                ".",
+                ","
+              ],
+              "id": "satzende-09"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": ".",
+              "explanation": "Richtig ist „.“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Heute essen wir Suppe ___",
+              "choices": [
+                ".",
+                "?",
+                ","
+              ],
+              "id": "satzende-10"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": "?",
+              "explanation": "Richtig ist „?“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Sind alle Bälle im Korb ___",
+              "choices": [
+                "?",
+                ".",
+                ","
+              ],
+              "id": "satzende-11"
+            },
+            {
+              "prompt": "Welches Zeichen passt ans Satzende?",
+              "answer": ".",
+              "explanation": "Richtig ist „.“. Eine Frage endet mit einem Fragezeichen. Ein Aussagesatz endet gewöhnlich mit einem Punkt.",
+              "context": "Mein Opa liest ein Buch ___",
+              "choices": [
+                ".",
+                "?",
+                ","
+              ],
+              "id": "satzende-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprache",
+      "title": "Mit Wörtern spielen",
+      "summary": "Entdecke Reime und passende Begleiter für Namenwörter.",
+      "subtopics": [
+        {
+          "id": "reime",
+          "title": "Reimwörter finden",
+          "summary": "Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+          "example": "Haus reimt sich auf Maus.",
+          "questions": [
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Maus",
+              "explanation": "Richtig ist „Maus“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Haus",
+              "choices": [
+                "Maus",
+                "Tür",
+                "Dach"
+              ],
+              "id": "reime-01"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Sand",
+              "explanation": "Richtig ist „Sand“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Hand",
+              "choices": [
+                "Sand",
+                "Ring",
+                "Finger"
+              ],
+              "id": "reime-02"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Mut",
+              "explanation": "Richtig ist „Mut“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Hut",
+              "choices": [
+                "Mut",
+                "Schal",
+                "Kappe"
+              ],
+              "id": "reime-03"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Tonne",
+              "explanation": "Richtig ist „Tonne“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Sonne",
+              "choices": [
+                "Tonne",
+                "Regen",
+                "Stern"
+              ],
+              "id": "reime-04"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Bein",
+              "explanation": "Richtig ist „Bein“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Stein",
+              "choices": [
+                "Bein",
+                "Mauer",
+                "Mond"
+              ],
+              "id": "reime-05"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Traum",
+              "explanation": "Richtig ist „Traum“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Baum",
+              "choices": [
+                "Traum",
+                "Wald",
+                "Ast"
+              ],
+              "id": "reime-06"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Gesicht",
+              "explanation": "Richtig ist „Gesicht“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Licht",
+              "choices": [
+                "Gesicht",
+                "Nacht",
+                "Lampe"
+              ],
+              "id": "reime-07"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Hase",
+              "explanation": "Richtig ist „Hase“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Nase",
+              "choices": [
+                "Hase",
+                "Mund",
+                "Igel"
+              ],
+              "id": "reime-08"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Fisch",
+              "explanation": "Richtig ist „Fisch“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Tisch",
+              "choices": [
+                "Fisch",
+                "Stuhl",
+                "Bett"
+              ],
+              "id": "reime-09"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Wind",
+              "explanation": "Richtig ist „Wind“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Kind",
+              "choices": [
+                "Wind",
+                "Tinte",
+                "Schuh"
+              ],
+              "id": "reime-10"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Boot",
+              "explanation": "Richtig ist „Boot“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Brot",
+              "choices": [
+                "Boot",
+                "Käse",
+                "Teig"
+              ],
+              "id": "reime-11"
+            },
+            {
+              "prompt": "Welches Wort reimt sich darauf?",
+              "answer": "Wiese",
+              "explanation": "Richtig ist „Wiese“. Reimwörter klingen vom letzten betonten Vokal an gleich oder sehr ähnlich.",
+              "context": "Riese",
+              "choices": [
+                "Wiese",
+                "Hund",
+                "Bär"
+              ],
+              "id": "reime-12"
+            }
+          ]
+        },
+        {
+          "id": "artikel",
+          "title": "Der, die oder das",
+          "summary": "Vor einem Namenwort kann ein Begleiter stehen. Lerne den Begleiter zusammen mit dem Wort.",
+          "example": "Man sagt „der Hund“, „die Katze“ und „das Pferd“.",
+          "questions": [
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "der",
+              "explanation": "Richtig ist „der“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Baum",
+              "choices": [
+                "der",
+                "die",
+                "das"
+              ],
+              "id": "artikel-01"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "die",
+              "explanation": "Richtig ist „die“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Sonne",
+              "choices": [
+                "die",
+                "der",
+                "das"
+              ],
+              "id": "artikel-02"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "das",
+              "explanation": "Richtig ist „das“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Buch",
+              "choices": [
+                "das",
+                "der",
+                "die"
+              ],
+              "id": "artikel-03"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "der",
+              "explanation": "Richtig ist „der“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Hut",
+              "choices": [
+                "der",
+                "das",
+                "die"
+              ],
+              "id": "artikel-04"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "die",
+              "explanation": "Richtig ist „die“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Tasche",
+              "choices": [
+                "die",
+                "das",
+                "der"
+              ],
+              "id": "artikel-05"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "das",
+              "explanation": "Richtig ist „das“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Brot",
+              "choices": [
+                "das",
+                "die",
+                "der"
+              ],
+              "id": "artikel-06"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "der",
+              "explanation": "Richtig ist „der“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Stift",
+              "choices": [
+                "der",
+                "die",
+                "das"
+              ],
+              "id": "artikel-07"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "die",
+              "explanation": "Richtig ist „die“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Vase",
+              "choices": [
+                "die",
+                "das",
+                "der"
+              ],
+              "id": "artikel-08"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "das",
+              "explanation": "Richtig ist „das“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Fenster",
+              "choices": [
+                "das",
+                "die",
+                "der"
+              ],
+              "id": "artikel-09"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "der",
+              "explanation": "Richtig ist „der“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Tisch",
+              "choices": [
+                "der",
+                "das",
+                "die"
+              ],
+              "id": "artikel-10"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "die",
+              "explanation": "Richtig ist „die“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Wiese",
+              "choices": [
+                "die",
+                "der",
+                "das"
+              ],
+              "id": "artikel-11"
+            },
+            {
+              "prompt": "Welcher bestimmte Begleiter passt in der Einzahl?",
+              "answer": "das",
+              "explanation": "Richtig ist „das“. Sprich den Begleiter und das Wort zusammen.",
+              "context": "Kissen",
+              "choices": [
+                "das",
+                "der",
+                "die"
+              ],
+              "id": "artikel-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mitteilen",
+      "title": "Erzählen und zuhören",
+      "summary": "Ordne Wörter zu einem Satz und übe freundliche Gespräche.",
+      "subtopics": [
+        {
+          "id": "saetze-bauen",
+          "title": "Einen Satz bauen",
+          "summary": "Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+          "example": "Aus „liest · das Kind“ wird „Das Kind liest.“",
+          "questions": [
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Der Fisch schwimmt.",
+              "explanation": "Richtig ist „Der Fisch schwimmt.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Fisch · Der · schwimmt",
+              "choices": [
+                "Der Fisch schwimmt.",
+                "Fisch der schwimmt.",
+                "Der schwimmt Fisch."
+              ],
+              "id": "saetze-bauen-01"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Der Hund bellt.",
+              "explanation": "Richtig ist „Der Hund bellt.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Hund · bellt · Der",
+              "choices": [
+                "Der Hund bellt.",
+                "Hund der bellt.",
+                "Der bellt Hund."
+              ],
+              "id": "saetze-bauen-02"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Die Katze schläft.",
+              "explanation": "Richtig ist „Die Katze schläft.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Katze · schläft · Die",
+              "choices": [
+                "Die Katze schläft.",
+                "Katze die schläft.",
+                "Die schläft Katze."
+              ],
+              "id": "saetze-bauen-03"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Das Kind singt.",
+              "explanation": "Richtig ist „Das Kind singt.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Kind · Das · singt",
+              "choices": [
+                "Das Kind singt.",
+                "Kind das singt.",
+                "Das singt Kind."
+              ],
+              "id": "saetze-bauen-04"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Der Vogel fliegt.",
+              "explanation": "Richtig ist „Der Vogel fliegt.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Vogel · fliegt · Der",
+              "choices": [
+                "Der Vogel fliegt.",
+                "Vogel der fliegt.",
+                "Der fliegt Vogel."
+              ],
+              "id": "saetze-bauen-05"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Das Pferd läuft.",
+              "explanation": "Richtig ist „Das Pferd läuft.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Pferd · läuft · Das",
+              "choices": [
+                "Das Pferd läuft.",
+                "Pferd das läuft.",
+                "Das läuft Pferd."
+              ],
+              "id": "saetze-bauen-06"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Die Blume wächst.",
+              "explanation": "Richtig ist „Die Blume wächst.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Blume · wächst · Die",
+              "choices": [
+                "Die Blume wächst.",
+                "Blume die wächst.",
+                "Die wächst Blume."
+              ],
+              "id": "saetze-bauen-07"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Der Bus hält.",
+              "explanation": "Richtig ist „Der Bus hält.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Bus · hält · Der",
+              "choices": [
+                "Der Bus hält.",
+                "Bus der hält.",
+                "Der hält Bus."
+              ],
+              "id": "saetze-bauen-08"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Die Ente watschelt.",
+              "explanation": "Richtig ist „Die Ente watschelt.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Ente · watschelt · Die",
+              "choices": [
+                "Die Ente watschelt.",
+                "Ente die watschelt.",
+                "Die watschelt Ente."
+              ],
+              "id": "saetze-bauen-09"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Das Licht leuchtet.",
+              "explanation": "Richtig ist „Das Licht leuchtet.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Licht · leuchtet · Das",
+              "choices": [
+                "Das Licht leuchtet.",
+                "Licht das leuchtet.",
+                "Das leuchtet Licht."
+              ],
+              "id": "saetze-bauen-10"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Der Hase hoppelt.",
+              "explanation": "Richtig ist „Der Hase hoppelt.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Hase · hoppelt · Der",
+              "choices": [
+                "Der Hase hoppelt.",
+                "Hase der hoppelt.",
+                "Der hoppelt Hase."
+              ],
+              "id": "saetze-bauen-11"
+            },
+            {
+              "prompt": "Welcher Satz verwendet die Wörter sinnvoll?",
+              "answer": "Der Wind weht.",
+              "explanation": "Richtig ist „Der Wind weht.“. Ein ganzer Satz sagt, wer etwas tut und was geschieht.",
+              "context": "Wind · weht · Der",
+              "choices": [
+                "Der Wind weht.",
+                "Wind der weht.",
+                "Der weht Wind."
+              ],
+              "id": "saetze-bauen-12"
+            }
+          ]
+        },
+        {
+          "id": "zuhoeren",
+          "title": "Zuhören und antworten",
+          "summary": "Höre bis zum Ende zu. Antworte passend oder frage freundlich nach.",
+          "example": "„Wo ist dein Buch?“ – „Es liegt auf dem Tisch.“",
+          "questions": [
+            {
+              "prompt": "Welche Antwort passt?",
+              "answer": "Er liegt im Korb.",
+              "explanation": "„Er liegt im Korb.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "„Wo ist dein Ball?“, fragt Jo.",
+              "choices": [
+                "Er liegt im Korb.",
+                "Ich bin sieben.",
+                "Heute ist Montag."
+              ],
+              "id": "zuhoeren-01"
+            },
+            {
+              "prompt": "Was machst du beim Zuhören?",
+              "answer": "Ich lasse Ria ausreden.",
+              "explanation": "„Ich lasse Ria ausreden.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ria erzählt noch von ihrem Hund.",
+              "choices": [
+                "Ich lasse Ria ausreden.",
+                "Ich rufe dazwischen.",
+                "Ich drehe mich weg und rede laut."
+              ],
+              "id": "zuhoeren-02"
+            },
+            {
+              "prompt": "Welche Antwort ist freundlich?",
+              "answer": "Ja, hier ist er.",
+              "explanation": "„Ja, hier ist er.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "„Kann ich deinen Stift leihen?“",
+              "choices": [
+                "Ja, hier ist er.",
+                "Weg da.",
+                "Dein Stift ist doof."
+              ],
+              "id": "zuhoeren-03"
+            },
+            {
+              "prompt": "Welche Antwort passt?",
+              "answer": "Der Schnee reicht bis zum Schuh.",
+              "explanation": "„Der Schnee reicht bis zum Schuh.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Jemand fragt, wie viel Schnee draußen liegt.",
+              "choices": [
+                "Der Schnee reicht bis zum Schuh.",
+                "Der Saft schmeckt gut.",
+                "Mein Ball ist rund."
+              ],
+              "id": "zuhoeren-04"
+            },
+            {
+              "prompt": "Welche Antwort passt?",
+              "answer": "Mir haben die Tiere gefallen.",
+              "explanation": "„Mir haben die Tiere gefallen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "„Wie hat dir der Ausflug gefallen?“",
+              "choices": [
+                "Mir haben die Tiere gefallen.",
+                "Um drei Uhr.",
+                "Im Schulranzen."
+              ],
+              "id": "zuhoeren-05"
+            },
+            {
+              "prompt": "Was kannst du sagen?",
+              "answer": "Kannst du das bitte wiederholen?",
+              "explanation": "„Kannst du das bitte wiederholen?“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Ein Kind spricht sehr leise und du verstehst die Frage nicht.",
+              "choices": [
+                "Kannst du das bitte wiederholen?",
+                "Du redest falsch.",
+                "Sag nichts mehr."
+              ],
+              "id": "zuhoeren-06"
+            },
+            {
+              "prompt": "Welche Antwort passt?",
+              "answer": "Ja, ich würde gerne mitspielen.",
+              "explanation": "„Ja, ich würde gerne mitspielen.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "„Möchtest du beim Spielen mitmachen?“, fragt Eva.",
+              "choices": [
+                "Ja, ich würde gerne mitspielen.",
+                "Der Tisch ist grün.",
+                "Um zwölf Uhr gibt es Essen."
+              ],
+              "id": "zuhoeren-07"
+            },
+            {
+              "prompt": "Wie bittest du darum?",
+              "answer": "Kannst du mir bitte die Schere geben?",
+              "explanation": "„Kannst du mir bitte die Schere geben?“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Du brauchst eine Schere zum Basteln.",
+              "choices": [
+                "Kannst du mir bitte die Schere geben?",
+                "Her damit!",
+                "Deine Tasche ist gelb."
+              ],
+              "id": "zuhoeren-08"
+            },
+            {
+              "prompt": "Welche Antwort passt?",
+              "answer": "Ein Heft und zwei Stifte.",
+              "explanation": "„Ein Heft und zwei Stifte.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "„Was hast du in deinem Ranzen?“, fragt Nele.",
+              "choices": [
+                "Ein Heft und zwei Stifte.",
+                "Hinter der Tür.",
+                "Nach dem Mittagessen."
+              ],
+              "id": "zuhoeren-09"
+            },
+            {
+              "prompt": "Was kannst du sagen?",
+              "answer": "Danke, Tom.",
+              "explanation": "„Danke, Tom.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Dir fällt ein Seil aus der Hand. Tom hebt es für dich auf.",
+              "choices": [
+                "Danke, Tom.",
+                "Gib sofort her!",
+                "Das ist mir egal."
+              ],
+              "id": "zuhoeren-10"
+            },
+            {
+              "prompt": "Welche Antwort passt?",
+              "answer": "Ich fahre mit dem Bus.",
+              "explanation": "„Ich fahre mit dem Bus.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "„Wie kommst du heute nach Hause?“",
+              "choices": [
+                "Ich fahre mit dem Bus.",
+                "Mein Hund heißt Rex.",
+                "Ich mag Äpfel."
+              ],
+              "id": "zuhoeren-11"
+            },
+            {
+              "prompt": "Woran merkt er, dass du zuhörst?",
+              "answer": "Ich lasse ihn sprechen und frage nach.",
+              "explanation": "„Ich lasse ihn sprechen und frage nach.“ passt zu der Stelle im Text. Lies sie noch einmal nach.",
+              "context": "Dein Freund möchte erklären, wie das Spiel geht.",
+              "choices": [
+                "Ich lasse ihn sprechen und frage nach.",
+                "Ich fange ein anderes Gespräch an.",
+                "Ich erzähle sofort eine andere Geschichte."
+              ],
+              "id": "zuhoeren-12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

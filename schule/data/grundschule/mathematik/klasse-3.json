@@ -1,0 +1,898 @@
+{
+  "school": "grundschule",
+  "subject": "mathematik",
+  "grade": 3,
+  "sources": [
+    {
+      "title": "KMK · Bildungsstandards Mathematik für den Primarbereich",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf"
+    },
+    {
+      "title": "Bayern · LehrplanPLUS Mathematik 3/4",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/3/mathematik"
+    },
+    {
+      "title": "Sachsen · Grundschule Mathematik",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/912/Mpk0iAibe4ONjV3PndYR"
+    }
+  ],
+  "topics": [
+    {
+      "id": "zahlen",
+      "title": "Zahlen bis 1.000",
+      "summary": "Zahlen verstehen, ordnen und auf dem Zahlenstrahl einordnen.",
+      "subtopics": [
+        {
+          "id": "zahlen-erkennen",
+          "title": "Stellenwerte",
+          "summary": "Die Stelle einer Ziffer zeigt ihren Wert an.",
+          "example": "In 348 steht die 3 an der Hunderterstelle.",
+          "questions": [
+            {
+              "prompt": "Welche Ziffer steht bei 145 an der Hunderterstelle?",
+              "answer": "1",
+              "explanation": "Die Stelle steht für Hunderter. In 145 hat sie die Ziffer 1.",
+              "id": "zahlen-erkennen-01"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 203 an der Hunderterstelle?",
+              "answer": "2",
+              "explanation": "Die Stelle steht für Hunderter. In 203 hat sie die Ziffer 2.",
+              "id": "zahlen-erkennen-02"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 261 an der Hunderterstelle?",
+              "answer": "2",
+              "explanation": "Die Stelle steht für Hunderter. In 261 hat sie die Ziffer 2.",
+              "id": "zahlen-erkennen-03"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 319 an der Hunderterstelle?",
+              "answer": "3",
+              "explanation": "Die Stelle steht für Hunderter. In 319 hat sie die Ziffer 3.",
+              "id": "zahlen-erkennen-04"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 377 an der Hunderterstelle?",
+              "answer": "3",
+              "explanation": "Die Stelle steht für Hunderter. In 377 hat sie die Ziffer 3.",
+              "id": "zahlen-erkennen-05"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 435 an der Hunderterstelle?",
+              "answer": "4",
+              "explanation": "Die Stelle steht für Hunderter. In 435 hat sie die Ziffer 4.",
+              "id": "zahlen-erkennen-06"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 493 an der Hunderterstelle?",
+              "answer": "4",
+              "explanation": "Die Stelle steht für Hunderter. In 493 hat sie die Ziffer 4.",
+              "id": "zahlen-erkennen-07"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 551 an der Hunderterstelle?",
+              "answer": "5",
+              "explanation": "Die Stelle steht für Hunderter. In 551 hat sie die Ziffer 5.",
+              "id": "zahlen-erkennen-08"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 609 an der Hunderterstelle?",
+              "answer": "6",
+              "explanation": "Die Stelle steht für Hunderter. In 609 hat sie die Ziffer 6.",
+              "id": "zahlen-erkennen-09"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 667 an der Hunderterstelle?",
+              "answer": "6",
+              "explanation": "Die Stelle steht für Hunderter. In 667 hat sie die Ziffer 6.",
+              "id": "zahlen-erkennen-10"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 725 an der Hunderterstelle?",
+              "answer": "7",
+              "explanation": "Die Stelle steht für Hunderter. In 725 hat sie die Ziffer 7.",
+              "id": "zahlen-erkennen-11"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 783 an der Hunderterstelle?",
+              "answer": "7",
+              "explanation": "Die Stelle steht für Hunderter. In 783 hat sie die Ziffer 7.",
+              "id": "zahlen-erkennen-12"
+            },
+            {
+              "prompt": "Welche Ziffer steht bei 841 an der Hunderterstelle?",
+              "answer": "8",
+              "explanation": "Die Stelle steht für Hunderter. In 841 hat sie die Ziffer 8.",
+              "id": "zahlen-erkennen-13"
+            }
+          ]
+        },
+        {
+          "id": "zahlen-einordnen",
+          "title": "Auf Zehner runden",
+          "summary": "Beim Runden suchst du den nächstgelegenen Zehner. Bei einer 5 an der Einerstelle rundest du auf.",
+          "example": "247 liegt näher bei 250 als bei 240.",
+          "questions": [
+            {
+              "prompt": "Runde 145 auf Zehner.",
+              "answer": "150",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-01"
+            },
+            {
+              "prompt": "Runde 203 auf Zehner.",
+              "answer": "200",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-02"
+            },
+            {
+              "prompt": "Runde 261 auf Zehner.",
+              "answer": "260",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-03"
+            },
+            {
+              "prompt": "Runde 319 auf Zehner.",
+              "answer": "320",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-04"
+            },
+            {
+              "prompt": "Runde 377 auf Zehner.",
+              "answer": "380",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-05"
+            },
+            {
+              "prompt": "Runde 435 auf Zehner.",
+              "answer": "440",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-06"
+            },
+            {
+              "prompt": "Runde 493 auf Zehner.",
+              "answer": "490",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-07"
+            },
+            {
+              "prompt": "Runde 551 auf Zehner.",
+              "answer": "550",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-08"
+            },
+            {
+              "prompt": "Runde 609 auf Zehner.",
+              "answer": "610",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-09"
+            },
+            {
+              "prompt": "Runde 667 auf Zehner.",
+              "answer": "670",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-10"
+            },
+            {
+              "prompt": "Runde 725 auf Zehner.",
+              "answer": "730",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-11"
+            },
+            {
+              "prompt": "Runde 783 auf Zehner.",
+              "answer": "780",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-12"
+            },
+            {
+              "prompt": "Runde 841 auf Zehner.",
+              "answer": "840",
+              "explanation": "Suche die beiden benachbarten Vielfachen von 10. Ab der Hälfte rundest du auf.",
+              "id": "zahlen-einordnen-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rechnen",
+      "title": "Rechnen und Rechenwege",
+      "summary": "Rechenaufgaben lösen und das Ergebnis prüfen.",
+      "subtopics": [
+        {
+          "id": "plus-minus",
+          "title": "Addieren und subtrahieren bis 1.000",
+          "summary": "Zerlege eine Zahl in Stellenwerte. Bei der schriftlichen Rechnung stehen gleiche Stellen untereinander.",
+          "example": "Bei 58 + 24 rechne erst +20 und dann +4. Das ergibt 82.",
+          "questions": [
+            {
+              "prompt": "421 + 87 = ?",
+              "answer": "508",
+              "explanation": "Du kannst 87 in Stellenwerte zerlegen und diese nacheinander zu 421 addieren. Das ergibt 508.",
+              "id": "plus-minus-01"
+            },
+            {
+              "prompt": "452 − 104 = ?",
+              "answer": "348",
+              "explanation": "Die Probe ist 348 + 104 = 452.",
+              "id": "plus-minus-02"
+            },
+            {
+              "prompt": "483 + 121 = ?",
+              "answer": "604",
+              "explanation": "Du kannst 121 in Stellenwerte zerlegen und diese nacheinander zu 483 addieren. Das ergibt 604.",
+              "id": "plus-minus-03"
+            },
+            {
+              "prompt": "514 − 138 = ?",
+              "answer": "376",
+              "explanation": "Die Probe ist 376 + 138 = 514.",
+              "id": "plus-minus-04"
+            },
+            {
+              "prompt": "545 + 87 = ?",
+              "answer": "632",
+              "explanation": "Du kannst 87 in Stellenwerte zerlegen und diese nacheinander zu 545 addieren. Das ergibt 632.",
+              "id": "plus-minus-05"
+            },
+            {
+              "prompt": "576 − 104 = ?",
+              "answer": "472",
+              "explanation": "Die Probe ist 472 + 104 = 576.",
+              "id": "plus-minus-06"
+            },
+            {
+              "prompt": "607 + 121 = ?",
+              "answer": "728",
+              "explanation": "Du kannst 121 in Stellenwerte zerlegen und diese nacheinander zu 607 addieren. Das ergibt 728.",
+              "id": "plus-minus-07"
+            },
+            {
+              "prompt": "638 − 138 = ?",
+              "answer": "500",
+              "explanation": "Die Probe ist 500 + 138 = 638.",
+              "id": "plus-minus-08"
+            },
+            {
+              "prompt": "669 + 87 = ?",
+              "answer": "756",
+              "explanation": "Du kannst 87 in Stellenwerte zerlegen und diese nacheinander zu 669 addieren. Das ergibt 756.",
+              "id": "plus-minus-09"
+            },
+            {
+              "prompt": "700 − 104 = ?",
+              "answer": "596",
+              "explanation": "Die Probe ist 596 + 104 = 700.",
+              "id": "plus-minus-10"
+            },
+            {
+              "prompt": "731 + 121 = ?",
+              "answer": "852",
+              "explanation": "Du kannst 121 in Stellenwerte zerlegen und diese nacheinander zu 731 addieren. Das ergibt 852.",
+              "id": "plus-minus-11"
+            },
+            {
+              "prompt": "762 − 138 = ?",
+              "answer": "624",
+              "explanation": "Die Probe ist 624 + 138 = 762.",
+              "id": "plus-minus-12"
+            },
+            {
+              "prompt": "793 + 87 = ?",
+              "answer": "880",
+              "explanation": "Du kannst 87 in Stellenwerte zerlegen und diese nacheinander zu 793 addieren. Das ergibt 880.",
+              "id": "plus-minus-13"
+            }
+          ]
+        },
+        {
+          "id": "umkehren",
+          "title": "Malnehmen und Teilen",
+          "summary": "Malnehmen wiederholt gleich große Gruppen. Teilen ist die Umkehrung.",
+          "example": "5 Gruppen mit je 4 Karten sind 20 Karten. 20 : 5 ergibt 4.",
+          "questions": [
+            {
+              "prompt": "20 × 2 = ?",
+              "answer": "40",
+              "explanation": "Addiere 2-mal 20. Das ergibt 40.",
+              "id": "umkehren-01"
+            },
+            {
+              "prompt": "60 : 2 = ?",
+              "answer": "30",
+              "explanation": "Die Umkehraufgabe 30 × 2 ergibt 60.",
+              "id": "umkehren-02"
+            },
+            {
+              "prompt": "40 × 3 = ?",
+              "answer": "120",
+              "explanation": "Addiere 3-mal 40. Das ergibt 120.",
+              "id": "umkehren-03"
+            },
+            {
+              "prompt": "150 : 3 = ?",
+              "answer": "50",
+              "explanation": "Die Umkehraufgabe 50 × 3 ergibt 150.",
+              "id": "umkehren-04"
+            },
+            {
+              "prompt": "60 × 4 = ?",
+              "answer": "240",
+              "explanation": "Addiere 4-mal 60. Das ergibt 240.",
+              "id": "umkehren-05"
+            },
+            {
+              "prompt": "280 : 4 = ?",
+              "answer": "70",
+              "explanation": "Die Umkehraufgabe 70 × 4 ergibt 280.",
+              "id": "umkehren-06"
+            },
+            {
+              "prompt": "80 × 5 = ?",
+              "answer": "400",
+              "explanation": "Addiere 5-mal 80. Das ergibt 400.",
+              "id": "umkehren-07"
+            },
+            {
+              "prompt": "100 : 5 = ?",
+              "answer": "20",
+              "explanation": "Die Umkehraufgabe 20 × 5 ergibt 100.",
+              "id": "umkehren-08"
+            },
+            {
+              "prompt": "30 × 6 = ?",
+              "answer": "180",
+              "explanation": "Addiere 6-mal 30. Das ergibt 180.",
+              "id": "umkehren-09"
+            },
+            {
+              "prompt": "240 : 6 = ?",
+              "answer": "40",
+              "explanation": "Die Umkehraufgabe 40 × 6 ergibt 240.",
+              "id": "umkehren-10"
+            },
+            {
+              "prompt": "50 × 7 = ?",
+              "answer": "350",
+              "explanation": "Addiere 7-mal 50. Das ergibt 350.",
+              "id": "umkehren-11"
+            },
+            {
+              "prompt": "420 : 7 = ?",
+              "answer": "60",
+              "explanation": "Die Umkehraufgabe 60 × 7 ergibt 420.",
+              "id": "umkehren-12"
+            },
+            {
+              "prompt": "70 × 8 = ?",
+              "answer": "560",
+              "explanation": "Addiere 8-mal 70. Das ergibt 560.",
+              "id": "umkehren-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formen",
+      "title": "Formen, Raum und Muster",
+      "summary": "Formen erkennen, Muster fortsetzen und geometrische Eigenschaften nutzen.",
+      "subtopics": [
+        {
+          "id": "formen-erkennen",
+          "title": "Umfang von Quadraten",
+          "summary": "Der Umfang ist die Länge des ganzen Randes. Addiere alle Seiten.",
+          "example": "Ein Quadrat mit 5 cm Seitenlänge hat einen Umfang von 20 cm.",
+          "questions": [
+            {
+              "prompt": "Ein Quadrat hat 4 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "16",
+              "explanation": "Du rechnest viermal 4 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-01"
+            },
+            {
+              "prompt": "Ein Quadrat hat 5 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "20",
+              "explanation": "Du rechnest viermal 5 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-02"
+            },
+            {
+              "prompt": "Ein Quadrat hat 6 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "24",
+              "explanation": "Du rechnest viermal 6 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-03"
+            },
+            {
+              "prompt": "Ein Quadrat hat 7 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "28",
+              "explanation": "Du rechnest viermal 7 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-04"
+            },
+            {
+              "prompt": "Ein Quadrat hat 8 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "32",
+              "explanation": "Du rechnest viermal 8 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-05"
+            },
+            {
+              "prompt": "Ein Quadrat hat 9 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "36",
+              "explanation": "Du rechnest viermal 9 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-06"
+            },
+            {
+              "prompt": "Ein Quadrat hat 10 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "40",
+              "explanation": "Du rechnest viermal 10 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-07"
+            },
+            {
+              "prompt": "Ein Quadrat hat 11 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "44",
+              "explanation": "Du rechnest viermal 11 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-08"
+            },
+            {
+              "prompt": "Ein Quadrat hat 12 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "48",
+              "explanation": "Du rechnest viermal 12 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-09"
+            },
+            {
+              "prompt": "Ein Quadrat hat 13 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "52",
+              "explanation": "Du rechnest viermal 13 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-10"
+            },
+            {
+              "prompt": "Ein Quadrat hat 14 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "56",
+              "explanation": "Du rechnest viermal 14 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-11"
+            },
+            {
+              "prompt": "Ein Quadrat hat 15 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "60",
+              "explanation": "Du rechnest viermal 15 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-12"
+            },
+            {
+              "prompt": "Ein Quadrat hat 16 cm lange Seiten. Wie lang ist der Umfang in cm?",
+              "answer": "64",
+              "explanation": "Du rechnest viermal 16 cm, weil alle Seiten gleich lang sind.",
+              "id": "formen-erkennen-13"
+            }
+          ]
+        },
+        {
+          "id": "muster-folgen",
+          "title": "Zahlenmuster entdecken",
+          "summary": "Schau, um wie viel sich zwei benachbarte Zahlen unterscheiden. Setze die Regel fort.",
+          "example": "7, 12, 17, 22 wächst immer um 5. Danach kommt 27.",
+          "questions": [
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 930, 915, 900, 885, …",
+              "answer": "870",
+              "explanation": "Ziehe bei jedem Schritt 15 ab.",
+              "id": "muster-folgen-01"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 908, 890, 872, 854, …",
+              "answer": "836",
+              "explanation": "Ziehe bei jedem Schritt 18 ab.",
+              "id": "muster-folgen-02"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 886, 865, 844, 823, …",
+              "answer": "802",
+              "explanation": "Ziehe bei jedem Schritt 21 ab.",
+              "id": "muster-folgen-03"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 864, 840, 816, 792, …",
+              "answer": "768",
+              "explanation": "Ziehe bei jedem Schritt 24 ab.",
+              "id": "muster-folgen-04"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 842, 815, 788, 761, …",
+              "answer": "734",
+              "explanation": "Ziehe bei jedem Schritt 27 ab.",
+              "id": "muster-folgen-05"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 820, 790, 760, 730, …",
+              "answer": "700",
+              "explanation": "Ziehe bei jedem Schritt 30 ab.",
+              "id": "muster-folgen-06"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 798, 765, 732, 699, …",
+              "answer": "666",
+              "explanation": "Ziehe bei jedem Schritt 33 ab.",
+              "id": "muster-folgen-07"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 776, 740, 704, 668, …",
+              "answer": "632",
+              "explanation": "Ziehe bei jedem Schritt 36 ab.",
+              "id": "muster-folgen-08"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 754, 715, 676, 637, …",
+              "answer": "598",
+              "explanation": "Ziehe bei jedem Schritt 39 ab.",
+              "id": "muster-folgen-09"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 732, 690, 648, 606, …",
+              "answer": "564",
+              "explanation": "Ziehe bei jedem Schritt 42 ab.",
+              "id": "muster-folgen-10"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 710, 665, 620, 575, …",
+              "answer": "530",
+              "explanation": "Ziehe bei jedem Schritt 45 ab.",
+              "id": "muster-folgen-11"
+            },
+            {
+              "prompt": "Was kommt nach dieser Zahlenfolge? 688, 640, 592, 544, …",
+              "answer": "496",
+              "explanation": "Ziehe bei jedem Schritt 48 ab.",
+              "id": "muster-folgen-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groessen",
+      "title": "Größen im Alltag",
+      "summary": "Mit Geld, Längen, Gewichten oder Uhrzeiten umgehen.",
+      "subtopics": [
+        {
+          "id": "messen",
+          "title": "Kilogramm und Gramm",
+          "summary": "Ein Kilogramm besteht aus 1.000 Gramm.",
+          "example": "2 kg und 250 g sind 2.250 g.",
+          "questions": [
+            {
+              "prompt": "Wie viele Gramm sind 1 kg und 40 g zusammen?",
+              "answer": "1040",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 40 Gramm.",
+              "id": "messen-01"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 2 kg und 105 g zusammen?",
+              "answer": "2105",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 105 Gramm.",
+              "id": "messen-02"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 3 kg und 170 g zusammen?",
+              "answer": "3170",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 170 Gramm.",
+              "id": "messen-03"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 4 kg und 235 g zusammen?",
+              "answer": "4235",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 235 Gramm.",
+              "id": "messen-04"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 5 kg und 300 g zusammen?",
+              "answer": "5300",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 300 Gramm.",
+              "id": "messen-05"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 6 kg und 365 g zusammen?",
+              "answer": "6365",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 365 Gramm.",
+              "id": "messen-06"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 7 kg und 430 g zusammen?",
+              "answer": "7430",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 430 Gramm.",
+              "id": "messen-07"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 8 kg und 495 g zusammen?",
+              "answer": "8495",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 495 Gramm.",
+              "id": "messen-08"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 9 kg und 560 g zusammen?",
+              "answer": "9560",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 560 Gramm.",
+              "id": "messen-09"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 10 kg und 625 g zusammen?",
+              "answer": "10625",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 625 Gramm.",
+              "id": "messen-10"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 11 kg und 690 g zusammen?",
+              "answer": "11690",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 690 Gramm.",
+              "id": "messen-11"
+            },
+            {
+              "prompt": "Wie viele Gramm sind 12 kg und 755 g zusammen?",
+              "answer": "12755",
+              "explanation": "Ein Kilogramm hat 1.000 Gramm. Addiere 755 Gramm.",
+              "id": "messen-12"
+            }
+          ]
+        },
+        {
+          "id": "zeit-lesen",
+          "title": "Zeitspannen berechnen",
+          "summary": "Rechne vom Beginn bis zum Ende. Eine Stunde hat 60 Minuten.",
+          "example": "Von 9:50 bis 10:10 vergehen 20 Minuten.",
+          "questions": [
+            {
+              "prompt": "Die Fahrt beginnt um 7:06 Uhr und endet um 7:27 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "21",
+              "explanation": "Zähle ab 7:06 Uhr bis 7:27 Uhr weiter. Das sind 21 Minuten.",
+              "id": "zeit-lesen-01"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 8:07 Uhr und endet um 8:31 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "24",
+              "explanation": "Zähle ab 8:07 Uhr bis 8:31 Uhr weiter. Das sind 24 Minuten.",
+              "id": "zeit-lesen-02"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 9:08 Uhr und endet um 9:35 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "27",
+              "explanation": "Zähle ab 9:08 Uhr bis 9:35 Uhr weiter. Das sind 27 Minuten.",
+              "id": "zeit-lesen-03"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 10:09 Uhr und endet um 10:39 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "30",
+              "explanation": "Zähle ab 10:09 Uhr bis 10:39 Uhr weiter. Das sind 30 Minuten.",
+              "id": "zeit-lesen-04"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 11:10 Uhr und endet um 11:43 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "33",
+              "explanation": "Zähle ab 11:10 Uhr bis 11:43 Uhr weiter. Das sind 33 Minuten.",
+              "id": "zeit-lesen-05"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 12:11 Uhr und endet um 12:47 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "36",
+              "explanation": "Zähle ab 12:11 Uhr bis 12:47 Uhr weiter. Das sind 36 Minuten.",
+              "id": "zeit-lesen-06"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 13:12 Uhr und endet um 13:51 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "39",
+              "explanation": "Zähle ab 13:12 Uhr bis 13:51 Uhr weiter. Das sind 39 Minuten.",
+              "id": "zeit-lesen-07"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 14:13 Uhr und endet um 14:55 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "42",
+              "explanation": "Zähle ab 14:13 Uhr bis 14:55 Uhr weiter. Das sind 42 Minuten.",
+              "id": "zeit-lesen-08"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 7:14 Uhr und endet um 7:59 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "45",
+              "explanation": "Zähle ab 7:14 Uhr bis 7:59 Uhr weiter. Das sind 45 Minuten.",
+              "id": "zeit-lesen-09"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 8:15 Uhr und endet um 9:03 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "48",
+              "explanation": "Zähle ab 8:15 Uhr bis 9:03 Uhr weiter. Das sind 48 Minuten.",
+              "id": "zeit-lesen-10"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 9:16 Uhr und endet um 10:07 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "51",
+              "explanation": "Zähle ab 9:16 Uhr bis 10:07 Uhr weiter. Das sind 51 Minuten.",
+              "id": "zeit-lesen-11"
+            },
+            {
+              "prompt": "Die Fahrt beginnt um 10:17 Uhr und endet um 11:11 Uhr. Wie lange dauert sie in Minuten?",
+              "answer": "54",
+              "explanation": "Zähle ab 10:17 Uhr bis 11:11 Uhr weiter. Das sind 54 Minuten.",
+              "id": "zeit-lesen-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daten",
+      "title": "Daten und Zufall",
+      "summary": "Sammle oder lies Daten und vergleiche Chancen.",
+      "subtopics": [
+        {
+          "id": "daten-lesen",
+          "title": "Daten vergleichen",
+          "summary": "Der Unterschied zweier Anzahlen ist die größere Zahl minus die kleinere.",
+          "example": "12 Kinder zu Fuß und 5 mit dem Roller unterscheiden sich um 7.",
+          "questions": [
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "4",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 7 − 3.",
+              "context": "Fahrräder: 5 · Roller: 3 · Zu Fuß: 7",
+              "id": "daten-lesen-01"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "5",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 11 − 6.",
+              "context": "Fahrräder: 11 · Roller: 6 · Zu Fuß: 11",
+              "id": "daten-lesen-02"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "6",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 15 − 9.",
+              "context": "Fahrräder: 17 · Roller: 9 · Zu Fuß: 15",
+              "id": "daten-lesen-03"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "7",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 19 − 12.",
+              "context": "Fahrräder: 23 · Roller: 12 · Zu Fuß: 19",
+              "id": "daten-lesen-04"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "8",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 23 − 15.",
+              "context": "Fahrräder: 29 · Roller: 15 · Zu Fuß: 23",
+              "id": "daten-lesen-05"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "9",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 27 − 18.",
+              "context": "Fahrräder: 35 · Roller: 18 · Zu Fuß: 27",
+              "id": "daten-lesen-06"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "10",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 31 − 21.",
+              "context": "Fahrräder: 41 · Roller: 21 · Zu Fuß: 31",
+              "id": "daten-lesen-07"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "11",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 35 − 24.",
+              "context": "Fahrräder: 47 · Roller: 24 · Zu Fuß: 35",
+              "id": "daten-lesen-08"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "12",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 39 − 27.",
+              "context": "Fahrräder: 53 · Roller: 27 · Zu Fuß: 39",
+              "id": "daten-lesen-09"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "13",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 43 − 30.",
+              "context": "Fahrräder: 59 · Roller: 30 · Zu Fuß: 43",
+              "id": "daten-lesen-10"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "14",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 47 − 33.",
+              "context": "Fahrräder: 65 · Roller: 33 · Zu Fuß: 47",
+              "id": "daten-lesen-11"
+            },
+            {
+              "prompt": "Wie viele Kinder mehr kamen zu Fuß als mit dem Roller?",
+              "answer": "15",
+              "explanation": "Ziehe die Roller-Anzahl von der Anzahl zu Fuß ab: 51 − 36.",
+              "context": "Fahrräder: 71 · Roller: 36 · Zu Fuß: 51",
+              "id": "daten-lesen-12"
+            }
+          ]
+        },
+        {
+          "id": "zufall",
+          "title": "Möglichkeiten zählen",
+          "summary": "Zähle alle Gegenstände, die beim zufälligen Ziehen ausgewählt werden können.",
+          "example": "5 rote und 3 grüne Steine bieten zusammen 8 einzelne Möglichkeiten.",
+          "questions": [
+            {
+              "prompt": "Ein Beutel enthält 3 rote und 7 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "10",
+              "explanation": "Jede der 10 Kugeln kann gezogen werden. Addiere 3 und 7.",
+              "id": "zufall-01"
+            },
+            {
+              "prompt": "Ein Beutel enthält 4 rote und 9 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "13",
+              "explanation": "Jede der 13 Kugeln kann gezogen werden. Addiere 4 und 9.",
+              "id": "zufall-02"
+            },
+            {
+              "prompt": "Ein Beutel enthält 5 rote und 11 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "16",
+              "explanation": "Jede der 16 Kugeln kann gezogen werden. Addiere 5 und 11.",
+              "id": "zufall-03"
+            },
+            {
+              "prompt": "Ein Beutel enthält 6 rote und 13 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "19",
+              "explanation": "Jede der 19 Kugeln kann gezogen werden. Addiere 6 und 13.",
+              "id": "zufall-04"
+            },
+            {
+              "prompt": "Ein Beutel enthält 7 rote und 15 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "22",
+              "explanation": "Jede der 22 Kugeln kann gezogen werden. Addiere 7 und 15.",
+              "id": "zufall-05"
+            },
+            {
+              "prompt": "Ein Beutel enthält 8 rote und 17 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "25",
+              "explanation": "Jede der 25 Kugeln kann gezogen werden. Addiere 8 und 17.",
+              "id": "zufall-06"
+            },
+            {
+              "prompt": "Ein Beutel enthält 9 rote und 19 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "28",
+              "explanation": "Jede der 28 Kugeln kann gezogen werden. Addiere 9 und 19.",
+              "id": "zufall-07"
+            },
+            {
+              "prompt": "Ein Beutel enthält 10 rote und 21 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "31",
+              "explanation": "Jede der 31 Kugeln kann gezogen werden. Addiere 10 und 21.",
+              "id": "zufall-08"
+            },
+            {
+              "prompt": "Ein Beutel enthält 11 rote und 23 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "34",
+              "explanation": "Jede der 34 Kugeln kann gezogen werden. Addiere 11 und 23.",
+              "id": "zufall-09"
+            },
+            {
+              "prompt": "Ein Beutel enthält 12 rote und 25 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "37",
+              "explanation": "Jede der 37 Kugeln kann gezogen werden. Addiere 12 und 25.",
+              "id": "zufall-10"
+            },
+            {
+              "prompt": "Ein Beutel enthält 13 rote und 27 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "40",
+              "explanation": "Jede der 40 Kugeln kann gezogen werden. Addiere 13 und 27.",
+              "id": "zufall-11"
+            },
+            {
+              "prompt": "Ein Beutel enthält 14 rote und 29 blaue Kugeln. Wie viele mögliche einzelne Kugeln gibt es insgesamt?",
+              "answer": "43",
+              "explanation": "Jede der 43 Kugeln kann gezogen werden. Addiere 14 und 29.",
+              "id": "zufall-12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
