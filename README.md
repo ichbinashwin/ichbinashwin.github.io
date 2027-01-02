@@ -5,7 +5,8 @@
 From the repository root, use Node.js 24 to build the homepage and package TypeQuest.
 
 ```sh
-npm ci
+gh auth refresh -s read:packages   # once, for the private My Escape World package
+npm ci "--//npm.pkg.github.com/:_authToken=$(gh auth token)"
 npm run build
 npm run preview -- --host 127.0.0.1 --port 4173 --strictPort
 ```
@@ -26,3 +27,14 @@ Open **Site menu → Tools → Knobelland Games** or load [the local games catal
 The German-language catalog has 41 original games and 100 levels per game. Each game keeps its own best result per level. A clear earns 1–3 stars based on hints used and unlocks the next level. Stars and unlocked levels last for the current page by default. Choose **Datenschutz → In diesem Browser speichern** to keep them in this browser profile across visits. The same menu turns off saving or deletes the arcade’s progress.
 
 The card list is in `public/games/catalog.js` and the level generators are in `public/games/`. Vite copies the entire directory to `dist/games/`. To smoke-test the build, open **Basic**, finish Level 1, check that Level 2 unlocks and another game starts at Level 1, then enable saving and reload to verify the result is restored.
+
+## My Escape World
+The game is served at [www.shragavi.com/games/my-escape-world/](https://www.shragavi.com/games/my-escape-world/). Its source is in a private repository, which publishes the built files to GitHub Packages as `@ichbinashwin/my-escape-world`. `scripts/copy-escape-world.mjs` copies them from `node_modules` to `dist/games/my-escape-world/`.
+
+To update the game, publish a release in its repository, then install that version here and push the changed `package.json` and `package-lock.json`.
+
+```sh
+npm install -DE @ichbinashwin/my-escape-world@<version> "--//npm.pkg.github.com/:_authToken=$(gh auth token)"
+```
+
+The deployment workflow reads the package with its own `GITHUB_TOKEN`. If `npm ci` fails there with 401 or 403, open the package settings on GitHub and give this repository **Read** access under **Manage Actions access**.
