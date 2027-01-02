@@ -615,6 +615,10 @@ const Resume: React.FC = () => {
                   <Gamepad2 className="h-5 w-5" aria-hidden="true" />
                   Knobelland Games
                 </a>
+                <a href="/games/my-escape-world/" className="flex items-center gap-2 rounded-lg px-4 py-3 font-medium text-slate-300 transition-colors hover:bg-slate-700 focus-visible:ring-2 focus-visible:ring-blue-400">
+                  <Rocket className="h-5 w-5" aria-hidden="true" />
+                  My Escape World
+                </a>
               </div>
             </nav>
           )}
